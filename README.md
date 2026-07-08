@@ -76,7 +76,7 @@ The dataset contains supermarket transaction records, including:
 
 View the interactive dashboard here:
 
-**Tableau Public:** https://public.tableau.com/app/profile/naledi.karabo.tiro/vizzes
+**Tableau Public:** https://public.tableau.com/views/SuperMarketSalesDashboard_17832824872520/SupermarketSalesDashboard?:language=en-GB&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 
 
@@ -99,7 +99,7 @@ My goal is to build practical technology solutions that improve business process
 - Dashboard Development
 - Visual paradigm
 
-Tableau Public: *(Add your Tableau Public profile link)*
+Tableau Public: https://public.tableau.com/app/profile/naledi.karabo.tiro/vizzes
 
 ---
 
