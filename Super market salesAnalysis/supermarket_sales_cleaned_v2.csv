@@ -1,0 +1,1001 @@
+﻿invoice_id,branch,city,customer_type,gender_customer,product_line, unit_cost ,quantity,5pct_markup,Revenue,date,time,payment_method, cogs ,gm_pct, gross_income ,rating,Month, Day of the week,Cost Category
+750-67-8428,A,Yangon,Member,Female,Health and beauty, R74.69 ,7,26.1415,548.97,1/5/2019,13:08,Ewallet, R522.83 ,4.761904762, R26.14 ,9.1,January,Saturday,High
+226-31-3081,C,Naypyitaw,Normal,Female,Electronic accessories, R15.28 ,5,3.82,80.22,3/8/2019,10:29,Cash, R76.40 ,4.761904762, R3.82 ,9.6,March,Friday,Low
+631-41-3108,A,Yangon,Normal,Male,Home and lifestyle, R46.33 ,7,16.2155,340.53,3/3/2019,13:23,Credit card, R324.31 ,4.761904762, R16.22 ,7.4,March,Sunday,Medium
+123-19-1176,A,Yangon,Member,Male,Health and beauty, R58.22 ,8,23.288,489.05,1/27/2019,20:33,Ewallet, R465.76 ,4.761904762, R23.29 ,8.4,January,Sunday,Medium
+373-73-7910,A,Yangon,Normal,Male,Sports and travel, R86.31 ,7,30.2085,634.38,2/8/2019,10:37,Ewallet, R604.17 ,4.761904762, R30.21 ,5.3,February,Friday,High
+699-14-3026,C,Naypyitaw,Normal,Male,Electronic accessories, R85.39 ,7,29.8865,627.62,3/25/2019,18:30,Ewallet, R597.73 ,4.761904762, R29.89 ,4.1,March,Monday,High
+355-53-5943,A,Yangon,Member,Female,Electronic accessories, R68.84 ,6,20.652,433.69,2/25/2019,14:36,Ewallet, R413.04 ,4.761904762, R20.65 ,5.8,February,Monday,Medium
+315-22-5665,C,Naypyitaw,Normal,Female,Home and lifestyle, R73.56 ,10,36.78,772.38,2/24/2019,11:38,Ewallet, R735.60 ,4.761904762, R36.78 ,8,February,Sunday,High
+665-32-9167,A,Yangon,Member,Female,Health and beauty, R36.26 ,2,3.626,76.15,1/10/2019,17:15,Credit card, R72.52 ,4.761904762, R3.63 ,7.2,January,Thursday,Low
+692-92-5582,B,Mandalay,Member,Female,Food and beverages, R54.84 ,3,8.226,172.75,2/20/2019,13:27,Credit card, R164.52 ,4.761904762, R8.23 ,5.9,February,Wednesday,Low
+351-62-0822,B,Mandalay,Member,Female,Fashion accessories, R14.48 ,4,2.896,60.82,2/6/2019,18:07,Ewallet, R57.92 ,4.761904762, R2.90 ,4.5,February,Wednesday,Low
+529-56-3974,B,Mandalay,Member,Male,Electronic accessories, R25.51 ,4,5.102,107.14,3/9/2019,17:03,Cash, R102.04 ,4.761904762, R5.10 ,6.8,March,Saturday,Low
+365-64-0515,A,Yangon,Normal,Female,Electronic accessories, R46.95 ,5,11.7375,246.49,2/12/2019,10:25,Ewallet, R234.75 ,4.761904762, R11.74 ,7.1,February,Tuesday,Medium
+252-56-2699,A,Yangon,Normal,Male,Food and beverages, R43.19 ,10,21.595,453.5,2/7/2019,16:48,Ewallet, R431.90 ,4.761904762, R21.60 ,8.2,February,Thursday,Medium
+829-34-3910,A,Yangon,Normal,Female,Health and beauty, R71.38 ,10,35.69,749.49,3/29/2019,19:21,Cash, R713.80 ,4.761904762, R35.69 ,5.7,March,Friday,High
+299-46-1805,B,Mandalay,Member,Female,Sports and travel, R93.72 ,6,28.116,590.44,1/15/2019,16:19,Cash, R562.32 ,4.761904762, R28.12 ,4.5,January,Tuesday,High
+656-95-9349,A,Yangon,Member,Female,Health and beauty, R68.93 ,7,24.1255,506.64,3/11/2019,11:03,Credit card, R482.51 ,4.761904762, R24.13 ,4.6,March,Monday,High
+765-26-6951,A,Yangon,Normal,Male,Sports and travel, R72.61 ,6,21.783,457.44,1/1/2019,10:39,Credit card, R435.66 ,4.761904762, R21.78 ,6.9,January,Tuesday,Medium
+329-62-1586,A,Yangon,Normal,Male,Food and beverages, R54.67 ,3,8.2005,172.21,1/21/2019,18:00,Credit card, R164.01 ,4.761904762, R8.20 ,8.6,January,Monday,Low
+319-50-3348,B,Mandalay,Normal,Female,Home and lifestyle, R40.30 ,2,4.03,84.63,3/11/2019,15:30,Ewallet, R80.60 ,4.761904762, R4.03 ,4.4,March,Monday,Low
+300-71-4605,C,Naypyitaw,Member,Male,Electronic accessories, R86.04 ,5,21.51,451.71,2/25/2019,11:24,Ewallet, R430.20 ,4.761904762, R21.51 ,4.8,February,Monday,Medium
+371-85-5789,B,Mandalay,Normal,Male,Health and beauty, R87.98 ,3,13.197,277.14,3/5/2019,10:40,Ewallet, R263.94 ,4.761904762, R13.20 ,5.1,March,Tuesday,Medium
+273-16-6619,B,Mandalay,Normal,Male,Home and lifestyle, R33.20 ,2,3.32,69.72,3/15/2019,12:20,Credit card, R66.40 ,4.761904762, R3.32 ,4.4,March,Friday,Low
+636-48-8204,A,Yangon,Normal,Male,Electronic accessories, R34.56 ,5,8.64,181.44,2/17/2019,11:15,Ewallet, R172.80 ,4.761904762, R8.64 ,9.9,February,Sunday,Low
+549-59-1358,A,Yangon,Member,Male,Sports and travel, R88.63 ,3,13.2945,279.18,3/2/2019,17:36,Ewallet, R265.89 ,4.761904762, R13.29 ,6,March,Saturday,Medium
+227-03-5010,A,Yangon,Member,Female,Home and lifestyle, R52.59 ,8,21.036,441.76,3/22/2019,19:20,Credit card, R420.72 ,4.761904762, R21.04 ,8.5,March,Friday,Medium
+649-29-6775,B,Mandalay,Normal,Male,Fashion accessories, R33.52 ,1,1.676,35.2,2/8/2019,15:31,Cash, R33.52 ,4.761904762, R1.68 ,6.7,February,Friday,Low
+189-17-4241,A,Yangon,Normal,Female,Fashion accessories, R87.67 ,2,8.767,184.11,3/10/2019,12:17,Credit card, R175.34 ,4.761904762, R8.77 ,7.7,March,Sunday,Low
+145-94-9061,B,Mandalay,Normal,Female,Food and beverages, R88.36 ,5,22.09,463.89,1/25/2019,19:48,Cash, R441.80 ,4.761904762, R22.09 ,9.6,January,Friday,Medium
+848-62-7243,A,Yangon,Normal,Male,Health and beauty, R24.89 ,9,11.2005,235.21,3/15/2019,15:36,Cash, R224.01 ,4.761904762, R11.20 ,7.4,March,Friday,Medium
+871-79-8483,B,Mandalay,Normal,Male,Fashion accessories, R94.13 ,5,23.5325,494.18,2/25/2019,19:39,Credit card, R470.65 ,4.761904762, R23.53 ,4.8,February,Monday,Medium
+149-71-6266,B,Mandalay,Member,Male,Sports and travel, R78.07 ,9,35.1315,737.76,1/28/2019,12:43,Cash, R702.63 ,4.761904762, R35.13 ,4.5,January,Monday,High
+640-49-2076,B,Mandalay,Normal,Male,Sports and travel, R83.78 ,8,33.512,703.75,1/10/2019,14:49,Cash, R670.24 ,4.761904762, R33.51 ,5.1,January,Thursday,High
+595-11-5460,A,Yangon,Normal,Male,Health and beauty, R96.58 ,2,9.658,202.82,3/15/2019,10:12,Credit card, R193.16 ,4.761904762, R9.66 ,5.1,March,Friday,Medium
+183-56-6882,C,Naypyitaw,Member,Female,Food and beverages, R99.42 ,4,19.884,417.56,2/6/2019,10:42,Ewallet, R397.68 ,4.761904762, R19.88 ,7.5,February,Wednesday,Medium
+232-16-2483,C,Naypyitaw,Member,Female,Sports and travel, R68.12 ,1,3.406,71.53,1/7/2019,12:28,Ewallet, R68.12 ,4.761904762, R3.41 ,6.8,January,Monday,Low
+129-29-8530,A,Yangon,Member,Male,Sports and travel, R62.62 ,5,15.655,328.76,3/10/2019,19:15,Ewallet, R313.10 ,4.761904762, R15.66 ,7,March,Sunday,Medium
+272-65-1806,A,Yangon,Normal,Female,Electronic accessories, R60.88 ,9,27.396,575.32,1/15/2019,17:17,Ewallet, R547.92 ,4.761904762, R27.40 ,4.7,January,Tuesday,High
+333-73-7901,C,Naypyitaw,Normal,Female,Health and beauty, R54.92 ,8,21.968,461.33,3/23/2019,13:24,Ewallet, R439.36 ,4.761904762, R21.97 ,7.6,March,Saturday,Medium
+777-82-7220,B,Mandalay,Member,Male,Home and lifestyle, R30.12 ,8,12.048,253.01,3/3/2019,13:01,Cash, R240.96 ,4.761904762, R12.05 ,7.7,March,Sunday,Medium
+280-35-5823,B,Mandalay,Member,Female,Home and lifestyle, R86.72 ,1,4.336,91.06,1/17/2019,18:45,Ewallet, R86.72 ,4.761904762, R4.34 ,7.9,January,Thursday,Low
+554-53-8700,C,Naypyitaw,Member,Male,Home and lifestyle, R56.11 ,2,5.611,117.83,2/2/2019,10:11,Cash, R112.22 ,4.761904762, R5.61 ,6.3,February,Saturday,Low
+354-25-5821,B,Mandalay,Member,Female,Sports and travel, R69.12 ,6,20.736,435.46,2/8/2019,13:03,Cash, R414.72 ,4.761904762, R20.74 ,5.6,February,Friday,Medium
+228-96-1411,C,Naypyitaw,Member,Female,Food and beverages, R98.70 ,8,39.48,829.08,3/4/2019,20:39,Cash, R789.60 ,4.761904762, R39.48 ,7.6,March,Monday,High
+617-15-4209,C,Naypyitaw,Member,Male,Health and beauty, R15.37 ,2,1.537,32.28,3/16/2019,19:47,Cash, R30.74 ,4.761904762, R1.54 ,7.2,March,Saturday,Low
+132-32-9879,B,Mandalay,Member,Female,Electronic accessories, R93.96 ,4,18.792,394.63,3/9/2019,18:00,Cash, R375.84 ,4.761904762, R18.79 ,9.5,March,Saturday,Medium
+370-41-7321,B,Mandalay,Member,Male,Health and beauty, R56.69 ,9,25.5105,535.72,2/27/2019,17:24,Credit card, R510.21 ,4.761904762, R25.51 ,8.4,February,Wednesday,High
+727-46-3608,B,Mandalay,Member,Female,Food and beverages, R20.01 ,9,9.0045,189.09,2/6/2019,15:47,Ewallet, R180.09 ,4.761904762, R9.00 ,4.1,February,Wednesday,Low
+669-54-1719,B,Mandalay,Member,Male,Electronic accessories, R18.93 ,6,5.679,119.26,2/10/2019,12:45,Credit card, R113.58 ,4.761904762, R5.68 ,8.1,February,Sunday,Low
+574-22-5561,C,Naypyitaw,Member,Female,Fashion accessories, R82.63 ,10,41.315,867.62,3/19/2019,17:08,Ewallet, R826.30 ,4.761904762, R41.32 ,7.9,March,Tuesday,High
+326-78-5178,C,Naypyitaw,Member,Male,Food and beverages, R91.40 ,7,31.99,671.79,2/3/2019,10:19,Cash, R639.80 ,4.761904762, R31.99 ,9.5,February,Sunday,High
+162-48-8011,A,Yangon,Member,Female,Food and beverages, R44.59 ,5,11.1475,234.1,2/10/2019,15:10,Cash, R222.95 ,4.761904762, R11.15 ,8.5,February,Sunday,Medium
+616-24-2851,B,Mandalay,Member,Female,Fashion accessories, R17.87 ,4,3.574,75.05,3/22/2019,14:42,Ewallet, R71.48 ,4.761904762, R3.57 ,6.5,March,Friday,Low
+778-71-5554,C,Naypyitaw,Member,Male,Fashion accessories, R15.43 ,1,0.7715,16.2,1/25/2019,15:46,Credit card, R15.43 ,4.761904762, R0.77 ,6.1,January,Friday,Low
+242-55-6721,B,Mandalay,Normal,Male,Home and lifestyle, R16.16 ,2,1.616,33.94,3/7/2019,11:49,Ewallet, R32.32 ,4.761904762, R1.62 ,6.5,March,Thursday,Low
+399-46-5918,C,Naypyitaw,Normal,Female,Electronic accessories, R85.98 ,8,34.392,722.23,2/28/2019,19:01,Cash, R687.84 ,4.761904762, R34.39 ,8.2,February,Thursday,High
+106-35-6779,A,Yangon,Member,Male,Home and lifestyle, R44.34 ,2,4.434,93.11,3/27/2019,11:26,Cash, R88.68 ,4.761904762, R4.43 ,5.8,March,Wednesday,Low
+635-40-6220,A,Yangon,Normal,Male,Health and beauty, R89.60 ,8,35.84,752.64,2/7/2019,11:28,Ewallet, R716.80 ,4.761904762, R35.84 ,6.6,February,Thursday,High
+817-48-8732,A,Yangon,Member,Female,Home and lifestyle, R72.35 ,10,36.175,759.68,1/20/2019,15:55,Cash, R723.50 ,4.761904762, R36.18 ,5.4,January,Sunday,High
+120-06-4233,C,Naypyitaw,Normal,Male,Electronic accessories, R30.61 ,6,9.183,192.84,3/12/2019,20:36,Cash, R183.66 ,4.761904762, R9.18 ,9.3,March,Tuesday,Low
+285-68-5083,C,Naypyitaw,Member,Female,Sports and travel, R24.74 ,3,3.711,77.93,2/15/2019,17:47,Credit card, R74.22 ,4.761904762, R3.71 ,10,February,Friday,Low
+803-83-5989,C,Naypyitaw,Normal,Male,Home and lifestyle, R55.73 ,6,16.719,351.1,2/24/2019,10:55,Ewallet, R334.38 ,4.761904762, R16.72 ,7,February,Sunday,Medium
+347-34-2234,B,Mandalay,Member,Female,Sports and travel, R55.07 ,9,24.7815,520.41,2/3/2019,13:40,Ewallet, R495.63 ,4.761904762, R24.78 ,10,February,Sunday,High
+199-75-8169,A,Yangon,Member,Male,Sports and travel, R15.81 ,10,7.905,166.01,3/6/2019,12:27,Credit card, R158.10 ,4.761904762, R7.91 ,8.6,March,Wednesday,Low
+853-23-2453,B,Mandalay,Member,Male,Health and beauty, R75.74 ,4,15.148,318.11,2/14/2019,14:35,Cash, R302.96 ,4.761904762, R15.15 ,7.6,February,Thursday,Medium
+877-22-3308,A,Yangon,Member,Male,Health and beauty, R15.87 ,10,7.935,166.64,3/13/2019,16:40,Cash, R158.70 ,4.761904762, R7.94 ,5.8,March,Wednesday,Low
+838-78-4295,C,Naypyitaw,Normal,Female,Health and beauty, R33.47 ,2,3.347,70.29,2/10/2019,15:43,Ewallet, R66.94 ,4.761904762, R3.35 ,6.7,February,Sunday,Low
+109-28-2512,B,Mandalay,Member,Female,Fashion accessories, R97.61 ,6,29.283,614.94,1/7/2019,15:01,Ewallet, R585.66 ,4.761904762, R29.28 ,9.9,January,Monday,High
+232-11-3025,A,Yangon,Normal,Male,Sports and travel, R78.77 ,10,39.385,827.09,1/24/2019,10:04,Cash, R787.70 ,4.761904762, R39.39 ,6.4,January,Thursday,High
+382-03-4532,A,Yangon,Member,Female,Health and beauty, R18.33 ,1,0.9165,19.25,2/2/2019,18:50,Cash, R18.33 ,4.761904762, R0.92 ,4.3,February,Saturday,Low
+393-65-2792,C,Naypyitaw,Normal,Male,Food and beverages, R89.48 ,10,44.74,939.54,1/6/2019,12:46,Credit card, R894.80 ,4.761904762, R44.74 ,9.6,January,Sunday,High
+796-12-2025,C,Naypyitaw,Normal,Male,Fashion accessories, R62.12 ,10,31.06,652.26,2/11/2019,16:19,Cash, R621.20 ,4.761904762, R31.06 ,5.9,February,Monday,High
+510-95-6347,B,Mandalay,Member,Female,Food and beverages, R48.52 ,3,7.278,152.84,3/5/2019,18:17,Ewallet, R145.56 ,4.761904762, R7.28 ,4,March,Tuesday,Low
+841-35-6630,C,Naypyitaw,Normal,Female,Electronic accessories, R75.91 ,6,22.773,478.23,3/9/2019,18:21,Cash, R455.46 ,4.761904762, R22.77 ,8.7,March,Saturday,Medium
+287-21-9091,A,Yangon,Normal,Male,Home and lifestyle, R74.67 ,9,33.6015,705.63,1/22/2019,10:55,Ewallet, R672.03 ,4.761904762, R33.60 ,9.4,January,Tuesday,High
+732-94-0499,C,Naypyitaw,Normal,Female,Electronic accessories, R41.65 ,10,20.825,437.33,1/13/2019,17:04,Credit card, R416.50 ,4.761904762, R20.83 ,5.4,January,Sunday,Medium
+263-10-3913,C,Naypyitaw,Member,Male,Fashion accessories, R49.04 ,9,22.068,463.43,1/9/2019,14:20,Credit card, R441.36 ,4.761904762, R22.07 ,8.6,January,Wednesday,Medium
+381-20-0914,A,Yangon,Member,Female,Fashion accessories, R20.01 ,9,9.0045,189.09,1/12/2019,15:48,Credit card, R180.09 ,4.761904762, R9.00 ,5.7,January,Saturday,Low
+829-49-1914,C,Naypyitaw,Member,Female,Food and beverages, R78.31 ,10,39.155,822.26,3/5/2019,16:24,Ewallet, R783.10 ,4.761904762, R39.16 ,6.6,March,Tuesday,High
+756-01-7507,C,Naypyitaw,Normal,Female,Health and beauty, R20.38 ,5,5.095,107,1/22/2019,18:56,Cash, R101.90 ,4.761904762, R5.10 ,6,January,Tuesday,Low
+870-72-4431,C,Naypyitaw,Normal,Female,Health and beauty, R99.19 ,6,29.757,624.9,1/21/2019,14:42,Credit card, R595.14 ,4.761904762, R29.76 ,5.5,January,Monday,High
+847-38-7188,B,Mandalay,Normal,Female,Food and beverages, R96.68 ,3,14.502,304.54,1/26/2019,19:56,Ewallet, R290.04 ,4.761904762, R14.50 ,6.4,January,Saturday,Medium
+480-63-2856,C,Naypyitaw,Normal,Male,Food and beverages, R19.25 ,8,7.7,161.7,1/23/2019,18:37,Ewallet, R154.00 ,4.761904762, R7.70 ,6.6,January,Wednesday,Low
+787-56-0757,C,Naypyitaw,Member,Female,Food and beverages, R80.36 ,4,16.072,337.51,2/23/2019,18:45,Credit card, R321.44 ,4.761904762, R16.07 ,8.3,February,Saturday,Medium
+360-39-5055,C,Naypyitaw,Member,Male,Sports and travel, R48.91 ,5,12.2275,256.78,3/9/2019,10:17,Cash, R244.55 ,4.761904762, R12.23 ,6.6,March,Saturday,Medium
+730-50-9884,C,Naypyitaw,Normal,Female,Sports and travel, R83.06 ,7,29.071,610.49,3/5/2019,14:31,Ewallet, R581.42 ,4.761904762, R29.07 ,4,March,Tuesday,High
+362-58-8315,C,Naypyitaw,Normal,Male,Fashion accessories, R76.52 ,5,19.13,401.73,3/25/2019,10:23,Cash, R382.60 ,4.761904762, R19.13 ,9.9,March,Monday,Medium
+633-44-8566,A,Yangon,Member,Male,Food and beverages, R49.38 ,7,17.283,362.94,3/27/2019,20:35,Credit card, R345.66 ,4.761904762, R17.28 ,7.3,March,Wednesday,Medium
+504-35-8843,A,Yangon,Normal,Male,Sports and travel, R42.47 ,1,2.1235,44.59,1/2/2019,16:57,Cash, R42.47 ,4.761904762, R2.12 ,5.7,January,Wednesday,Low
+318-68-5053,B,Mandalay,Normal,Female,Health and beauty, R76.99 ,6,23.097,485.04,2/27/2019,17:55,Cash, R461.94 ,4.761904762, R23.10 ,6.1,February,Wednesday,Medium
+565-80-5980,C,Naypyitaw,Member,Female,Home and lifestyle, R47.38 ,4,9.476,199,1/23/2019,10:25,Cash, R189.52 ,4.761904762, R9.48 ,7.1,January,Wednesday,Low
+225-32-0908,C,Naypyitaw,Normal,Female,Sports and travel, R44.86 ,10,22.43,471.03,1/26/2019,19:54,Ewallet, R448.60 ,4.761904762, R22.43 ,8.2,January,Saturday,Medium
+873-51-0671,A,Yangon,Member,Female,Sports and travel, R21.98 ,7,7.693,161.55,1/10/2019,16:42,Ewallet, R153.86 ,4.761904762, R7.69 ,5.1,January,Thursday,Low
+152-08-9985,B,Mandalay,Member,Male,Health and beauty, R64.36 ,9,28.962,608.2,3/12/2019,12:09,Credit card, R579.24 ,4.761904762, R28.96 ,8.6,March,Tuesday,High
+512-91-0811,C,Naypyitaw,Normal,Male,Health and beauty, R89.75 ,1,4.4875,94.24,2/6/2019,20:05,Credit card, R89.75 ,4.761904762, R4.49 ,6.6,February,Wednesday,Low
+594-34-4444,A,Yangon,Normal,Male,Electronic accessories, R97.16 ,1,4.858,102.02,3/8/2019,20:38,Ewallet, R97.16 ,4.761904762, R4.86 ,7.2,March,Friday,Low
+766-85-7061,B,Mandalay,Normal,Male,Health and beauty, R87.87 ,10,43.935,922.64,3/29/2019,10:25,Ewallet, R878.70 ,4.761904762, R43.94 ,5.1,March,Friday,High
+871-39-9221,C,Naypyitaw,Normal,Female,Electronic accessories, R12.45 ,6,3.735,78.44,2/9/2019,13:11,Cash, R74.70 ,4.761904762, R3.74 ,4.1,February,Saturday,Low
+865-92-6136,A,Yangon,Normal,Male,Food and beverages, R52.75 ,3,7.9125,166.16,3/23/2019,10:16,Ewallet, R158.25 ,4.761904762, R7.91 ,9.3,March,Saturday,Low
+733-01-9107,B,Mandalay,Normal,Male,Home and lifestyle, R82.70 ,6,24.81,521.01,3/5/2019,18:14,Cash, R496.20 ,4.761904762, R24.81 ,7.4,March,Tuesday,High
+163-56-7055,C,Naypyitaw,Member,Male,Fashion accessories, R48.71 ,1,2.4355,51.15,3/26/2019,19:20,Cash, R48.71 ,4.761904762, R2.44 ,4.1,March,Tuesday,Low
+189-98-2939,C,Naypyitaw,Normal,Male,Fashion accessories, R78.55 ,9,35.3475,742.3,3/1/2019,13:22,Cash, R706.95 ,4.761904762, R35.35 ,7.2,March,Friday,High
+551-21-3069,C,Naypyitaw,Normal,Female,Electronic accessories, R23.07 ,9,10.3815,218.01,2/1/2019,11:27,Cash, R207.63 ,4.761904762, R10.38 ,4.9,February,Friday,Medium
+212-62-1842,A,Yangon,Normal,Male,Food and beverages, R58.26 ,6,17.478,367.04,3/28/2019,16:44,Cash, R349.56 ,4.761904762, R17.48 ,9.9,March,Thursday,Medium
+716-39-1409,B,Mandalay,Normal,Male,Health and beauty, R30.35 ,7,10.6225,223.07,3/19/2019,18:19,Cash, R212.45 ,4.761904762, R10.62 ,8,March,Tuesday,Medium
+704-48-3927,A,Yangon,Member,Male,Electronic accessories, R88.67 ,10,44.335,931.04,1/12/2019,14:50,Ewallet, R886.70 ,4.761904762, R44.34 ,7.3,January,Saturday,High
+628-34-3388,C,Naypyitaw,Normal,Male,Fashion accessories, R27.38 ,6,8.214,172.49,1/5/2019,20:54,Credit card, R164.28 ,4.761904762, R8.21 ,7.9,January,Saturday,Low
+630-74-5166,A,Yangon,Normal,Male,Sports and travel, R62.13 ,6,18.639,391.42,3/22/2019,20:19,Cash, R372.78 ,4.761904762, R18.64 ,7.4,March,Friday,Medium
+588-01-7461,C,Naypyitaw,Normal,Female,Food and beverages, R33.98 ,9,15.291,321.11,3/24/2019,10:43,Cash, R305.82 ,4.761904762, R15.29 ,4.2,March,Sunday,Medium
+861-77-0145,C,Naypyitaw,Member,Male,Electronic accessories, R81.97 ,10,40.985,860.69,3/3/2019,14:30,Cash, R819.70 ,4.761904762, R40.99 ,9.2,March,Sunday,High
+479-26-8945,B,Mandalay,Member,Female,Sports and travel, R16.49 ,2,1.649,34.63,2/5/2019,11:32,Ewallet, R32.98 ,4.761904762, R1.65 ,4.6,February,Tuesday,Low
+210-67-5886,C,Naypyitaw,Member,Female,Health and beauty, R98.21 ,3,14.7315,309.36,2/5/2019,10:41,Credit card, R294.63 ,4.761904762, R14.73 ,7.8,February,Tuesday,Medium
+227-78-1148,B,Mandalay,Normal,Female,Fashion accessories, R72.84 ,7,25.494,535.37,2/15/2019,12:44,Cash, R509.88 ,4.761904762, R25.49 ,8.4,February,Friday,High
+645-44-1170,A,Yangon,Member,Male,Home and lifestyle, R58.07 ,9,26.1315,548.76,1/19/2019,20:07,Ewallet, R522.63 ,4.761904762, R26.13 ,4.3,January,Saturday,High
+237-01-6122,C,Naypyitaw,Member,Female,Home and lifestyle, R80.79 ,9,36.3555,763.47,2/1/2019,20:31,Credit card, R727.11 ,4.761904762, R36.36 ,9.5,February,Friday,High
+225-98-1496,C,Naypyitaw,Normal,Female,Fashion accessories, R27.02 ,3,4.053,85.11,3/2/2019,13:01,Credit card, R81.06 ,4.761904762, R4.05 ,7.1,March,Saturday,Low
+291-32-1427,B,Mandalay,Member,Male,Fashion accessories, R21.94 ,5,5.485,115.19,3/5/2019,12:29,Ewallet, R109.70 ,4.761904762, R5.49 ,5.3,March,Tuesday,Low
+659-65-8956,B,Mandalay,Member,Male,Fashion accessories, R51.36 ,1,2.568,53.93,1/16/2019,15:26,Ewallet, R51.36 ,4.761904762, R2.57 ,5.2,January,Wednesday,Low
+642-32-2990,A,Yangon,Normal,Female,Food and beverages, R10.96 ,10,5.48,115.08,2/2/2019,20:48,Ewallet, R109.60 ,4.761904762, R5.48 ,6,February,Saturday,Low
+378-24-2715,B,Mandalay,Normal,Male,Home and lifestyle, R53.44 ,2,5.344,112.22,1/20/2019,20:38,Ewallet, R106.88 ,4.761904762, R5.34 ,4.1,January,Sunday,Low
+638-60-7125,A,Yangon,Normal,Female,Electronic accessories, R99.56 ,8,39.824,836.3,2/14/2019,17:03,Credit card, R796.48 ,4.761904762, R39.82 ,5.2,February,Thursday,High
+659-36-1684,C,Naypyitaw,Member,Male,Sports and travel, R57.12 ,7,19.992,419.83,1/12/2019,12:02,Credit card, R399.84 ,4.761904762, R19.99 ,6.5,January,Saturday,Medium
+219-22-9386,B,Mandalay,Member,Male,Sports and travel, R99.96 ,9,44.982,944.62,3/9/2019,17:26,Credit card, R899.64 ,4.761904762, R44.98 ,4.2,March,Saturday,High
+336-78-2147,C,Naypyitaw,Member,Male,Home and lifestyle, R63.91 ,8,25.564,536.84,3/13/2019,19:52,Credit card, R511.28 ,4.761904762, R25.56 ,4.6,March,Wednesday,High
+268-27-6179,B,Mandalay,Member,Female,Fashion accessories, R56.47 ,8,22.588,474.35,3/9/2019,14:57,Ewallet, R451.76 ,4.761904762, R22.59 ,7.3,March,Saturday,Medium
+668-90-8900,A,Yangon,Normal,Female,Home and lifestyle, R93.69 ,7,32.7915,688.62,3/10/2019,18:44,Credit card, R655.83 ,4.761904762, R32.79 ,4.5,March,Sunday,High
+870-54-3162,A,Yangon,Normal,Female,Sports and travel, R32.25 ,5,8.0625,169.31,1/27/2019,13:26,Cash, R161.25 ,4.761904762, R8.06 ,9,January,Sunday,Low
+189-08-9157,C,Naypyitaw,Normal,Female,Fashion accessories, R31.73 ,9,14.2785,299.85,1/8/2019,16:17,Credit card, R285.57 ,4.761904762, R14.28 ,5.9,January,Tuesday,Medium
+663-86-9076,C,Naypyitaw,Member,Female,Food and beverages, R68.54 ,8,27.416,575.74,1/8/2019,15:57,Ewallet, R548.32 ,4.761904762, R27.42 ,8.5,January,Tuesday,High
+549-84-7482,B,Mandalay,Normal,Female,Sports and travel, R90.28 ,9,40.626,853.15,2/8/2019,11:15,Ewallet, R812.52 ,4.761904762, R40.63 ,7.2,February,Friday,High
+191-10-6171,B,Mandalay,Normal,Female,Fashion accessories, R39.62 ,7,13.867,291.21,1/25/2019,13:18,Cash, R277.34 ,4.761904762, R13.87 ,7.5,January,Friday,Medium
+802-70-5316,A,Yangon,Member,Female,Sports and travel, R92.13 ,6,27.639,580.42,3/6/2019,20:34,Cash, R552.78 ,4.761904762, R27.64 ,8.3,March,Wednesday,High
+695-51-0018,B,Mandalay,Normal,Female,Sports and travel, R34.84 ,4,6.968,146.33,2/10/2019,18:36,Cash, R139.36 ,4.761904762, R6.97 ,7.4,February,Sunday,Low
+590-83-4591,B,Mandalay,Member,Male,Electronic accessories, R87.45 ,6,26.235,550.94,2/17/2019,14:40,Credit card, R524.70 ,4.761904762, R26.24 ,8.8,February,Sunday,High
+483-71-1164,C,Naypyitaw,Normal,Female,Health and beauty, R81.30 ,6,24.39,512.19,3/8/2019,16:43,Ewallet, R487.80 ,4.761904762, R24.39 ,5.3,March,Friday,High
+597-78-7908,C,Naypyitaw,Normal,Male,Fashion accessories, R90.22 ,3,13.533,284.19,2/18/2019,19:39,Cash, R270.66 ,4.761904762, R13.53 ,6.2,February,Monday,Medium
+700-81-1757,A,Yangon,Normal,Female,Electronic accessories, R26.31 ,5,6.5775,138.13,1/18/2019,20:59,Credit card, R131.55 ,4.761904762, R6.58 ,8.8,January,Friday,Low
+354-39-5160,A,Yangon,Member,Female,Home and lifestyle, R34.42 ,6,10.326,216.85,2/18/2019,15:39,Cash, R206.52 ,4.761904762, R10.33 ,9.8,February,Monday,Medium
+241-72-9525,B,Mandalay,Normal,Male,Sports and travel, R51.91 ,10,25.955,545.06,2/16/2019,12:21,Cash, R519.10 ,4.761904762, R25.96 ,8.2,February,Saturday,High
+575-30-8091,A,Yangon,Normal,Male,Sports and travel, R72.50 ,8,29,609,3/16/2019,19:25,Ewallet, R580.00 ,4.761904762, R29.00 ,9.2,March,Saturday,High
+731-81-9469,C,Naypyitaw,Member,Female,Sports and travel, R89.80 ,10,44.9,942.9,1/23/2019,13:00,Credit card, R898.00 ,4.761904762, R44.90 ,5.4,January,Wednesday,High
+280-17-4359,C,Naypyitaw,Member,Male,Health and beauty, R90.50 ,10,45.25,950.25,1/25/2019,13:48,Cash, R905.00 ,4.761904762, R45.25 ,8.1,January,Friday,High
+338-65-2210,C,Naypyitaw,Member,Female,Health and beauty, R68.60 ,10,34.3,720.3,2/5/2019,19:57,Cash, R686.00 ,4.761904762, R34.30 ,9.1,February,Tuesday,High
+488-25-4221,C,Naypyitaw,Member,Female,Food and beverages, R30.41 ,1,1.5205,31.93,2/22/2019,10:36,Credit card, R30.41 ,4.761904762, R1.52 ,8.4,February,Friday,Low
+239-10-7476,A,Yangon,Normal,Female,Home and lifestyle, R77.95 ,6,23.385,491.09,1/21/2019,16:37,Ewallet, R467.70 ,4.761904762, R23.39 ,8,January,Monday,Medium
+458-41-1477,C,Naypyitaw,Normal,Female,Health and beauty, R46.26 ,6,13.878,291.44,3/8/2019,17:11,Credit card, R277.56 ,4.761904762, R13.88 ,9.5,March,Friday,Medium
+685-64-1609,A,Yangon,Member,Female,Fashion accessories, R30.14 ,10,15.07,316.47,2/10/2019,12:28,Ewallet, R301.40 ,4.761904762, R15.07 ,9.2,February,Sunday,Medium
+568-90-5112,C,Naypyitaw,Normal,Male,Health and beauty, R66.14 ,4,13.228,277.79,3/19/2019,12:46,Credit card, R264.56 ,4.761904762, R13.23 ,5.6,March,Tuesday,Medium
+262-47-2794,B,Mandalay,Member,Male,Home and lifestyle, R71.86 ,8,28.744,603.62,3/6/2019,15:07,Credit card, R574.88 ,4.761904762, R28.74 ,6.2,March,Wednesday,High
+238-49-0436,A,Yangon,Normal,Male,Health and beauty, R32.46 ,8,12.984,272.66,3/27/2019,13:48,Credit card, R259.68 ,4.761904762, R12.98 ,4.9,March,Wednesday,Medium
+608-96-3517,B,Mandalay,Member,Female,Fashion accessories, R91.54 ,4,18.308,384.47,3/23/2019,19:20,Credit card, R366.16 ,4.761904762, R18.31 ,4.8,March,Saturday,Medium
+584-86-7256,C,Naypyitaw,Member,Male,Sports and travel, R34.56 ,7,12.096,254.02,3/11/2019,16:07,Credit card, R241.92 ,4.761904762, R12.10 ,7.3,March,Monday,Medium
+746-94-0204,A,Yangon,Normal,Male,Fashion accessories, R83.24 ,9,37.458,786.62,1/29/2019,11:56,Credit card, R749.16 ,4.761904762, R37.46 ,7.4,January,Tuesday,High
+214-17-6927,C,Naypyitaw,Normal,Female,Food and beverages, R16.48 ,6,4.944,103.82,2/7/2019,18:23,Ewallet, R98.88 ,4.761904762, R4.94 ,9.9,February,Thursday,Low
+400-89-4171,C,Naypyitaw,Normal,Female,Sports and travel, R80.97 ,8,32.388,680.15,1/28/2019,13:05,Cash, R647.76 ,4.761904762, R32.39 ,9.3,January,Monday,High
+782-95-9291,A,Yangon,Member,Male,Food and beverages, R92.29 ,5,23.0725,484.52,2/20/2019,15:55,Credit card, R461.45 ,4.761904762, R23.07 ,9,February,Wednesday,Medium
+279-74-2924,B,Mandalay,Member,Male,Electronic accessories, R72.17 ,1,3.6085,75.78,1/4/2019,19:40,Cash, R72.17 ,4.761904762, R3.61 ,6.1,January,Friday,Low
+307-85-2293,B,Mandalay,Normal,Male,Home and lifestyle, R50.28 ,5,12.57,263.97,3/7/2019,13:58,Ewallet, R251.40 ,4.761904762, R12.57 ,9.7,March,Thursday,Medium
+743-04-1105,B,Mandalay,Member,Male,Health and beauty, R97.22 ,9,43.749,918.73,3/30/2019,14:43,Ewallet, R874.98 ,4.761904762, R43.75 ,6,March,Saturday,High
+423-57-2993,B,Mandalay,Normal,Male,Sports and travel, R93.39 ,6,28.017,588.36,3/27/2019,19:18,Ewallet, R560.34 ,4.761904762, R28.02 ,10,March,Wednesday,High
+894-41-5205,C,Naypyitaw,Normal,Female,Food and beverages, R43.18 ,8,17.272,362.71,1/19/2019,19:39,Credit card, R345.44 ,4.761904762, R17.27 ,8.3,January,Saturday,Medium
+275-28-0149,A,Yangon,Normal,Male,Sports and travel, R63.69 ,1,3.1845,66.87,2/25/2019,16:21,Cash, R63.69 ,4.761904762, R3.18 ,6,February,Monday,Low
+101-17-6199,A,Yangon,Normal,Male,Food and beverages, R45.79 ,7,16.0265,336.56,3/13/2019,19:44,Credit card, R320.53 ,4.761904762, R16.03 ,7,March,Wednesday,Medium
+423-80-0988,C,Naypyitaw,Normal,Male,Sports and travel, R76.40 ,2,7.64,160.44,1/30/2019,19:42,Ewallet, R152.80 ,4.761904762, R7.64 ,6.5,January,Wednesday,Low
+548-46-9322,B,Mandalay,Normal,Male,Food and beverages, R39.90 ,10,19.95,418.95,2/20/2019,15:24,Credit card, R399.00 ,4.761904762, R19.95 ,5.9,February,Wednesday,Medium
+505-02-0892,B,Mandalay,Member,Male,Health and beauty, R42.57 ,8,17.028,357.59,2/25/2019,14:12,Ewallet, R340.56 ,4.761904762, R17.03 ,5.6,February,Monday,Medium
+234-65-2137,C,Naypyitaw,Normal,Male,Home and lifestyle, R95.58 ,10,47.79,"1,003.59",1/16/2019,13:32,Cash, R955.80 ,4.761904762, R47.79 ,4.8,January,Wednesday,High
+687-47-8271,A,Yangon,Normal,Male,Fashion accessories, R98.98 ,10,49.49,"1,039.29",2/8/2019,16:20,Credit card, R989.80 ,4.761904762, R49.49 ,8.7,February,Friday,High
+796-32-9050,A,Yangon,Normal,Male,Food and beverages, R51.28 ,6,15.384,323.06,1/19/2019,16:31,Cash, R307.68 ,4.761904762, R15.38 ,6.5,January,Saturday,Medium
+105-31-1824,A,Yangon,Member,Male,Sports and travel, R69.52 ,7,24.332,510.97,2/1/2019,15:10,Credit card, R486.64 ,4.761904762, R24.33 ,8.5,February,Friday,High
+249-42-3782,A,Yangon,Normal,Male,Health and beauty, R70.01 ,5,17.5025,367.55,1/3/2019,11:36,Ewallet, R350.05 ,4.761904762, R17.50 ,5.5,January,Thursday,Medium
+316-55-4634,B,Mandalay,Member,Male,Food and beverages, R80.05 ,5,20.0125,420.26,1/26/2019,12:45,Credit card, R400.25 ,4.761904762, R20.01 ,9.4,January,Saturday,Medium
+733-33-4967,C,Naypyitaw,Normal,Male,Electronic accessories, R20.85 ,8,8.34,175.14,3/3/2019,19:17,Cash, R166.80 ,4.761904762, R8.34 ,6.3,March,Sunday,Low
+608-27-6295,B,Mandalay,Member,Male,Electronic accessories, R52.89 ,6,15.867,333.21,1/19/2019,17:34,Credit card, R317.34 ,4.761904762, R15.87 ,9.8,January,Saturday,Medium
+414-12-7047,B,Mandalay,Normal,Male,Food and beverages, R19.79 ,8,7.916,166.24,1/18/2019,12:04,Ewallet, R158.32 ,4.761904762, R7.92 ,8.7,January,Friday,Low
+827-26-2100,A,Yangon,Member,Male,Home and lifestyle, R33.84 ,9,15.228,319.79,3/21/2019,16:21,Ewallet, R304.56 ,4.761904762, R15.23 ,8.8,March,Thursday,Medium
+175-54-2529,A,Yangon,Member,Male,Food and beverages, R22.17 ,8,8.868,186.23,3/3/2019,17:01,Credit card, R177.36 ,4.761904762, R8.87 ,9.6,March,Sunday,Low
+139-52-2867,C,Naypyitaw,Normal,Female,Fashion accessories, R22.51 ,7,7.8785,165.45,2/13/2019,10:50,Credit card, R157.57 ,4.761904762, R7.88 ,4.8,February,Wednesday,Low
+407-63-8975,A,Yangon,Normal,Male,Food and beverages, R73.88 ,6,22.164,465.44,3/23/2019,19:16,Ewallet, R443.28 ,4.761904762, R22.16 ,4.4,March,Saturday,Medium
+342-65-4817,C,Naypyitaw,Member,Male,Health and beauty, R86.80 ,3,13.02,273.42,1/28/2019,16:47,Ewallet, R260.40 ,4.761904762, R13.02 ,9.9,January,Monday,Medium
+130-98-8941,C,Naypyitaw,Normal,Male,Fashion accessories, R64.26 ,7,22.491,472.31,2/9/2019,10:00,Cash, R449.82 ,4.761904762, R22.49 ,5.7,February,Saturday,Medium
+434-83-9547,C,Naypyitaw,Member,Male,Food and beverages, R38.47 ,8,15.388,323.15,1/23/2019,11:51,Cash, R307.76 ,4.761904762, R15.39 ,7.7,January,Wednesday,Medium
+851-28-6367,A,Yangon,Member,Male,Sports and travel, R15.50 ,10,7.75,162.75,3/23/2019,10:55,Ewallet, R155.00 ,4.761904762, R7.75 ,8,March,Saturday,Low
+824-88-3614,C,Naypyitaw,Normal,Male,Health and beauty, R34.31 ,8,13.724,288.2,1/25/2019,15:00,Ewallet, R274.48 ,4.761904762, R13.72 ,5.7,January,Friday,Medium
+586-25-0848,A,Yangon,Normal,Female,Sports and travel, R12.34 ,7,4.319,90.7,3/4/2019,11:19,Credit card, R86.38 ,4.761904762, R4.32 ,6.7,March,Monday,Low
+895-66-0685,B,Mandalay,Member,Male,Food and beverages, R18.08 ,3,2.712,56.95,3/5/2019,19:46,Ewallet, R54.24 ,4.761904762, R2.71 ,8,March,Tuesday,Low
+305-14-0245,B,Mandalay,Member,Female,Home and lifestyle, R94.49 ,8,37.796,793.72,3/3/2019,19:00,Ewallet, R755.92 ,4.761904762, R37.80 ,7.5,March,Sunday,High
+732-04-5373,B,Mandalay,Member,Male,Home and lifestyle, R46.47 ,4,9.294,195.17,2/8/2019,10:53,Cash, R185.88 ,4.761904762, R9.29 ,7,February,Friday,Low
+400-60-7251,A,Yangon,Normal,Male,Home and lifestyle, R74.07 ,1,3.7035,77.77,2/10/2019,12:50,Ewallet, R74.07 ,4.761904762, R3.70 ,9.9,February,Sunday,Low
+593-65-1552,C,Naypyitaw,Normal,Female,Home and lifestyle, R69.81 ,4,13.962,293.2,1/28/2019,20:50,Credit card, R279.24 ,4.761904762, R13.96 ,5.9,January,Monday,Medium
+284-34-9626,B,Mandalay,Normal,Female,Home and lifestyle, R77.04 ,3,11.556,242.68,2/11/2019,10:39,Credit card, R231.12 ,4.761904762, R11.56 ,7.2,February,Monday,Medium
+437-58-8131,B,Mandalay,Normal,Female,Fashion accessories, R73.52 ,2,7.352,154.39,1/15/2019,13:41,Ewallet, R147.04 ,4.761904762, R7.35 ,4.6,January,Tuesday,Low
+286-43-6208,C,Naypyitaw,Normal,Female,Food and beverages, R87.80 ,9,39.51,829.71,3/16/2019,19:08,Cash, R790.20 ,4.761904762, R39.51 ,9.2,March,Saturday,High
+641-43-2399,B,Mandalay,Normal,Male,Home and lifestyle, R25.55 ,4,5.11,107.31,1/26/2019,20:23,Ewallet, R102.20 ,4.761904762, R5.11 ,5.7,January,Saturday,Low
+831-07-6050,A,Yangon,Normal,Male,Electronic accessories, R32.71 ,5,8.1775,171.73,3/19/2019,11:30,Credit card, R163.55 ,4.761904762, R8.18 ,9.9,March,Tuesday,Low
+556-86-3144,C,Naypyitaw,Member,Female,Fashion accessories, R74.29 ,1,3.7145,78,1/13/2019,19:30,Cash, R74.29 ,4.761904762, R3.71 ,5,January,Sunday,Low
+848-24-9445,C,Naypyitaw,Member,Male,Health and beauty, R43.70 ,2,4.37,91.77,3/26/2019,18:03,Cash, R87.40 ,4.761904762, R4.37 ,4.9,March,Tuesday,Low
+856-22-8149,A,Yangon,Normal,Female,Home and lifestyle, R25.29 ,1,1.2645,26.55,3/23/2019,10:13,Ewallet, R25.29 ,4.761904762, R1.26 ,6.1,March,Saturday,Low
+699-01-4164,C,Naypyitaw,Normal,Male,Health and beauty, R41.50 ,4,8.3,174.3,3/12/2019,19:58,Credit card, R166.00 ,4.761904762, R8.30 ,8.2,March,Tuesday,Low
+420-11-4919,C,Naypyitaw,Member,Female,Food and beverages, R71.39 ,5,17.8475,374.8,2/17/2019,19:57,Credit card, R356.95 ,4.761904762, R17.85 ,5.5,February,Sunday,Medium
+606-80-4905,C,Naypyitaw,Member,Female,Sports and travel, R19.15 ,6,5.745,120.65,1/29/2019,10:01,Credit card, R114.90 ,4.761904762, R5.75 ,6.8,January,Tuesday,Low
+542-41-0513,B,Mandalay,Member,Female,Electronic accessories, R57.49 ,4,11.498,241.46,3/15/2019,11:57,Cash, R229.96 ,4.761904762, R11.50 ,6.6,March,Friday,Medium
+426-39-2418,C,Naypyitaw,Normal,Male,Electronic accessories, R61.41 ,7,21.4935,451.36,1/14/2019,10:02,Cash, R429.87 ,4.761904762, R21.49 ,9.8,January,Monday,Medium
+875-46-5808,B,Mandalay,Member,Male,Health and beauty, R25.90 ,10,12.95,271.95,2/6/2019,14:51,Ewallet, R259.00 ,4.761904762, R12.95 ,8.7,February,Wednesday,Medium
+394-43-4238,B,Mandalay,Member,Male,Home and lifestyle, R17.77 ,5,4.4425,93.29,2/15/2019,12:42,Credit card, R88.85 ,4.761904762, R4.44 ,5.4,February,Friday,Low
+749-24-1565,A,Yangon,Normal,Female,Health and beauty, R23.03 ,9,10.3635,217.63,1/3/2019,12:02,Ewallet, R207.27 ,4.761904762, R10.36 ,7.9,January,Thursday,Medium
+672-51-8681,C,Naypyitaw,Member,Female,Electronic accessories, R66.65 ,9,29.9925,629.84,1/4/2019,18:19,Credit card, R599.85 ,4.761904762, R29.99 ,9.7,January,Friday,High
+263-87-5680,C,Naypyitaw,Member,Female,Home and lifestyle, R28.53 ,10,14.265,299.57,3/18/2019,17:38,Ewallet, R285.30 ,4.761904762, R14.27 ,7.8,March,Monday,Medium
+573-58-9734,B,Mandalay,Normal,Female,Fashion accessories, R30.37 ,3,4.5555,95.67,3/28/2019,13:41,Ewallet, R91.11 ,4.761904762, R4.56 ,5.1,March,Thursday,Low
+817-69-8206,B,Mandalay,Normal,Female,Electronic accessories, R99.73 ,9,44.8785,942.45,3/2/2019,19:42,Credit card, R897.57 ,4.761904762, R44.88 ,6.5,March,Saturday,High
+888-02-0338,A,Yangon,Normal,Male,Electronic accessories, R26.23 ,9,11.8035,247.87,1/25/2019,20:24,Ewallet, R236.07 ,4.761904762, R11.80 ,5.9,January,Friday,Medium
+677-11-0152,C,Naypyitaw,Normal,Female,Food and beverages, R93.26 ,9,41.967,881.31,1/16/2019,18:08,Cash, R839.34 ,4.761904762, R41.97 ,8.8,January,Wednesday,High
+142-63-6033,B,Mandalay,Normal,Male,Home and lifestyle, R92.36 ,5,23.09,484.89,3/20/2019,19:17,Ewallet, R461.80 ,4.761904762, R23.09 ,4.9,March,Wednesday,Medium
+656-16-1063,B,Mandalay,Normal,Male,Sports and travel, R46.42 ,3,6.963,146.22,1/4/2019,13:24,Credit card, R139.26 ,4.761904762, R6.96 ,4.4,January,Friday,Low
+891-58-8335,B,Mandalay,Member,Female,Sports and travel, R29.61 ,7,10.3635,217.63,3/11/2019,15:53,Cash, R207.27 ,4.761904762, R10.36 ,6.5,March,Monday,Medium
+802-43-8934,A,Yangon,Normal,Male,Home and lifestyle, R18.28 ,1,0.914,19.19,3/22/2019,15:05,Credit card, R18.28 ,4.761904762, R0.91 ,8.3,March,Friday,Low
+560-30-5617,B,Mandalay,Normal,Female,Sports and travel, R24.77 ,5,6.1925,130.04,3/24/2019,18:27,Cash, R123.85 ,4.761904762, R6.19 ,8.5,March,Sunday,Low
+319-74-2561,A,Yangon,Member,Female,Electronic accessories, R94.64 ,3,14.196,298.12,2/21/2019,16:55,Cash, R283.92 ,4.761904762, R14.20 ,5.5,February,Thursday,Medium
+549-03-9315,B,Mandalay,Normal,Male,Fashion accessories, R94.87 ,8,37.948,796.91,2/12/2019,12:58,Ewallet, R758.96 ,4.761904762, R37.95 ,8.7,February,Tuesday,High
+790-29-1172,B,Mandalay,Normal,Female,Food and beverages, R57.34 ,3,8.601,180.62,3/10/2019,18:59,Credit card, R172.02 ,4.761904762, R8.60 ,7.9,March,Sunday,Low
+239-36-3640,B,Mandalay,Normal,Male,Electronic accessories, R45.35 ,6,13.605,285.71,1/31/2019,13:44,Ewallet, R272.10 ,4.761904762, R13.61 ,6.1,January,Thursday,Medium
+468-01-2051,B,Mandalay,Normal,Male,Food and beverages, R62.08 ,7,21.728,456.29,3/6/2019,13:46,Ewallet, R434.56 ,4.761904762, R21.73 ,5.4,March,Wednesday,Medium
+389-25-3394,C,Naypyitaw,Normal,Male,Electronic accessories, R11.81 ,5,2.9525,62,2/17/2019,18:06,Cash, R59.05 ,4.761904762, R2.95 ,9.4,February,Sunday,Low
+279-62-1445,C,Naypyitaw,Member,Female,Fashion accessories, R12.54 ,1,0.627,13.17,2/21/2019,12:38,Cash, R12.54 ,4.761904762, R0.63 ,8.2,February,Thursday,Low
+213-72-6612,A,Yangon,Normal,Male,Food and beverages, R43.25 ,2,4.325,90.83,3/20/2019,15:56,Cash, R86.50 ,4.761904762, R4.33 ,6.2,March,Wednesday,Low
+746-68-6593,C,Naypyitaw,Member,Female,Sports and travel, R87.16 ,2,8.716,183.04,1/11/2019,14:29,Credit card, R174.32 ,4.761904762, R8.72 ,9.7,January,Friday,Low
+836-82-5858,B,Mandalay,Member,Male,Health and beauty, R69.37 ,9,31.2165,655.55,1/26/2019,19:14,Ewallet, R624.33 ,4.761904762, R31.22 ,4,January,Saturday,High
+583-72-1480,C,Naypyitaw,Member,Male,Electronic accessories, R37.06 ,4,7.412,155.65,1/31/2019,16:24,Ewallet, R148.24 ,4.761904762, R7.41 ,9.7,January,Thursday,Low
+466-61-5506,B,Mandalay,Member,Female,Electronic accessories, R90.70 ,6,27.21,571.41,2/26/2019,10:52,Cash, R544.20 ,4.761904762, R27.21 ,5.3,February,Tuesday,High
+721-86-6247,A,Yangon,Normal,Female,Home and lifestyle, R63.42 ,8,25.368,532.73,3/11/2019,12:55,Ewallet, R507.36 ,4.761904762, R25.37 ,7.4,March,Monday,High
+289-65-5721,B,Mandalay,Normal,Female,Fashion accessories, R81.37 ,2,8.137,170.88,1/26/2019,19:28,Cash, R162.74 ,4.761904762, R8.14 ,6.5,January,Saturday,Low
+545-46-3100,B,Mandalay,Member,Female,Electronic accessories, R10.59 ,3,1.5885,33.36,3/12/2019,13:52,Credit card, R31.77 ,4.761904762, R1.59 ,8.7,March,Tuesday,Low
+418-02-5978,B,Mandalay,Normal,Female,Health and beauty, R84.09 ,9,37.8405,794.65,2/11/2019,10:54,Cash, R756.81 ,4.761904762, R37.84 ,8,February,Monday,High
+269-04-5750,B,Mandalay,Member,Male,Fashion accessories, R73.82 ,4,14.764,310.04,2/21/2019,18:31,Cash, R295.28 ,4.761904762, R14.76 ,6.7,February,Thursday,Medium
+157-13-5295,A,Yangon,Member,Male,Health and beauty, R51.94 ,10,25.97,545.37,3/9/2019,18:24,Ewallet, R519.40 ,4.761904762, R25.97 ,6.5,March,Saturday,High
+645-78-8093,A,Yangon,Normal,Female,Sports and travel, R93.14 ,2,9.314,195.59,1/20/2019,18:09,Ewallet, R186.28 ,4.761904762, R9.31 ,4.1,January,Sunday,Low
+211-30-9270,C,Naypyitaw,Normal,Male,Health and beauty, R17.41 ,5,4.3525,91.4,1/28/2019,15:16,Credit card, R87.05 ,4.761904762, R4.35 ,4.9,January,Monday,Low
+755-12-3214,C,Naypyitaw,Member,Female,Fashion accessories, R44.22 ,5,11.055,232.16,3/5/2019,17:07,Credit card, R221.10 ,4.761904762, R11.06 ,8.6,March,Tuesday,Medium
+346-84-3103,B,Mandalay,Member,Female,Electronic accessories, R13.22 ,5,3.305,69.41,3/2/2019,19:26,Cash, R66.10 ,4.761904762, R3.31 ,4.3,March,Saturday,Low
+478-06-7835,A,Yangon,Normal,Male,Fashion accessories, R89.69 ,1,4.4845,94.17,1/11/2019,11:20,Ewallet, R89.69 ,4.761904762, R4.48 ,4.9,January,Friday,Low
+540-11-4336,A,Yangon,Normal,Male,Food and beverages, R24.94 ,9,11.223,235.68,1/11/2019,16:49,Credit card, R224.46 ,4.761904762, R11.22 ,5.6,January,Friday,Medium
+448-81-5016,A,Yangon,Normal,Male,Health and beauty, R59.77 ,2,5.977,125.52,3/11/2019,12:01,Credit card, R119.54 ,4.761904762, R5.98 ,5.8,March,Monday,Low
+142-72-4741,C,Naypyitaw,Member,Male,Fashion accessories, R93.20 ,2,9.32,195.72,2/28/2019,18:37,Credit card, R186.40 ,4.761904762, R9.32 ,6,February,Thursday,Low
+217-58-1179,A,Yangon,Member,Male,Home and lifestyle, R62.65 ,4,12.53,263.13,1/5/2019,11:25,Cash, R250.60 ,4.761904762, R12.53 ,4.2,January,Saturday,Medium
+376-02-8238,B,Mandalay,Normal,Male,Home and lifestyle, R93.87 ,8,37.548,788.51,2/2/2019,18:42,Credit card, R750.96 ,4.761904762, R37.55 ,8.3,February,Saturday,High
+530-90-9855,A,Yangon,Member,Male,Home and lifestyle, R47.59 ,8,19.036,399.76,1/1/2019,14:47,Cash, R380.72 ,4.761904762, R19.04 ,5.7,January,Tuesday,Medium
+866-05-7563,B,Mandalay,Member,Female,Electronic accessories, R81.40 ,3,12.21,256.41,2/9/2019,19:43,Cash, R244.20 ,4.761904762, R12.21 ,4.8,February,Saturday,Medium
+604-70-6476,A,Yangon,Member,Male,Fashion accessories, R17.94 ,5,4.485,94.19,1/23/2019,14:04,Ewallet, R89.70 ,4.761904762, R4.49 ,6.8,January,Wednesday,Low
+799-71-1548,A,Yangon,Member,Male,Electronic accessories, R77.72 ,4,15.544,326.42,1/7/2019,16:11,Credit card, R310.88 ,4.761904762, R15.54 ,8.8,January,Monday,Medium
+785-13-7708,B,Mandalay,Normal,Male,Food and beverages, R73.06 ,7,25.571,536.99,1/14/2019,19:06,Credit card, R511.42 ,4.761904762, R25.57 ,4.2,January,Monday,High
+845-51-0542,B,Mandalay,Member,Male,Food and beverages, R46.55 ,9,20.9475,439.9,2/2/2019,15:34,Ewallet, R418.95 ,4.761904762, R20.95 ,6.4,February,Saturday,Medium
+662-47-5456,C,Naypyitaw,Member,Male,Fashion accessories, R35.19 ,10,17.595,369.5,3/17/2019,19:06,Credit card, R351.90 ,4.761904762, R17.60 ,8.4,March,Sunday,Medium
+883-17-4236,C,Naypyitaw,Normal,Female,Sports and travel, R14.39 ,2,1.439,30.22,3/2/2019,19:44,Credit card, R28.78 ,4.761904762, R1.44 ,7.2,March,Saturday,Low
+290-68-2984,A,Yangon,Normal,Male,Home and lifestyle, R23.75 ,4,4.75,99.75,3/16/2019,11:22,Cash, R95.00 ,4.761904762, R4.75 ,5.2,March,Saturday,Low
+704-11-6354,A,Yangon,Member,Male,Home and lifestyle, R58.90 ,8,23.56,494.76,1/6/2019,11:23,Cash, R471.20 ,4.761904762, R23.56 ,8.9,January,Sunday,Medium
+110-48-7033,B,Mandalay,Member,Male,Fashion accessories, R32.62 ,4,6.524,137,1/29/2019,14:12,Cash, R130.48 ,4.761904762, R6.52 ,9,January,Tuesday,Low
+366-93-0948,A,Yangon,Member,Male,Electronic accessories, R66.35 ,1,3.3175,69.67,1/31/2019,10:46,Credit card, R66.35 ,4.761904762, R3.32 ,9.7,January,Thursday,Low
+729-09-9681,A,Yangon,Member,Male,Home and lifestyle, R25.91 ,6,7.773,163.23,2/5/2019,10:16,Ewallet, R155.46 ,4.761904762, R7.77 ,8.7,February,Tuesday,Low
+151-16-1484,A,Yangon,Member,Male,Electronic accessories, R32.25 ,4,6.45,135.45,2/13/2019,12:38,Ewallet, R129.00 ,4.761904762, R6.45 ,6.5,February,Wednesday,Low
+380-94-4661,C,Naypyitaw,Member,Male,Electronic accessories, R65.94 ,4,13.188,276.95,2/7/2019,13:05,Credit card, R263.76 ,4.761904762, R13.19 ,6.9,February,Thursday,Medium
+850-41-9669,A,Yangon,Normal,Female,Electronic accessories, R75.06 ,9,33.777,709.32,3/19/2019,13:25,Ewallet, R675.54 ,4.761904762, R33.78 ,6.2,March,Tuesday,High
+821-07-3596,C,Naypyitaw,Normal,Female,Fashion accessories, R16.45 ,4,3.29,69.09,3/7/2019,14:53,Ewallet, R65.80 ,4.761904762, R3.29 ,5.6,March,Thursday,Low
+655-85-5130,B,Mandalay,Member,Female,Fashion accessories, R38.30 ,4,7.66,160.86,3/13/2019,19:22,Cash, R153.20 ,4.761904762, R7.66 ,5.7,March,Wednesday,Low
+447-15-7839,A,Yangon,Member,Female,Sports and travel, R22.24 ,10,11.12,233.52,2/9/2019,11:00,Cash, R222.40 ,4.761904762, R11.12 ,4.2,February,Saturday,Medium
+154-74-7179,B,Mandalay,Normal,Male,Sports and travel, R54.45 ,1,2.7225,57.17,2/26/2019,19:24,Ewallet, R54.45 ,4.761904762, R2.72 ,7.9,February,Tuesday,Low
+253-12-6086,A,Yangon,Member,Female,Sports and travel, R98.40 ,7,34.44,723.24,3/12/2019,12:43,Credit card, R688.80 ,4.761904762, R34.44 ,8.7,March,Tuesday,High
+808-65-0703,C,Naypyitaw,Normal,Male,Home and lifestyle, R35.47 ,4,7.094,148.97,3/14/2019,17:22,Credit card, R141.88 ,4.761904762, R7.09 ,6.9,March,Thursday,Low
+571-94-0759,B,Mandalay,Member,Female,Food and beverages, R74.60 ,10,37.3,783.3,1/8/2019,20:55,Cash, R746.00 ,4.761904762, R37.30 ,9.5,January,Tuesday,High
+144-51-6085,A,Yangon,Member,Male,Home and lifestyle, R70.74 ,4,14.148,297.11,1/5/2019,16:05,Credit card, R282.96 ,4.761904762, R14.15 ,4.4,January,Saturday,Medium
+731-14-2199,A,Yangon,Member,Female,Home and lifestyle, R35.54 ,10,17.77,373.17,1/4/2019,13:34,Ewallet, R355.40 ,4.761904762, R17.77 ,7,January,Friday,Medium
+783-09-1637,B,Mandalay,Normal,Female,Sports and travel, R67.43 ,5,16.8575,354.01,3/6/2019,18:13,Ewallet, R337.15 ,4.761904762, R16.86 ,6.3,March,Wednesday,Medium
+687-15-1097,C,Naypyitaw,Member,Female,Health and beauty, R21.12 ,2,2.112,44.35,1/3/2019,19:17,Cash, R42.24 ,4.761904762, R2.11 ,9.7,January,Thursday,Low
+126-54-1082,A,Yangon,Member,Female,Home and lifestyle, R21.54 ,9,9.693,203.55,1/7/2019,11:44,Credit card, R193.86 ,4.761904762, R9.69 ,8.8,January,Monday,Medium
+633-91-1052,A,Yangon,Normal,Female,Home and lifestyle, R12.03 ,2,1.203,25.26,1/27/2019,15:51,Cash, R24.06 ,4.761904762, R1.20 ,5.1,January,Sunday,Low
+477-24-6490,B,Mandalay,Normal,Female,Health and beauty, R99.71 ,6,29.913,628.17,2/26/2019,16:52,Ewallet, R598.26 ,4.761904762, R29.91 ,7.9,February,Tuesday,High
+566-19-5475,B,Mandalay,Normal,Male,Fashion accessories, R47.97 ,7,16.7895,352.58,1/7/2019,20:52,Cash, R335.79 ,4.761904762, R16.79 ,6.2,January,Monday,Medium
+526-86-8552,C,Naypyitaw,Member,Female,Home and lifestyle, R21.82 ,10,10.91,229.11,1/7/2019,17:36,Cash, R218.20 ,4.761904762, R10.91 ,7.1,January,Monday,Medium
+376-56-3573,C,Naypyitaw,Normal,Female,Fashion accessories, R95.42 ,4,19.084,400.76,2/2/2019,13:23,Ewallet, R381.68 ,4.761904762, R19.08 ,6.4,February,Saturday,Medium
+537-72-0426,C,Naypyitaw,Member,Male,Fashion accessories, R70.99 ,10,35.495,745.4,3/20/2019,16:28,Cash, R709.90 ,4.761904762, R35.50 ,5.7,March,Wednesday,High
+828-61-5674,A,Yangon,Member,Male,Sports and travel, R44.02 ,10,22.01,462.21,3/20/2019,19:57,Credit card, R440.20 ,4.761904762, R22.01 ,9.6,March,Wednesday,Medium
+136-08-6195,A,Yangon,Normal,Female,Home and lifestyle, R69.96 ,8,27.984,587.66,2/15/2019,17:01,Credit card, R559.68 ,4.761904762, R27.98 ,6.4,February,Friday,High
+523-38-0215,C,Naypyitaw,Normal,Male,Home and lifestyle, R37.00 ,1,1.85,38.85,3/6/2019,13:29,Credit card, R37.00 ,4.761904762, R1.85 ,7.9,March,Wednesday,Low
+490-29-1201,A,Yangon,Normal,Female,Sports and travel, R15.34 ,1,0.767,16.11,1/6/2019,11:09,Cash, R15.34 ,4.761904762, R0.77 ,6.5,January,Sunday,Low
+667-92-0055,A,Yangon,Member,Male,Health and beauty, R99.83 ,6,29.949,628.93,3/4/2019,15:02,Ewallet, R598.98 ,4.761904762, R29.95 ,8.5,March,Monday,High
+565-17-3836,A,Yangon,Member,Female,Health and beauty, R47.67 ,4,9.534,200.21,3/12/2019,14:21,Cash, R190.68 ,4.761904762, R9.53 ,9.1,March,Tuesday,Medium
+498-41-1961,B,Mandalay,Normal,Male,Health and beauty, R66.68 ,5,16.67,350.07,2/20/2019,18:01,Cash, R333.40 ,4.761904762, R16.67 ,7.6,February,Wednesday,Medium
+593-95-4461,C,Naypyitaw,Member,Male,Home and lifestyle, R74.86 ,1,3.743,78.6,3/24/2019,14:49,Cash, R74.86 ,4.761904762, R3.74 ,6.9,March,Sunday,Low
+226-71-3580,C,Naypyitaw,Normal,Female,Sports and travel, R23.75 ,9,10.6875,224.44,1/31/2019,12:02,Cash, R213.75 ,4.761904762, R10.69 ,9.5,January,Thursday,Medium
+283-79-9594,B,Mandalay,Normal,Female,Food and beverages, R48.51 ,7,16.9785,356.55,1/25/2019,13:30,Credit card, R339.57 ,4.761904762, R16.98 ,5.2,January,Friday,Medium
+430-60-3493,A,Yangon,Member,Female,Home and lifestyle, R94.88 ,7,33.208,697.37,2/3/2019,14:38,Cash, R664.16 ,4.761904762, R33.21 ,4.2,February,Sunday,High
+139-20-0155,B,Mandalay,Member,Male,Electronic accessories, R40.30 ,10,20.15,423.15,1/24/2019,17:37,Credit card, R403.00 ,4.761904762, R20.15 ,7,January,Thursday,Medium
+558-80-4082,C,Naypyitaw,Normal,Male,Electronic accessories, R27.85 ,7,9.7475,204.7,3/14/2019,17:20,Ewallet, R194.95 ,4.761904762, R9.75 ,6,March,Thursday,Medium
+278-97-7759,A,Yangon,Member,Female,Electronic accessories, R62.48 ,1,3.124,65.6,2/18/2019,20:29,Cash, R62.48 ,4.761904762, R3.12 ,4.7,February,Monday,Low
+316-68-6352,A,Yangon,Member,Female,Food and beverages, R36.36 ,2,3.636,76.36,1/21/2019,10:00,Cash, R72.72 ,4.761904762, R3.64 ,7.1,January,Monday,Low
+585-03-5943,B,Mandalay,Normal,Male,Health and beauty, R18.11 ,10,9.055,190.16,3/13/2019,11:46,Ewallet, R181.10 ,4.761904762, R9.06 ,5.9,March,Wednesday,Low
+211-05-0490,C,Naypyitaw,Member,Female,Electronic accessories, R51.92 ,5,12.98,272.58,3/3/2019,13:42,Cash, R259.60 ,4.761904762, R12.98 ,7.5,March,Sunday,Medium
+727-75-6477,C,Naypyitaw,Normal,Male,Electronic accessories, R28.84 ,4,5.768,121.13,3/29/2019,14:44,Cash, R115.36 ,4.761904762, R5.77 ,6.4,March,Friday,Low
+744-02-5987,A,Yangon,Member,Male,Home and lifestyle, R78.38 ,6,23.514,493.79,1/10/2019,14:16,Ewallet, R470.28 ,4.761904762, R23.51 ,5.8,January,Thursday,Medium
+307-83-9164,A,Yangon,Member,Male,Home and lifestyle, R60.01 ,4,12.002,252.04,1/25/2019,15:54,Cash, R240.04 ,4.761904762, R12.00 ,4.5,January,Friday,Medium
+779-06-0012,C,Naypyitaw,Member,Female,Home and lifestyle, R88.61 ,1,4.4305,93.04,1/19/2019,10:21,Cash, R88.61 ,4.761904762, R4.43 ,7.7,January,Saturday,Low
+446-47-6729,C,Naypyitaw,Normal,Male,Fashion accessories, R99.82 ,2,9.982,209.62,1/2/2019,18:09,Credit card, R199.64 ,4.761904762, R9.98 ,6.7,January,Wednesday,Medium
+573-10-3877,B,Mandalay,Member,Male,Health and beauty, R39.01 ,1,1.9505,40.96,3/12/2019,16:46,Credit card, R39.01 ,4.761904762, R1.95 ,4.7,March,Tuesday,Low
+735-06-4124,C,Naypyitaw,Normal,Male,Food and beverages, R48.61 ,1,2.4305,51.04,2/25/2019,15:31,Cash, R48.61 ,4.761904762, R2.43 ,4.4,February,Monday,Low
+439-54-7422,A,Yangon,Normal,Female,Electronic accessories, R51.19 ,4,10.238,215,3/18/2019,17:15,Credit card, R204.76 ,4.761904762, R10.24 ,4.7,March,Monday,Medium
+396-90-2219,B,Mandalay,Normal,Female,Electronic accessories, R14.96 ,8,5.984,125.66,2/23/2019,12:29,Cash, R119.68 ,4.761904762, R5.98 ,8.6,February,Saturday,Low
+411-77-0180,A,Yangon,Member,Male,Electronic accessories, R72.20 ,7,25.27,530.67,3/26/2019,20:14,Ewallet, R505.40 ,4.761904762, R25.27 ,4.3,March,Tuesday,High
+286-01-5402,A,Yangon,Normal,Female,Sports and travel, R40.23 ,7,14.0805,295.69,3/30/2019,13:22,Cash, R281.61 ,4.761904762, R14.08 ,9.6,March,Saturday,Medium
+803-17-8013,A,Yangon,Member,Female,Home and lifestyle, R88.79 ,8,35.516,745.84,2/17/2019,17:09,Cash, R710.32 ,4.761904762, R35.52 ,4.1,February,Sunday,High
+512-98-1403,A,Yangon,Member,Female,Electronic accessories, R26.48 ,3,3.972,83.41,3/21/2019,10:40,Ewallet, R79.44 ,4.761904762, R3.97 ,4.7,March,Thursday,Low
+848-42-2560,A,Yangon,Normal,Female,Fashion accessories, R81.91 ,2,8.191,172.01,3/5/2019,17:43,Cash, R163.82 ,4.761904762, R8.19 ,7.8,March,Tuesday,Low
+532-59-7201,B,Mandalay,Member,Male,Sports and travel, R79.93 ,6,23.979,503.56,1/31/2019,14:04,Cash, R479.58 ,4.761904762, R23.98 ,5.5,January,Thursday,High
+181-94-6432,C,Naypyitaw,Member,Male,Fashion accessories, R69.33 ,2,6.933,145.59,2/5/2019,19:05,Ewallet, R138.66 ,4.761904762, R6.93 ,9.7,February,Tuesday,Low
+870-76-1733,A,Yangon,Member,Female,Food and beverages, R14.23 ,5,3.5575,74.71,2/1/2019,10:08,Credit card, R71.15 ,4.761904762, R3.56 ,4.4,February,Friday,Low
+423-64-4619,A,Yangon,Member,Female,Health and beauty, R15.55 ,9,6.9975,146.95,3/7/2019,13:12,Cash, R139.95 ,4.761904762, R7.00 ,5,March,Thursday,Low
+227-07-4446,C,Naypyitaw,Member,Female,Electronic accessories, R78.13 ,10,39.065,820.37,2/10/2019,20:51,Cash, R781.30 ,4.761904762, R39.07 ,4.4,February,Sunday,High
+174-36-3675,C,Naypyitaw,Member,Male,Food and beverages, R99.37 ,2,9.937,208.68,2/14/2019,17:29,Cash, R198.74 ,4.761904762, R9.94 ,5.2,February,Thursday,Medium
+428-83-5800,C,Naypyitaw,Member,Female,Food and beverages, R21.08 ,3,3.162,66.4,2/9/2019,10:25,Cash, R63.24 ,4.761904762, R3.16 ,7.3,February,Saturday,Low
+603-07-0961,C,Naypyitaw,Member,Male,Electronic accessories, R74.79 ,5,18.6975,392.65,1/10/2019,11:34,Cash, R373.95 ,4.761904762, R18.70 ,4.9,January,Thursday,Medium
+704-20-4138,C,Naypyitaw,Member,Female,Health and beauty, R29.67 ,7,10.3845,218.07,3/11/2019,18:58,Credit card, R207.69 ,4.761904762, R10.38 ,8.1,March,Monday,Medium
+787-15-1757,C,Naypyitaw,Member,Male,Health and beauty, R44.07 ,4,8.814,185.09,2/18/2019,16:28,Ewallet, R176.28 ,4.761904762, R8.81 ,8.4,February,Monday,Low
+649-11-3678,C,Naypyitaw,Normal,Female,Food and beverages, R22.93 ,9,10.3185,216.69,2/26/2019,20:26,Cash, R206.37 ,4.761904762, R10.32 ,5.5,February,Tuesday,Medium
+622-20-1945,C,Naypyitaw,Normal,Female,Health and beauty, R39.42 ,1,1.971,41.39,1/18/2019,15:08,Cash, R39.42 ,4.761904762, R1.97 ,8.4,January,Friday,Low
+372-94-8041,A,Yangon,Normal,Male,Health and beauty, R15.26 ,6,4.578,96.14,2/15/2019,18:03,Ewallet, R91.56 ,4.761904762, R4.58 ,9.8,February,Friday,Low
+563-91-7120,A,Yangon,Normal,Female,Fashion accessories, R61.77 ,5,15.4425,324.29,3/8/2019,13:21,Cash, R308.85 ,4.761904762, R15.44 ,6.7,March,Friday,Medium
+746-54-5508,A,Yangon,Normal,Male,Home and lifestyle, R21.52 ,6,6.456,135.58,1/17/2019,12:48,Credit card, R129.12 ,4.761904762, R6.46 ,9.4,January,Thursday,Low
+276-54-0879,B,Mandalay,Normal,Male,Sports and travel, R97.74 ,4,19.548,410.51,3/12/2019,19:53,Ewallet, R390.96 ,4.761904762, R19.55 ,6.4,March,Tuesday,Medium
+815-11-1168,A,Yangon,Member,Male,Food and beverages, R99.78 ,5,24.945,523.85,3/9/2019,19:09,Cash, R498.90 ,4.761904762, R24.95 ,5.4,March,Saturday,High
+719-76-3868,C,Naypyitaw,Member,Male,Food and beverages, R94.26 ,4,18.852,395.89,3/12/2019,16:30,Cash, R377.04 ,4.761904762, R18.85 ,8.6,March,Tuesday,Medium
+730-61-8757,B,Mandalay,Member,Male,Health and beauty, R51.13 ,4,10.226,214.75,1/25/2019,10:11,Credit card, R204.52 ,4.761904762, R10.23 ,4,January,Friday,Medium
+340-66-0321,A,Yangon,Member,Male,Electronic accessories, R36.36 ,4,7.272,152.71,3/25/2019,13:07,Cash, R145.44 ,4.761904762, R7.27 ,7.6,March,Monday,Low
+868-81-1752,B,Mandalay,Normal,Male,Home and lifestyle, R22.02 ,9,9.909,208.09,2/7/2019,18:48,Cash, R198.18 ,4.761904762, R9.91 ,6.8,February,Thursday,Medium
+634-97-8956,A,Yangon,Normal,Male,Food and beverages, R32.90 ,3,4.935,103.64,2/17/2019,17:27,Credit card, R98.70 ,4.761904762, R4.94 ,9.1,February,Sunday,Low
+566-71-1091,A,Yangon,Normal,Male,Fashion accessories, R77.02 ,5,19.255,404.36,2/3/2019,15:59,Cash, R385.10 ,4.761904762, R19.26 ,5.5,February,Sunday,Medium
+442-48-3607,A,Yangon,Member,Male,Food and beverages, R23.48 ,2,2.348,49.31,3/14/2019,11:21,Credit card, R46.96 ,4.761904762, R2.35 ,7.9,March,Thursday,Low
+835-16-0096,C,Naypyitaw,Member,Male,Sports and travel, R14.70 ,5,3.675,77.18,3/24/2019,13:48,Ewallet, R73.50 ,4.761904762, R3.68 ,8.5,March,Sunday,Low
+527-09-6272,A,Yangon,Member,Female,Electronic accessories, R28.45 ,5,7.1125,149.36,3/21/2019,10:17,Credit card, R142.25 ,4.761904762, R7.11 ,9.1,March,Thursday,Low
+898-04-2717,A,Yangon,Normal,Male,Fashion accessories, R76.40 ,9,34.38,721.98,3/19/2019,15:49,Ewallet, R687.60 ,4.761904762, R34.38 ,7.5,March,Tuesday,High
+692-27-8933,B,Mandalay,Normal,Female,Sports and travel, R57.95 ,6,17.385,365.09,2/24/2019,13:02,Cash, R347.70 ,4.761904762, R17.39 ,5.2,February,Sunday,Medium
+633-09-3463,C,Naypyitaw,Normal,Female,Electronic accessories, R47.65 ,3,7.1475,150.1,3/28/2019,12:58,Credit card, R142.95 ,4.761904762, R7.15 ,9.5,March,Thursday,Low
+374-17-3652,B,Mandalay,Member,Female,Food and beverages, R42.82 ,9,19.269,404.65,2/5/2019,15:26,Credit card, R385.38 ,4.761904762, R19.27 ,8.9,February,Tuesday,Medium
+378-07-7001,B,Mandalay,Member,Male,Electronic accessories, R48.09 ,3,7.2135,151.48,2/10/2019,18:23,Credit card, R144.27 ,4.761904762, R7.21 ,7.8,February,Sunday,Low
+433-75-6987,B,Mandalay,Member,Female,Health and beauty, R55.97 ,7,19.5895,411.38,3/5/2019,19:06,Ewallet, R391.79 ,4.761904762, R19.59 ,8.9,March,Tuesday,Medium
+873-95-4984,B,Mandalay,Member,Female,Health and beauty, R76.90 ,7,26.915,565.22,2/15/2019,20:21,Cash, R538.30 ,4.761904762, R26.92 ,7.7,February,Friday,High
+416-13-5917,C,Naypyitaw,Normal,Female,Food and beverages, R97.03 ,5,24.2575,509.41,1/30/2019,16:24,Ewallet, R485.15 ,4.761904762, R24.26 ,9.3,January,Wednesday,High
+150-89-8043,A,Yangon,Normal,Male,Sports and travel, R44.65 ,3,6.6975,140.65,2/14/2019,15:04,Cash, R133.95 ,4.761904762, R6.70 ,6.2,February,Thursday,Low
+135-84-8019,A,Yangon,Normal,Female,Fashion accessories, R77.93 ,9,35.0685,736.44,2/27/2019,16:10,Ewallet, R701.37 ,4.761904762, R35.07 ,7.6,February,Wednesday,High
+441-94-7118,A,Yangon,Member,Male,Electronic accessories, R71.95 ,1,3.5975,75.55,2/4/2019,12:14,Cash, R71.95 ,4.761904762, R3.60 ,7.3,February,Monday,Low
+725-96-3778,C,Naypyitaw,Member,Female,Home and lifestyle, R89.25 ,8,35.7,749.7,1/20/2019,10:13,Cash, R714.00 ,4.761904762, R35.70 ,4.7,January,Sunday,High
+531-80-1784,A,Yangon,Normal,Male,Electronic accessories, R26.02 ,7,9.107,191.25,3/28/2019,17:38,Cash, R182.14 ,4.761904762, R9.11 ,5.1,March,Thursday,Low
+400-45-1220,B,Mandalay,Normal,Female,Health and beauty, R13.50 ,10,6.75,141.75,2/27/2019,11:06,Credit card, R135.00 ,4.761904762, R6.75 ,4.8,February,Wednesday,Low
+860-79-0874,C,Naypyitaw,Member,Female,Fashion accessories, R99.30 ,10,49.65,"1,042.65",2/15/2019,14:53,Credit card, R993.00 ,4.761904762, R49.65 ,6.6,February,Friday,High
+834-61-8124,A,Yangon,Normal,Male,Electronic accessories, R51.69 ,7,18.0915,379.92,1/26/2019,18:22,Cash, R361.83 ,4.761904762, R18.09 ,5.5,January,Saturday,Medium
+115-99-4379,B,Mandalay,Member,Female,Fashion accessories, R54.73 ,7,19.1555,402.27,3/14/2019,19:02,Credit card, R383.11 ,4.761904762, R19.16 ,8.5,March,Thursday,Medium
+565-67-6697,B,Mandalay,Member,Male,Home and lifestyle, R27.00 ,9,12.15,255.15,3/2/2019,14:16,Cash, R243.00 ,4.761904762, R12.15 ,4.8,March,Saturday,Medium
+320-49-6392,C,Naypyitaw,Normal,Female,Electronic accessories, R30.24 ,1,1.512,31.75,3/4/2019,15:44,Cash, R30.24 ,4.761904762, R1.51 ,8.4,March,Monday,Low
+889-04-9723,B,Mandalay,Member,Female,Food and beverages, R89.14 ,4,17.828,374.39,1/7/2019,12:20,Credit card, R356.56 ,4.761904762, R17.83 ,7.8,January,Monday,Medium
+632-90-0281,C,Naypyitaw,Normal,Female,Fashion accessories, R37.55 ,10,18.775,394.28,3/8/2019,20:01,Credit card, R375.50 ,4.761904762, R18.78 ,9.3,March,Friday,Medium
+554-42-2417,C,Naypyitaw,Normal,Female,Sports and travel, R95.44 ,10,47.72,"1,002.12",1/9/2019,13:45,Cash, R954.40 ,4.761904762, R47.72 ,5.2,January,Wednesday,High
+453-63-6187,B,Mandalay,Normal,Male,Electronic accessories, R27.50 ,3,4.125,86.63,3/1/2019,15:40,Ewallet, R82.50 ,4.761904762, R4.13 ,6.5,March,Friday,Low
+578-80-7669,B,Mandalay,Normal,Male,Sports and travel, R74.97 ,1,3.7485,78.72,3/16/2019,16:58,Cash, R74.97 ,4.761904762, R3.75 ,5.6,March,Saturday,Low
+612-36-5536,A,Yangon,Member,Male,Food and beverages, R80.96 ,8,32.384,680.06,2/17/2019,11:12,Credit card, R647.68 ,4.761904762, R32.38 ,7.4,February,Sunday,High
+605-72-4132,C,Naypyitaw,Normal,Female,Food and beverages, R94.47 ,8,37.788,793.55,2/27/2019,15:12,Cash, R755.76 ,4.761904762, R37.79 ,9.1,February,Wednesday,High
+471-41-2823,C,Naypyitaw,Normal,Male,Food and beverages, R99.79 ,2,9.979,209.56,3/7/2019,20:37,Ewallet, R199.58 ,4.761904762, R9.98 ,8,March,Thursday,Medium
+462-67-9126,A,Yangon,Normal,Male,Home and lifestyle, R73.22 ,6,21.966,461.29,1/21/2019,17:44,Cash, R439.32 ,4.761904762, R21.97 ,7.2,January,Monday,Medium
+272-27-9238,C,Naypyitaw,Normal,Female,Food and beverages, R41.24 ,4,8.248,173.21,2/19/2019,16:23,Cash, R164.96 ,4.761904762, R8.25 ,7.1,February,Tuesday,Low
+834-25-9262,C,Naypyitaw,Normal,Female,Fashion accessories, R81.68 ,4,16.336,343.06,1/6/2019,12:12,Cash, R326.72 ,4.761904762, R16.34 ,9.1,January,Sunday,Medium
+122-61-9553,C,Naypyitaw,Normal,Female,Electronic accessories, R51.32 ,9,23.094,484.97,3/14/2019,19:33,Cash, R461.88 ,4.761904762, R23.09 ,5.6,March,Thursday,Medium
+468-88-0009,A,Yangon,Member,Male,Home and lifestyle, R65.94 ,4,13.188,276.95,3/24/2019,10:29,Cash, R263.76 ,4.761904762, R13.19 ,6,March,Sunday,Medium
+613-59-9758,C,Naypyitaw,Normal,Female,Sports and travel, R14.36 ,10,7.18,150.78,1/27/2019,14:28,Cash, R143.60 ,4.761904762, R7.18 ,5.4,January,Sunday,Low
+254-31-0042,A,Yangon,Member,Male,Electronic accessories, R21.50 ,9,9.675,203.18,3/6/2019,12:46,Credit card, R193.50 ,4.761904762, R9.68 ,7.8,March,Wednesday,Medium
+201-86-2184,B,Mandalay,Member,Female,Electronic accessories, R26.26 ,7,9.191,193.01,2/2/2019,19:40,Cash, R183.82 ,4.761904762, R9.19 ,9.9,February,Saturday,Low
+261-12-8671,B,Mandalay,Normal,Female,Fashion accessories, R60.96 ,2,6.096,128.02,1/25/2019,19:39,Credit card, R121.92 ,4.761904762, R6.10 ,4.9,January,Friday,Low
+730-70-9830,C,Naypyitaw,Normal,Female,Home and lifestyle, R70.11 ,6,21.033,441.69,3/14/2019,17:54,Ewallet, R420.66 ,4.761904762, R21.03 ,5.2,March,Thursday,Medium
+382-25-8917,C,Naypyitaw,Normal,Male,Fashion accessories, R42.08 ,6,12.624,265.1,1/29/2019,12:25,Cash, R252.48 ,4.761904762, R12.62 ,8.9,January,Tuesday,Medium
+422-29-8786,A,Yangon,Normal,Female,Home and lifestyle, R67.09 ,5,16.7725,352.22,1/3/2019,16:47,Credit card, R335.45 ,4.761904762, R16.77 ,9.1,January,Thursday,Medium
+667-23-5919,A,Yangon,Member,Female,Fashion accessories, R96.70 ,5,24.175,507.68,1/14/2019,12:52,Ewallet, R483.50 ,4.761904762, R24.18 ,7,January,Monday,High
+843-01-4703,B,Mandalay,Member,Female,Home and lifestyle, R35.38 ,9,15.921,334.34,1/5/2019,19:50,Credit card, R318.42 ,4.761904762, R15.92 ,9.6,January,Saturday,Medium
+743-88-1662,C,Naypyitaw,Normal,Male,Sports and travel, R95.49 ,7,33.4215,701.85,2/22/2019,18:17,Ewallet, R668.43 ,4.761904762, R33.42 ,8.7,February,Friday,High
+595-86-2894,C,Naypyitaw,Member,Male,Fashion accessories, R96.98 ,4,19.396,407.32,2/6/2019,17:20,Ewallet, R387.92 ,4.761904762, R19.40 ,9.4,February,Wednesday,Medium
+182-69-8360,B,Mandalay,Normal,Female,Electronic accessories, R23.65 ,4,4.73,99.33,1/30/2019,13:32,Credit card, R94.60 ,4.761904762, R4.73 ,4,January,Wednesday,Low
+289-15-7034,A,Yangon,Member,Male,Sports and travel, R82.33 ,4,16.466,345.79,1/11/2019,10:37,Credit card, R329.32 ,4.761904762, R16.47 ,7.5,January,Friday,Medium
+462-78-5240,C,Naypyitaw,Normal,Female,Electronic accessories, R26.61 ,2,2.661,55.88,3/19/2019,14:35,Cash, R53.22 ,4.761904762, R2.66 ,4.2,March,Tuesday,Low
+868-52-7573,B,Mandalay,Normal,Female,Food and beverages, R99.69 ,5,24.9225,523.37,1/14/2019,12:09,Cash, R498.45 ,4.761904762, R24.92 ,9.9,January,Monday,High
+153-58-4872,C,Naypyitaw,Member,Female,Food and beverages, R74.89 ,4,14.978,314.54,3/1/2019,15:32,Ewallet, R299.56 ,4.761904762, R14.98 ,4.2,March,Friday,Medium
+662-72-2873,A,Yangon,Normal,Female,Food and beverages, R40.94 ,5,10.235,214.94,1/6/2019,13:58,Ewallet, R204.70 ,4.761904762, R10.24 ,9.9,January,Sunday,Medium
+525-88-7307,B,Mandalay,Member,Male,Sports and travel, R75.82 ,1,3.791,79.61,1/31/2019,13:19,Cash, R75.82 ,4.761904762, R3.79 ,5.8,January,Thursday,Low
+689-16-9784,C,Naypyitaw,Normal,Male,Food and beverages, R46.77 ,6,14.031,294.65,3/11/2019,13:37,Cash, R280.62 ,4.761904762, R14.03 ,6,March,Monday,Medium
+725-56-0833,A,Yangon,Normal,Female,Health and beauty, R32.32 ,10,16.16,339.36,2/20/2019,16:49,Credit card, R323.20 ,4.761904762, R16.16 ,10,February,Wednesday,Medium
+394-41-0748,C,Naypyitaw,Member,Female,Fashion accessories, R54.07 ,9,24.3315,510.96,1/27/2019,14:55,Ewallet, R486.63 ,4.761904762, R24.33 ,9.5,January,Sunday,High
+596-42-3999,B,Mandalay,Normal,Male,Food and beverages, R18.22 ,7,6.377,133.92,3/10/2019,14:04,Credit card, R127.54 ,4.761904762, R6.38 ,6.6,March,Sunday,Low
+541-89-9860,C,Naypyitaw,Member,Female,Fashion accessories, R80.48 ,3,12.072,253.51,2/15/2019,12:31,Cash, R241.44 ,4.761904762, R12.07 ,8.1,February,Friday,Medium
+173-82-9529,B,Mandalay,Normal,Female,Fashion accessories, R37.95 ,10,18.975,398.48,1/26/2019,14:51,Cash, R379.50 ,4.761904762, R18.98 ,9.7,January,Saturday,Medium
+563-36-9814,A,Yangon,Member,Male,Electronic accessories, R76.82 ,1,3.841,80.66,2/13/2019,18:27,Ewallet, R76.82 ,4.761904762, R3.84 ,7.2,February,Wednesday,Low
+308-47-4913,A,Yangon,Member,Female,Sports and travel, R52.26 ,10,26.13,548.73,3/9/2019,12:45,Credit card, R522.60 ,4.761904762, R26.13 ,6.2,March,Saturday,High
+885-17-6250,A,Yangon,Normal,Female,Health and beauty, R79.74 ,1,3.987,83.73,3/6/2019,10:36,Ewallet, R79.74 ,4.761904762, R3.99 ,7.3,March,Wednesday,Low
+726-27-2396,A,Yangon,Normal,Female,Health and beauty, R77.50 ,5,19.375,406.88,1/24/2019,20:36,Ewallet, R387.50 ,4.761904762, R19.38 ,4.3,January,Thursday,Medium
+316-01-3952,A,Yangon,Normal,Female,Food and beverages, R54.27 ,5,13.5675,284.92,3/13/2019,14:16,Ewallet, R271.35 ,4.761904762, R13.57 ,4.6,March,Wednesday,Medium
+760-54-1821,B,Mandalay,Normal,Male,Home and lifestyle, R13.59 ,9,6.1155,128.43,3/15/2019,10:26,Cash, R122.31 ,4.761904762, R6.12 ,5.8,March,Friday,Low
+793-10-3222,B,Mandalay,Member,Female,Health and beauty, R41.06 ,6,12.318,258.68,3/5/2019,13:30,Credit card, R246.36 ,4.761904762, R12.32 ,8.3,March,Tuesday,Medium
+346-12-3257,B,Mandalay,Member,Male,Electronic accessories, R19.24 ,9,8.658,181.82,3/4/2019,16:28,Cash, R173.16 ,4.761904762, R8.66 ,8,March,Monday,Low
+110-05-6330,C,Naypyitaw,Normal,Female,Food and beverages, R39.43 ,6,11.829,248.41,3/25/2019,20:18,Credit card, R236.58 ,4.761904762, R11.83 ,9.4,March,Monday,Medium
+651-61-0874,C,Naypyitaw,Normal,Male,Home and lifestyle, R46.22 ,4,9.244,194.12,3/12/2019,20:04,Credit card, R184.88 ,4.761904762, R9.24 ,6.2,March,Tuesday,Low
+236-86-3015,C,Naypyitaw,Member,Male,Home and lifestyle, R13.98 ,1,0.699,14.68,2/4/2019,13:38,Ewallet, R13.98 ,4.761904762, R0.70 ,9.8,February,Monday,Low
+831-64-0259,B,Mandalay,Normal,Female,Fashion accessories, R39.75 ,5,9.9375,208.69,2/22/2019,10:43,Ewallet, R198.75 ,4.761904762, R9.94 ,9.6,February,Friday,Medium
+587-03-7455,C,Naypyitaw,Member,Female,Fashion accessories, R97.79 ,7,34.2265,718.76,2/16/2019,17:30,Ewallet, R684.53 ,4.761904762, R34.23 ,4.9,February,Saturday,High
+882-40-4577,A,Yangon,Member,Male,Sports and travel, R67.26 ,4,13.452,282.49,1/19/2019,15:28,Credit card, R269.04 ,4.761904762, R13.45 ,8,January,Saturday,Medium
+732-67-5346,A,Yangon,Normal,Male,Food and beverages, R13.79 ,5,3.4475,72.4,1/11/2019,19:07,Credit card, R68.95 ,4.761904762, R3.45 ,7.8,January,Friday,Low
+725-32-9708,B,Mandalay,Member,Female,Fashion accessories, R68.71 ,4,13.742,288.58,1/4/2019,19:01,Cash, R274.84 ,4.761904762, R13.74 ,4.1,January,Friday,Medium
+256-08-8343,A,Yangon,Normal,Female,Home and lifestyle, R56.53 ,4,11.306,237.43,3/4/2019,19:48,Ewallet, R226.12 ,4.761904762, R11.31 ,5.5,March,Monday,Medium
+372-26-1506,C,Naypyitaw,Normal,Female,Fashion accessories, R23.82 ,5,5.955,125.06,1/28/2019,19:24,Ewallet, R119.10 ,4.761904762, R5.96 ,5.4,January,Monday,Low
+244-08-0162,B,Mandalay,Normal,Female,Health and beauty, R34.21 ,10,17.105,359.21,1/2/2019,13:00,Cash, R342.10 ,4.761904762, R17.11 ,5.1,January,Wednesday,Medium
+569-71-4390,B,Mandalay,Normal,Male,Sports and travel, R21.87 ,2,2.187,45.93,1/25/2019,14:29,Ewallet, R43.74 ,4.761904762, R2.19 ,6.9,January,Friday,Low
+132-23-6451,A,Yangon,Member,Male,Health and beauty, R20.97 ,5,5.2425,110.09,1/4/2019,13:21,Cash, R104.85 ,4.761904762, R5.24 ,7.8,January,Friday,Low
+696-90-2548,A,Yangon,Normal,Male,Sports and travel, R25.84 ,3,3.876,81.4,3/10/2019,18:55,Ewallet, R77.52 ,4.761904762, R3.88 ,6.6,March,Sunday,Low
+472-15-9636,A,Yangon,Normal,Male,Home and lifestyle, R50.93 ,8,20.372,427.81,3/22/2019,19:36,Ewallet, R407.44 ,4.761904762, R20.37 ,9.2,March,Friday,Medium
+268-03-6164,B,Mandalay,Normal,Male,Health and beauty, R96.11 ,1,4.8055,100.92,1/25/2019,16:28,Ewallet, R96.11 ,4.761904762, R4.81 ,7.8,January,Friday,Low
+750-57-9686,C,Naypyitaw,Normal,Female,Home and lifestyle, R45.38 ,4,9.076,190.6,1/8/2019,13:48,Credit card, R181.52 ,4.761904762, R9.08 ,8.7,January,Tuesday,Low
+186-09-3669,C,Naypyitaw,Member,Female,Health and beauty, R81.51 ,1,4.0755,85.59,1/22/2019,10:57,Ewallet, R81.51 ,4.761904762, R4.08 ,9.2,January,Tuesday,Low
+848-07-1692,B,Mandalay,Normal,Female,Health and beauty, R57.22 ,2,5.722,120.16,1/12/2019,17:13,Ewallet, R114.44 ,4.761904762, R5.72 ,8.3,January,Saturday,Low
+745-71-3520,A,Yangon,Member,Female,Electronic accessories, R25.22 ,7,8.827,185.37,2/4/2019,10:23,Cash, R176.54 ,4.761904762, R8.83 ,8.2,February,Monday,Low
+266-76-6436,C,Naypyitaw,Member,Female,Food and beverages, R38.60 ,3,5.79,121.59,3/28/2019,13:57,Ewallet, R115.80 ,4.761904762, R5.79 ,7.5,March,Thursday,Low
+740-22-2500,C,Naypyitaw,Normal,Female,Electronic accessories, R84.05 ,3,12.6075,264.76,1/23/2019,13:29,Cash, R252.15 ,4.761904762, R12.61 ,9.8,January,Wednesday,Medium
+271-88-8734,C,Naypyitaw,Member,Female,Fashion accessories, R97.21 ,10,48.605,"1,020.71",2/8/2019,13:00,Credit card, R972.10 ,4.761904762, R48.61 ,8.7,February,Friday,High
+301-81-8610,B,Mandalay,Member,Male,Fashion accessories, R25.42 ,8,10.168,213.53,3/19/2019,19:42,Credit card, R203.36 ,4.761904762, R10.17 ,6.7,March,Tuesday,Medium
+489-64-4354,C,Naypyitaw,Normal,Male,Fashion accessories, R16.28 ,1,0.814,17.09,3/9/2019,15:36,Cash, R16.28 ,4.761904762, R0.81 ,5,March,Saturday,Low
+198-84-7132,B,Mandalay,Member,Male,Fashion accessories, R40.61 ,9,18.2745,383.76,1/2/2019,13:40,Cash, R365.49 ,4.761904762, R18.27 ,7,January,Wednesday,Medium
+269-10-8440,A,Yangon,Member,Male,Health and beauty, R53.17 ,7,18.6095,390.8,1/21/2019,18:01,Cash, R372.19 ,4.761904762, R18.61 ,8.9,January,Monday,Medium
+650-98-6268,B,Mandalay,Member,Female,Food and beverages, R20.87 ,3,3.1305,65.74,3/20/2019,13:53,Credit card, R62.61 ,4.761904762, R3.13 ,8,March,Wednesday,Low
+741-73-3559,B,Mandalay,Normal,Male,Sports and travel, R67.27 ,5,16.8175,353.17,2/27/2019,17:27,Cash, R336.35 ,4.761904762, R16.82 ,6.9,February,Wednesday,Medium
+325-77-6186,A,Yangon,Member,Female,Home and lifestyle, R90.65 ,10,45.325,951.83,3/8/2019,10:53,Ewallet, R906.50 ,4.761904762, R45.33 ,7.3,March,Friday,High
+286-75-7818,B,Mandalay,Normal,Male,Fashion accessories, R69.08 ,2,6.908,145.07,1/31/2019,19:48,Credit card, R138.16 ,4.761904762, R6.91 ,6.9,January,Thursday,Low
+574-57-9721,C,Naypyitaw,Normal,Male,Food and beverages, R43.27 ,2,4.327,90.87,3/8/2019,16:53,Ewallet, R86.54 ,4.761904762, R4.33 ,5.7,March,Friday,Low
+459-50-7686,A,Yangon,Normal,Female,Electronic accessories, R23.46 ,6,7.038,147.8,1/13/2019,19:14,Ewallet, R140.76 ,4.761904762, R7.04 ,6.4,January,Sunday,Low
+616-87-0016,B,Mandalay,Normal,Male,Fashion accessories, R95.54 ,7,33.439,702.22,3/9/2019,14:36,Credit card, R668.78 ,4.761904762, R33.44 ,9.6,March,Saturday,High
+837-55-7229,B,Mandalay,Normal,Female,Fashion accessories, R47.44 ,1,2.372,49.81,2/22/2019,18:19,Credit card, R47.44 ,4.761904762, R2.37 ,6.8,February,Friday,Low
+751-69-0068,C,Naypyitaw,Normal,Male,Sports and travel, R99.24 ,9,44.658,937.82,3/19/2019,19:09,Ewallet, R893.16 ,4.761904762, R44.66 ,9,March,Tuesday,High
+257-73-1380,C,Naypyitaw,Member,Male,Sports and travel, R82.93 ,4,16.586,348.31,1/20/2019,16:51,Ewallet, R331.72 ,4.761904762, R16.59 ,9.6,January,Sunday,Medium
+345-08-4992,A,Yangon,Normal,Male,Home and lifestyle, R33.99 ,6,10.197,214.14,3/8/2019,15:37,Credit card, R203.94 ,4.761904762, R10.20 ,7.7,March,Friday,Medium
+549-96-4200,C,Naypyitaw,Member,Male,Food and beverages, R17.04 ,4,3.408,71.57,3/8/2019,20:15,Ewallet, R68.16 ,4.761904762, R3.41 ,7,March,Friday,Low
+810-60-6344,C,Naypyitaw,Normal,Female,Electronic accessories, R40.86 ,8,16.344,343.22,2/7/2019,14:38,Credit card, R326.88 ,4.761904762, R16.34 ,6.5,February,Thursday,Medium
+450-28-2866,C,Naypyitaw,Member,Male,Food and beverages, R17.44 ,5,4.36,91.56,1/15/2019,19:25,Cash, R87.20 ,4.761904762, R4.36 ,8.1,January,Tuesday,Low
+394-30-3170,B,Mandalay,Member,Female,Sports and travel, R88.43 ,8,35.372,742.81,3/22/2019,19:35,Credit card, R707.44 ,4.761904762, R35.37 ,4.3,March,Friday,High
+138-17-5109,A,Yangon,Member,Female,Home and lifestyle, R89.21 ,9,40.1445,843.03,1/15/2019,15:42,Credit card, R802.89 ,4.761904762, R40.14 ,6.5,January,Tuesday,High
+192-98-7397,C,Naypyitaw,Normal,Male,Fashion accessories, R12.78 ,1,0.639,13.42,1/8/2019,14:11,Ewallet, R12.78 ,4.761904762, R0.64 ,9.5,January,Tuesday,Low
+301-11-9629,A,Yangon,Normal,Female,Sports and travel, R19.10 ,7,6.685,140.39,1/15/2019,10:43,Cash, R133.70 ,4.761904762, R6.69 ,9.7,January,Tuesday,Low
+390-80-5128,B,Mandalay,Member,Female,Health and beauty, R19.15 ,1,0.9575,20.11,1/28/2019,17:58,Credit card, R19.15 ,4.761904762, R0.96 ,9.5,January,Monday,Low
+235-46-8343,C,Naypyitaw,Member,Male,Food and beverages, R27.66 ,10,13.83,290.43,2/14/2019,11:26,Credit card, R276.60 ,4.761904762, R13.83 ,8.9,February,Thursday,Medium
+453-12-7053,C,Naypyitaw,Normal,Male,Fashion accessories, R45.74 ,3,6.861,144.08,3/10/2019,17:38,Credit card, R137.22 ,4.761904762, R6.86 ,6.5,March,Sunday,Low
+296-11-7041,B,Mandalay,Member,Female,Health and beauty, R27.07 ,1,1.3535,28.42,1/12/2019,20:07,Credit card, R27.07 ,4.761904762, R1.35 ,5.3,January,Saturday,Low
+449-27-2918,B,Mandalay,Member,Female,Sports and travel, R39.12 ,1,1.956,41.08,3/26/2019,11:02,Credit card, R39.12 ,4.761904762, R1.96 ,9.6,March,Tuesday,Low
+891-01-7034,B,Mandalay,Normal,Female,Electronic accessories, R74.71 ,6,22.413,470.67,1/1/2019,19:07,Cash, R448.26 ,4.761904762, R22.41 ,6.7,January,Tuesday,Medium
+744-09-5786,B,Mandalay,Normal,Male,Electronic accessories, R22.01 ,6,6.603,138.66,1/2/2019,18:50,Cash, R132.06 ,4.761904762, R6.60 ,7.6,January,Wednesday,Low
+727-17-0390,A,Yangon,Normal,Female,Food and beverages, R63.61 ,5,15.9025,333.95,3/16/2019,12:43,Ewallet, R318.05 ,4.761904762, R15.90 ,4.8,March,Saturday,Medium
+568-88-3448,A,Yangon,Normal,Male,Health and beauty, R25.00 ,1,1.25,26.25,3/3/2019,15:09,Ewallet, R25.00 ,4.761904762, R1.25 ,5.5,March,Sunday,Low
+187-83-5490,A,Yangon,Member,Male,Electronic accessories, R20.77 ,4,4.154,87.23,1/31/2019,13:47,Cash, R83.08 ,4.761904762, R4.15 ,4.7,January,Thursday,Low
+767-54-1907,B,Mandalay,Member,Female,Fashion accessories, R29.56 ,5,7.39,155.19,2/13/2019,16:59,Cash, R147.80 ,4.761904762, R7.39 ,6.9,February,Wednesday,Low
+710-46-4433,B,Mandalay,Member,Female,Food and beverages, R77.40 ,9,34.83,731.43,2/15/2019,14:15,Credit card, R696.60 ,4.761904762, R34.83 ,4.5,February,Friday,High
+533-33-5337,B,Mandalay,Normal,Male,Electronic accessories, R79.39 ,10,39.695,833.6,2/7/2019,20:24,Cash, R793.90 ,4.761904762, R39.70 ,6.2,February,Thursday,High
+325-90-8763,C,Naypyitaw,Member,Female,Electronic accessories, R46.57 ,10,23.285,488.99,1/27/2019,13:58,Cash, R465.70 ,4.761904762, R23.29 ,7.6,January,Sunday,Medium
+729-46-7422,C,Naypyitaw,Normal,Male,Food and beverages, R35.89 ,1,1.7945,37.68,2/23/2019,16:52,Credit card, R35.89 ,4.761904762, R1.79 ,7.9,February,Saturday,Low
+639-76-1242,C,Naypyitaw,Normal,Male,Food and beverages, R40.52 ,5,10.13,212.73,2/3/2019,15:19,Cash, R202.60 ,4.761904762, R10.13 ,4.5,February,Sunday,Medium
+234-03-4040,B,Mandalay,Member,Female,Food and beverages, R73.05 ,10,36.525,767.03,3/3/2019,12:25,Credit card, R730.50 ,4.761904762, R36.53 ,8.7,March,Sunday,High
+326-71-2155,C,Naypyitaw,Normal,Female,Sports and travel, R73.95 ,4,14.79,310.59,2/3/2019,10:02,Cash, R295.80 ,4.761904762, R14.79 ,6.1,February,Sunday,Medium
+320-32-8842,C,Naypyitaw,Member,Female,Food and beverages, R22.62 ,1,1.131,23.75,3/17/2019,18:58,Cash, R22.62 ,4.761904762, R1.13 ,6.4,March,Sunday,Low
+470-32-9057,A,Yangon,Member,Male,Food and beverages, R51.34 ,5,12.835,269.54,3/28/2019,15:31,Credit card, R256.70 ,4.761904762, R12.84 ,9.1,March,Thursday,Medium
+878-30-2331,C,Naypyitaw,Member,Female,Sports and travel, R54.55 ,10,27.275,572.78,3/2/2019,11:22,Credit card, R545.50 ,4.761904762, R27.28 ,7.1,March,Saturday,High
+440-59-5691,C,Naypyitaw,Member,Female,Health and beauty, R37.15 ,7,13.0025,273.05,2/8/2019,13:12,Credit card, R260.05 ,4.761904762, R13.00 ,7.7,February,Friday,Medium
+554-53-3790,B,Mandalay,Normal,Male,Sports and travel, R37.02 ,6,11.106,233.23,3/22/2019,18:33,Cash, R222.12 ,4.761904762, R11.11 ,4.5,March,Friday,Medium
+746-19-0921,C,Naypyitaw,Normal,Male,Food and beverages, R21.58 ,1,1.079,22.66,2/9/2019,10:02,Ewallet, R21.58 ,4.761904762, R1.08 ,7.2,February,Saturday,Low
+233-34-0817,C,Naypyitaw,Member,Female,Electronic accessories, R98.84 ,1,4.942,103.78,2/15/2019,11:21,Cash, R98.84 ,4.761904762, R4.94 ,8.4,February,Friday,Low
+767-05-1286,C,Naypyitaw,Member,Female,Home and lifestyle, R83.77 ,6,25.131,527.75,1/23/2019,12:10,Ewallet, R502.62 ,4.761904762, R25.13 ,5.4,January,Wednesday,High
+340-21-9136,A,Yangon,Member,Female,Sports and travel, R40.05 ,4,8.01,168.21,1/25/2019,11:40,Cash, R160.20 ,4.761904762, R8.01 ,9.7,January,Friday,Low
+405-31-3305,A,Yangon,Member,Male,Fashion accessories, R43.13 ,10,21.565,452.87,2/2/2019,18:31,Credit card, R431.30 ,4.761904762, R21.57 ,5.5,February,Saturday,Medium
+731-59-7531,B,Mandalay,Member,Male,Health and beauty, R72.57 ,8,29.028,609.59,3/30/2019,17:58,Cash, R580.56 ,4.761904762, R29.03 ,4.6,March,Saturday,High
+676-39-6028,A,Yangon,Member,Female,Electronic accessories, R64.44 ,5,16.11,338.31,3/30/2019,17:04,Cash, R322.20 ,4.761904762, R16.11 ,6.6,March,Saturday,Medium
+502-05-1910,A,Yangon,Normal,Male,Health and beauty, R65.18 ,3,9.777,205.32,2/25/2019,20:35,Credit card, R195.54 ,4.761904762, R9.78 ,6.3,February,Monday,Medium
+485-30-8700,A,Yangon,Normal,Female,Sports and travel, R33.26 ,5,8.315,174.62,3/18/2019,16:10,Credit card, R166.30 ,4.761904762, R8.32 ,4.2,March,Monday,Low
+598-47-9715,C,Naypyitaw,Normal,Male,Electronic accessories, R84.07 ,4,16.814,353.09,3/7/2019,16:54,Ewallet, R336.28 ,4.761904762, R16.81 ,4.4,March,Thursday,Medium
+701-69-8742,B,Mandalay,Normal,Male,Sports and travel, R34.37 ,10,17.185,360.89,3/16/2019,10:11,Ewallet, R343.70 ,4.761904762, R17.19 ,6.7,March,Saturday,Medium
+575-67-1508,A,Yangon,Normal,Male,Electronic accessories, R38.60 ,1,1.93,40.53,1/29/2019,11:26,Ewallet, R38.60 ,4.761904762, R1.93 ,6.7,January,Tuesday,Low
+541-08-3113,C,Naypyitaw,Normal,Male,Food and beverages, R65.97 ,8,26.388,554.15,2/2/2019,20:29,Cash, R527.76 ,4.761904762, R26.39 ,8.4,February,Saturday,High
+246-11-3901,C,Naypyitaw,Normal,Female,Electronic accessories, R32.80 ,10,16.4,344.4,2/15/2019,12:12,Cash, R328.00 ,4.761904762, R16.40 ,6.2,February,Friday,Medium
+674-15-9296,A,Yangon,Normal,Male,Sports and travel, R37.14 ,5,9.285,194.99,1/8/2019,13:05,Ewallet, R185.70 ,4.761904762, R9.29 ,5,January,Tuesday,Low
+305-18-3552,B,Mandalay,Member,Male,Home and lifestyle, R60.38 ,10,30.19,633.99,2/12/2019,16:19,Cash, R603.80 ,4.761904762, R30.19 ,6,February,Tuesday,High
+493-65-6248,C,Naypyitaw,Member,Female,Sports and travel, R36.98 ,10,18.49,388.29,1/1/2019,19:48,Credit card, R369.80 ,4.761904762, R18.49 ,7,January,Tuesday,Medium
+438-01-4015,B,Mandalay,Member,Female,Sports and travel, R49.49 ,4,9.898,207.86,3/21/2019,15:25,Ewallet, R197.96 ,4.761904762, R9.90 ,6.6,March,Thursday,Medium
+709-58-4068,B,Mandalay,Normal,Female,Fashion accessories, R41.09 ,10,20.545,431.45,2/28/2019,14:42,Cash, R410.90 ,4.761904762, R20.55 ,7.3,February,Thursday,Medium
+795-49-7276,A,Yangon,Normal,Male,Fashion accessories, R37.15 ,4,7.43,156.03,3/23/2019,18:59,Ewallet, R148.60 ,4.761904762, R7.43 ,8.3,March,Saturday,Low
+556-72-8512,C,Naypyitaw,Normal,Male,Home and lifestyle, R22.96 ,1,1.148,24.11,1/30/2019,20:47,Cash, R22.96 ,4.761904762, R1.15 ,4.3,January,Wednesday,Low
+627-95-3243,B,Mandalay,Member,Female,Home and lifestyle, R77.68 ,9,34.956,734.08,2/4/2019,13:21,Ewallet, R699.12 ,4.761904762, R34.96 ,9.8,February,Monday,High
+686-41-0932,B,Mandalay,Normal,Female,Fashion accessories, R34.70 ,2,3.47,72.87,3/13/2019,19:48,Ewallet, R69.40 ,4.761904762, R3.47 ,8.2,March,Wednesday,Low
+510-09-5628,A,Yangon,Member,Female,Fashion accessories, R19.66 ,10,9.83,206.43,3/15/2019,18:20,Credit card, R196.60 ,4.761904762, R9.83 ,7.2,March,Friday,Medium
+608-04-3797,B,Mandalay,Member,Female,Health and beauty, R25.32 ,8,10.128,212.69,3/5/2019,20:24,Ewallet, R202.56 ,4.761904762, R10.13 ,8.7,March,Tuesday,Medium
+148-82-2527,C,Naypyitaw,Member,Female,Home and lifestyle, R12.12 ,10,6.06,127.26,3/5/2019,13:44,Credit card, R121.20 ,4.761904762, R6.06 ,8.4,March,Tuesday,Low
+437-53-3084,B,Mandalay,Normal,Male,Fashion accessories, R99.89 ,2,9.989,209.77,2/26/2019,11:48,Ewallet, R199.78 ,4.761904762, R9.99 ,7.1,February,Tuesday,Medium
+632-32-4574,B,Mandalay,Normal,Male,Sports and travel, R75.92 ,8,30.368,637.73,3/20/2019,14:14,Cash, R607.36 ,4.761904762, R30.37 ,5.5,March,Wednesday,High
+556-97-7101,C,Naypyitaw,Normal,Female,Electronic accessories, R63.22 ,2,6.322,132.76,1/1/2019,15:51,Cash, R126.44 ,4.761904762, R6.32 ,8.5,January,Tuesday,Low
+862-59-8517,C,Naypyitaw,Normal,Female,Food and beverages, R90.24 ,6,27.072,568.51,1/27/2019,11:17,Cash, R541.44 ,4.761904762, R27.07 ,6.2,January,Sunday,High
+401-18-8016,B,Mandalay,Member,Female,Sports and travel, R98.13 ,1,4.9065,103.04,1/21/2019,17:36,Cash, R98.13 ,4.761904762, R4.91 ,8.9,January,Monday,Low
+420-18-8989,A,Yangon,Member,Female,Sports and travel, R51.52 ,8,20.608,432.77,2/2/2019,15:47,Cash, R412.16 ,4.761904762, R20.61 ,9.6,February,Saturday,Medium
+277-63-2961,B,Mandalay,Member,Male,Sports and travel, R73.97 ,1,3.6985,77.67,2/3/2019,15:53,Credit card, R73.97 ,4.761904762, R3.70 ,5.4,February,Sunday,Low
+573-98-8548,C,Naypyitaw,Member,Female,Fashion accessories, R31.90 ,1,1.595,33.5,1/5/2019,12:40,Ewallet, R31.90 ,4.761904762, R1.60 ,9.1,January,Saturday,Low
+620-02-2046,C,Naypyitaw,Normal,Male,Home and lifestyle, R69.40 ,2,6.94,145.74,1/27/2019,19:48,Ewallet, R138.80 ,4.761904762, R6.94 ,9,January,Sunday,Low
+282-35-2475,B,Mandalay,Normal,Female,Sports and travel, R93.31 ,2,9.331,195.95,3/25/2019,17:53,Cash, R186.62 ,4.761904762, R9.33 ,6.3,March,Monday,Low
+511-54-3087,B,Mandalay,Normal,Male,Sports and travel, R88.45 ,1,4.4225,92.87,2/25/2019,16:36,Credit card, R88.45 ,4.761904762, R4.42 ,9.5,February,Monday,Low
+726-29-6793,A,Yangon,Member,Male,Electronic accessories, R24.18 ,8,9.672,203.11,1/28/2019,20:54,Ewallet, R193.44 ,4.761904762, R9.67 ,9.8,January,Monday,Medium
+387-49-4215,B,Mandalay,Member,Female,Sports and travel, R48.50 ,3,7.275,152.78,1/8/2019,12:50,Cash, R145.50 ,4.761904762, R7.28 ,6.7,January,Tuesday,Low
+862-17-9201,B,Mandalay,Normal,Female,Food and beverages, R84.05 ,6,25.215,529.52,1/29/2019,10:48,Credit card, R504.30 ,4.761904762, R25.22 ,7.7,January,Tuesday,High
+291-21-5991,B,Mandalay,Member,Male,Health and beauty, R61.29 ,5,15.3225,321.77,3/29/2019,14:28,Cash, R306.45 ,4.761904762, R15.32 ,7,March,Friday,Medium
+602-80-9671,C,Naypyitaw,Member,Female,Home and lifestyle, R15.95 ,6,4.785,100.49,2/9/2019,17:15,Credit card, R95.70 ,4.761904762, R4.79 ,5.1,February,Saturday,Low
+347-72-6115,B,Mandalay,Member,Female,Sports and travel, R90.74 ,7,31.759,666.94,1/16/2019,18:03,Credit card, R635.18 ,4.761904762, R31.76 ,6.2,January,Wednesday,High
+209-61-0206,A,Yangon,Normal,Female,Home and lifestyle, R42.91 ,5,10.7275,225.28,1/5/2019,17:29,Ewallet, R214.55 ,4.761904762, R10.73 ,6.1,January,Saturday,Medium
+595-27-4851,A,Yangon,Normal,Female,Fashion accessories, R54.28 ,7,18.998,398.96,1/27/2019,18:05,Ewallet, R379.96 ,4.761904762, R19.00 ,9.3,January,Sunday,Medium
+189-52-0236,A,Yangon,Normal,Male,Electronic accessories, R99.55 ,7,34.8425,731.69,3/14/2019,12:07,Cash, R696.85 ,4.761904762, R34.84 ,7.6,March,Thursday,High
+503-07-0930,C,Naypyitaw,Member,Male,Sports and travel, R58.39 ,7,20.4365,429.17,2/23/2019,19:49,Credit card, R408.73 ,4.761904762, R20.44 ,8.2,February,Saturday,Medium
+413-20-6708,C,Naypyitaw,Member,Female,Fashion accessories, R51.47 ,1,2.5735,54.04,3/18/2019,15:52,Ewallet, R51.47 ,4.761904762, R2.57 ,8.5,March,Monday,Low
+425-85-2085,B,Mandalay,Member,Male,Health and beauty, R54.86 ,5,13.715,288.02,3/29/2019,16:48,Ewallet, R274.30 ,4.761904762, R13.72 ,9.8,March,Friday,Medium
+521-18-7827,C,Naypyitaw,Member,Male,Home and lifestyle, R39.39 ,5,9.8475,206.8,1/22/2019,20:46,Credit card, R196.95 ,4.761904762, R9.85 ,8.7,January,Tuesday,Medium
+220-28-1851,A,Yangon,Normal,Male,Home and lifestyle, R34.73 ,2,3.473,72.93,3/1/2019,18:14,Ewallet, R69.46 ,4.761904762, R3.47 ,9.7,March,Friday,Low
+600-38-9738,C,Naypyitaw,Member,Male,Sports and travel, R71.92 ,5,17.98,377.58,1/17/2019,15:05,Credit card, R359.60 ,4.761904762, R17.98 ,4.3,January,Thursday,Medium
+734-91-1155,B,Mandalay,Normal,Female,Electronic accessories, R45.71 ,3,6.8565,143.99,3/26/2019,10:34,Credit card, R137.13 ,4.761904762, R6.86 ,7.7,March,Tuesday,Low
+451-28-5717,C,Naypyitaw,Member,Female,Home and lifestyle, R83.17 ,6,24.951,523.97,3/20/2019,11:23,Cash, R499.02 ,4.761904762, R24.95 ,7.3,March,Wednesday,High
+609-81-8548,A,Yangon,Member,Female,Home and lifestyle, R37.44 ,6,11.232,235.87,2/6/2019,13:55,Credit card, R224.64 ,4.761904762, R11.23 ,5.9,February,Wednesday,Medium
+133-14-7229,C,Naypyitaw,Normal,Male,Health and beauty, R62.87 ,2,6.287,132.03,1/1/2019,11:43,Cash, R125.74 ,4.761904762, R6.29 ,5,January,Tuesday,Low
+534-01-4457,A,Yangon,Normal,Male,Food and beverages, R81.71 ,6,24.513,514.77,1/27/2019,14:36,Credit card, R490.26 ,4.761904762, R24.51 ,8,January,Sunday,High
+719-89-8991,A,Yangon,Member,Female,Sports and travel, R91.41 ,5,22.8525,479.9,2/25/2019,16:03,Ewallet, R457.05 ,4.761904762, R22.85 ,7.1,February,Monday,Medium
+286-62-6248,B,Mandalay,Normal,Male,Fashion accessories, R39.21 ,4,7.842,164.68,1/16/2019,20:03,Credit card, R156.84 ,4.761904762, R7.84 ,9,January,Wednesday,Low
+339-38-9982,B,Mandalay,Member,Male,Fashion accessories, R59.86 ,2,5.986,125.71,1/13/2019,14:55,Ewallet, R119.72 ,4.761904762, R5.99 ,6.7,January,Sunday,Low
+827-44-5872,B,Mandalay,Member,Female,Food and beverages, R54.36 ,10,27.18,570.78,2/7/2019,11:28,Credit card, R543.60 ,4.761904762, R27.18 ,6.1,February,Thursday,High
+827-77-7633,A,Yangon,Normal,Male,Sports and travel, R98.09 ,9,44.1405,926.95,2/17/2019,19:41,Cash, R882.81 ,4.761904762, R44.14 ,9.3,February,Sunday,High
+287-83-1405,A,Yangon,Normal,Male,Health and beauty, R25.43 ,6,7.629,160.21,2/12/2019,19:01,Ewallet, R152.58 ,4.761904762, R7.63 ,7,February,Tuesday,Low
+435-13-4908,A,Yangon,Member,Male,Fashion accessories, R86.68 ,8,34.672,728.11,1/24/2019,18:04,Credit card, R693.44 ,4.761904762, R34.67 ,7.2,January,Thursday,High
+857-67-9057,B,Mandalay,Normal,Male,Electronic accessories, R22.95 ,10,11.475,240.98,2/6/2019,19:20,Ewallet, R229.50 ,4.761904762, R11.48 ,8.2,February,Wednesday,Medium
+236-27-1144,C,Naypyitaw,Normal,Female,Food and beverages, R16.31 ,9,7.3395,154.13,3/26/2019,10:31,Ewallet, R146.79 ,4.761904762, R7.34 ,8.4,March,Tuesday,Low
+892-05-6689,A,Yangon,Normal,Female,Home and lifestyle, R28.32 ,5,7.08,148.68,3/11/2019,13:28,Ewallet, R141.60 ,4.761904762, R7.08 ,6.2,March,Monday,Low
+583-41-4548,C,Naypyitaw,Normal,Male,Home and lifestyle, R16.67 ,7,5.8345,122.52,2/7/2019,11:36,Ewallet, R116.69 ,4.761904762, R5.83 ,7.4,February,Thursday,Low
+339-12-4827,B,Mandalay,Member,Female,Fashion accessories, R73.96 ,1,3.698,77.66,1/5/2019,11:32,Credit card, R73.96 ,4.761904762, R3.70 ,5,January,Saturday,Low
+643-38-7867,A,Yangon,Normal,Male,Home and lifestyle, R97.94 ,1,4.897,102.84,3/7/2019,11:44,Ewallet, R97.94 ,4.761904762, R4.90 ,6.9,March,Thursday,Low
+308-81-0538,A,Yangon,Normal,Female,Fashion accessories, R73.05 ,4,14.61,306.81,2/25/2019,17:16,Credit card, R292.20 ,4.761904762, R14.61 ,4.9,February,Monday,Medium
+358-88-9262,C,Naypyitaw,Member,Female,Food and beverages, R87.48 ,6,26.244,551.12,2/1/2019,18:43,Ewallet, R524.88 ,4.761904762, R26.24 ,5.1,February,Friday,High
+460-35-4390,A,Yangon,Normal,Male,Home and lifestyle, R30.68 ,3,4.602,96.64,1/22/2019,11:00,Ewallet, R92.04 ,4.761904762, R4.60 ,9.1,January,Tuesday,Low
+343-87-0864,C,Naypyitaw,Member,Male,Health and beauty, R75.88 ,1,3.794,79.67,1/3/2019,10:30,Credit card, R75.88 ,4.761904762, R3.79 ,7.1,January,Thursday,Low
+173-50-1108,B,Mandalay,Member,Female,Sports and travel, R20.18 ,4,4.036,84.76,2/13/2019,12:14,Credit card, R80.72 ,4.761904762, R4.04 ,5,February,Wednesday,Low
+243-47-2663,C,Naypyitaw,Member,Male,Electronic accessories, R18.77 ,6,5.631,118.25,1/28/2019,16:43,Credit card, R112.62 ,4.761904762, R5.63 ,5.5,January,Monday,Low
+841-18-8232,B,Mandalay,Normal,Female,Food and beverages, R71.20 ,1,3.56,74.76,1/5/2019,20:40,Credit card, R71.20 ,4.761904762, R3.56 ,9.2,January,Saturday,Low
+701-23-5550,B,Mandalay,Member,Male,Home and lifestyle, R38.81 ,4,7.762,163,3/19/2019,13:40,Ewallet, R155.24 ,4.761904762, R7.76 ,4.9,March,Tuesday,Low
+647-50-1224,A,Yangon,Normal,Female,Fashion accessories, R29.42 ,10,14.71,308.91,1/12/2019,16:23,Ewallet, R294.20 ,4.761904762, R14.71 ,8.9,January,Saturday,Medium
+541-48-8554,A,Yangon,Normal,Male,Sports and travel, R60.95 ,9,27.4275,575.98,1/7/2019,12:08,Credit card, R548.55 ,4.761904762, R27.43 ,6,January,Monday,High
+539-21-7227,B,Mandalay,Normal,Female,Sports and travel, R51.54 ,5,12.885,270.59,1/26/2019,17:45,Cash, R257.70 ,4.761904762, R12.89 ,4.2,January,Saturday,Medium
+213-32-1216,A,Yangon,Normal,Female,Electronic accessories, R66.06 ,6,19.818,416.18,1/23/2019,10:28,Cash, R396.36 ,4.761904762, R19.82 ,7.3,January,Wednesday,Medium
+747-58-7183,B,Mandalay,Normal,Male,Fashion accessories, R57.27 ,3,8.5905,180.4,2/9/2019,20:31,Ewallet, R171.81 ,4.761904762, R8.59 ,6.5,February,Saturday,Low
+582-52-8065,B,Mandalay,Normal,Female,Fashion accessories, R54.31 ,9,24.4395,513.23,2/22/2019,10:49,Cash, R488.79 ,4.761904762, R24.44 ,8.9,February,Friday,High
+210-57-1719,B,Mandalay,Normal,Female,Health and beauty, R58.24 ,9,26.208,550.37,2/5/2019,12:34,Cash, R524.16 ,4.761904762, R26.21 ,9.7,February,Tuesday,High
+399-69-4630,C,Naypyitaw,Normal,Male,Electronic accessories, R22.21 ,6,6.663,139.92,3/7/2019,10:23,Credit card, R133.26 ,4.761904762, R6.66 ,8.6,March,Thursday,Low
+134-75-2619,A,Yangon,Member,Male,Electronic accessories, R19.32 ,7,6.762,142,3/25/2019,18:51,Cash, R135.24 ,4.761904762, R6.76 ,6.9,March,Monday,Low
+356-44-8813,B,Mandalay,Normal,Male,Home and lifestyle, R37.48 ,3,5.622,118.06,1/20/2019,13:45,Credit card, R112.44 ,4.761904762, R5.62 ,7.7,January,Sunday,Low
+198-66-9832,B,Mandalay,Member,Female,Fashion accessories, R72.04 ,2,7.204,151.28,2/4/2019,19:38,Cash, R144.08 ,4.761904762, R7.20 ,9.5,February,Monday,Low
+283-26-5248,C,Naypyitaw,Member,Female,Food and beverages, R98.52 ,10,49.26,"1,034.46",1/30/2019,20:23,Ewallet, R985.20 ,4.761904762, R49.26 ,4.5,January,Wednesday,High
+712-39-0363,A,Yangon,Member,Male,Food and beverages, R41.66 ,6,12.498,262.46,1/2/2019,15:24,Ewallet, R249.96 ,4.761904762, R12.50 ,5.6,January,Wednesday,Medium
+218-59-9410,A,Yangon,Member,Female,Home and lifestyle, R72.42 ,3,10.863,228.12,3/29/2019,16:54,Ewallet, R217.26 ,4.761904762, R10.86 ,8.2,March,Friday,Medium
+174-75-0888,B,Mandalay,Normal,Male,Electronic accessories, R21.58 ,9,9.711,203.93,3/14/2019,12:32,Cash, R194.22 ,4.761904762, R9.71 ,7.3,March,Thursday,Medium
+866-99-7614,C,Naypyitaw,Normal,Male,Food and beverages, R89.20 ,10,44.6,936.6,2/11/2019,15:42,Credit card, R892.00 ,4.761904762, R44.60 ,4.4,February,Monday,High
+134-54-4720,B,Mandalay,Normal,Female,Electronic accessories, R42.42 ,8,16.968,356.33,1/30/2019,13:58,Ewallet, R339.36 ,4.761904762, R16.97 ,5.7,January,Wednesday,Medium
+760-90-2357,A,Yangon,Member,Male,Electronic accessories, R74.51 ,6,22.353,469.41,3/20/2019,15:08,Ewallet, R447.06 ,4.761904762, R22.35 ,5,March,Wednesday,Medium
+514-37-2845,B,Mandalay,Normal,Male,Fashion accessories, R99.25 ,2,9.925,208.43,3/20/2019,13:02,Cash, R198.50 ,4.761904762, R9.93 ,9,March,Wednesday,Medium
+698-98-5964,A,Yangon,Normal,Female,Food and beverages, R81.21 ,10,40.605,852.71,1/17/2019,13:01,Credit card, R812.10 ,4.761904762, R40.61 ,6.3,January,Thursday,High
+718-57-9773,C,Naypyitaw,Normal,Female,Sports and travel, R49.33 ,10,24.665,517.97,2/3/2019,16:40,Credit card, R493.30 ,4.761904762, R24.67 ,9.4,February,Sunday,High
+651-88-7328,A,Yangon,Normal,Female,Fashion accessories, R65.74 ,9,29.583,621.24,1/1/2019,13:55,Cash, R591.66 ,4.761904762, R29.58 ,7.7,January,Tuesday,High
+241-11-2261,B,Mandalay,Normal,Female,Fashion accessories, R79.86 ,7,27.951,586.97,1/10/2019,10:33,Credit card, R559.02 ,4.761904762, R27.95 ,5.5,January,Thursday,High
+408-26-9866,C,Naypyitaw,Normal,Female,Sports and travel, R73.98 ,7,25.893,543.75,3/2/2019,16:42,Ewallet, R517.86 ,4.761904762, R25.89 ,4.1,March,Saturday,High
+834-83-1826,B,Mandalay,Member,Female,Home and lifestyle, R82.04 ,5,20.51,430.71,2/25/2019,17:16,Credit card, R410.20 ,4.761904762, R20.51 ,7.6,February,Monday,Medium
+343-61-3544,B,Mandalay,Member,Male,Sports and travel, R26.67 ,10,13.335,280.04,1/29/2019,11:48,Cash, R266.70 ,4.761904762, R13.34 ,8.6,January,Tuesday,Medium
+239-48-4278,A,Yangon,Member,Male,Food and beverages, R10.13 ,7,3.5455,74.46,3/10/2019,19:35,Ewallet, R70.91 ,4.761904762, R3.55 ,8.3,March,Sunday,Low
+355-34-6244,B,Mandalay,Normal,Male,Food and beverages, R72.39 ,2,7.239,152.02,1/13/2019,19:55,Credit card, R144.78 ,4.761904762, R7.24 ,8.1,January,Sunday,Low
+550-84-8664,A,Yangon,Normal,Male,Sports and travel, R85.91 ,5,21.4775,451.03,3/22/2019,14:33,Credit card, R429.55 ,4.761904762, R21.48 ,8.6,March,Friday,Medium
+339-96-8318,B,Mandalay,Member,Male,Fashion accessories, R81.31 ,7,28.4585,597.63,3/1/2019,19:49,Ewallet, R569.17 ,4.761904762, R28.46 ,6.3,March,Friday,High
+458-61-0011,B,Mandalay,Normal,Male,Food and beverages, R60.30 ,4,12.06,253.26,2/20/2019,18:43,Cash, R241.20 ,4.761904762, R12.06 ,5.8,February,Wednesday,Medium
+592-34-6155,C,Naypyitaw,Normal,Male,Food and beverages, R31.77 ,4,6.354,133.43,1/14/2019,14:43,Ewallet, R127.08 ,4.761904762, R6.35 ,6.2,January,Monday,Low
+797-88-0493,A,Yangon,Normal,Female,Health and beauty, R64.27 ,4,12.854,269.93,3/26/2019,13:54,Cash, R257.08 ,4.761904762, R12.85 ,7.7,March,Tuesday,Medium
+207-73-1363,B,Mandalay,Normal,Male,Health and beauty, R69.51 ,2,6.951,145.97,3/1/2019,12:15,Ewallet, R139.02 ,4.761904762, R6.95 ,8.1,March,Friday,Low
+390-31-6381,C,Naypyitaw,Normal,Male,Food and beverages, R27.22 ,3,4.083,85.74,1/7/2019,12:37,Cash, R81.66 ,4.761904762, R4.08 ,7.3,January,Monday,Low
+443-82-0585,A,Yangon,Member,Female,Health and beauty, R77.68 ,4,15.536,326.26,2/1/2019,19:54,Cash, R310.72 ,4.761904762, R15.54 ,8.4,February,Friday,Medium
+339-18-7061,C,Naypyitaw,Member,Female,Fashion accessories, R92.98 ,2,9.298,195.26,2/13/2019,15:06,Credit card, R185.96 ,4.761904762, R9.30 ,8,February,Wednesday,Low
+359-90-3665,B,Mandalay,Member,Female,Fashion accessories, R18.08 ,4,3.616,75.94,1/14/2019,18:03,Credit card, R72.32 ,4.761904762, R3.62 ,9.5,January,Monday,Low
+375-72-3056,B,Mandalay,Normal,Male,Sports and travel, R63.06 ,3,9.459,198.64,1/19/2019,15:58,Ewallet, R189.18 ,4.761904762, R9.46 ,7,January,Saturday,Low
+127-47-6963,A,Yangon,Normal,Male,Health and beauty, R51.71 ,4,10.342,217.18,3/9/2019,13:53,Credit card, R206.84 ,4.761904762, R10.34 ,9.8,March,Saturday,Medium
+278-86-2735,A,Yangon,Normal,Female,Food and beverages, R52.34 ,3,7.851,164.87,3/27/2019,14:03,Cash, R157.02 ,4.761904762, R7.85 ,9.2,March,Wednesday,Low
+695-28-6250,A,Yangon,Normal,Female,Sports and travel, R43.06 ,5,10.765,226.07,2/4/2019,16:38,Ewallet, R215.30 ,4.761904762, R10.77 ,7.7,February,Monday,Medium
+379-17-6588,C,Naypyitaw,Normal,Male,Fashion accessories, R59.61 ,10,29.805,625.91,3/14/2019,11:07,Cash, R596.10 ,4.761904762, R29.81 ,5.3,March,Thursday,High
+227-50-3718,A,Yangon,Normal,Male,Health and beauty, R14.62 ,5,3.655,76.76,3/4/2019,12:23,Cash, R73.10 ,4.761904762, R3.66 ,4.4,March,Monday,Low
+302-15-2162,C,Naypyitaw,Member,Male,Health and beauty, R46.53 ,6,13.959,293.14,3/3/2019,10:54,Credit card, R279.18 ,4.761904762, R13.96 ,4.3,March,Sunday,Medium
+788-07-8452,C,Naypyitaw,Member,Female,Home and lifestyle, R24.24 ,7,8.484,178.16,1/27/2019,17:38,Ewallet, R169.68 ,4.761904762, R8.48 ,9.4,January,Sunday,Low
+560-49-6611,A,Yangon,Member,Female,Sports and travel, R45.58 ,1,2.279,47.86,2/7/2019,14:13,Cash, R45.58 ,4.761904762, R2.28 ,9.8,February,Thursday,Low
+880-35-0356,A,Yangon,Member,Female,Sports and travel, R75.20 ,3,11.28,236.88,2/5/2019,11:51,Ewallet, R225.60 ,4.761904762, R11.28 ,4.8,February,Tuesday,Medium
+585-11-6748,B,Mandalay,Member,Male,Sports and travel, R96.80 ,3,14.52,304.92,3/15/2019,13:05,Cash, R290.40 ,4.761904762, R14.52 ,5.3,March,Friday,Medium
+470-31-3286,B,Mandalay,Normal,Male,Health and beauty, R14.82 ,3,2.223,46.68,3/1/2019,11:30,Credit card, R44.46 ,4.761904762, R2.22 ,8.7,March,Friday,Low
+152-68-2907,A,Yangon,Normal,Male,Food and beverages, R52.20 ,3,7.83,164.43,2/15/2019,13:30,Credit card, R156.60 ,4.761904762, R7.83 ,9.5,February,Friday,Low
+123-35-4896,C,Naypyitaw,Normal,Female,Sports and travel, R46.66 ,9,20.997,440.94,2/17/2019,19:11,Ewallet, R419.94 ,4.761904762, R21.00 ,5.3,February,Sunday,Medium
+258-69-7810,C,Naypyitaw,Normal,Female,Fashion accessories, R36.85 ,5,9.2125,193.46,1/26/2019,18:53,Cash, R184.25 ,4.761904762, R9.21 ,9.2,January,Saturday,Low
+334-64-2006,A,Yangon,Member,Female,Home and lifestyle, R70.32 ,2,7.032,147.67,3/24/2019,14:22,Ewallet, R140.64 ,4.761904762, R7.03 ,9.6,March,Sunday,Low
+219-61-4139,C,Naypyitaw,Normal,Male,Electronic accessories, R83.08 ,1,4.154,87.23,1/23/2019,17:16,Ewallet, R83.08 ,4.761904762, R4.15 ,6.4,January,Wednesday,Low
+881-41-7302,C,Naypyitaw,Normal,Female,Fashion accessories, R64.99 ,1,3.2495,68.24,1/26/2019,10:06,Credit card, R64.99 ,4.761904762, R3.25 ,4.5,January,Saturday,Low
+373-09-4567,C,Naypyitaw,Normal,Male,Food and beverages, R77.56 ,10,38.78,814.38,3/14/2019,20:35,Ewallet, R775.60 ,4.761904762, R38.78 ,6.9,March,Thursday,High
+642-30-6693,B,Mandalay,Normal,Female,Sports and travel, R54.51 ,6,16.353,343.41,3/17/2019,13:54,Ewallet, R327.06 ,4.761904762, R16.35 ,7.8,March,Sunday,Medium
+484-22-8230,C,Naypyitaw,Member,Female,Fashion accessories, R51.89 ,7,18.1615,381.39,1/8/2019,20:08,Cash, R363.23 ,4.761904762, R18.16 ,4.5,January,Tuesday,Medium
+830-58-2383,B,Mandalay,Normal,Male,Home and lifestyle, R31.75 ,4,6.35,133.35,2/8/2019,15:26,Cash, R127.00 ,4.761904762, R6.35 ,8.6,February,Friday,Low
+559-98-9873,A,Yangon,Member,Female,Fashion accessories, R53.65 ,7,18.7775,394.33,2/10/2019,12:56,Ewallet, R375.55 ,4.761904762, R18.78 ,5.2,February,Sunday,Medium
+544-32-5024,C,Naypyitaw,Member,Female,Food and beverages, R49.79 ,4,9.958,209.12,3/28/2019,19:16,Credit card, R199.16 ,4.761904762, R9.96 ,6.4,March,Thursday,Medium
+318-12-0304,A,Yangon,Normal,Male,Fashion accessories, R30.61 ,1,1.5305,32.14,1/23/2019,12:20,Ewallet, R30.61 ,4.761904762, R1.53 ,5.2,January,Wednesday,Low
+349-97-8902,B,Mandalay,Member,Male,Food and beverages, R57.89 ,2,5.789,121.57,1/17/2019,10:37,Ewallet, R115.78 ,4.761904762, R5.79 ,8.9,January,Thursday,Low
+421-95-9805,A,Yangon,Normal,Female,Electronic accessories, R28.96 ,1,1.448,30.41,2/7/2019,10:18,Credit card, R28.96 ,4.761904762, R1.45 ,6.2,February,Thursday,Low
+277-35-5865,C,Naypyitaw,Member,Female,Food and beverages, R98.97 ,9,44.5365,935.27,3/9/2019,11:23,Cash, R890.73 ,4.761904762, R44.54 ,6.7,March,Saturday,High
+789-23-8625,B,Mandalay,Member,Male,Fashion accessories, R93.22 ,3,13.983,293.64,1/24/2019,11:45,Cash, R279.66 ,4.761904762, R13.98 ,7.2,January,Thursday,Medium
+284-54-4231,C,Naypyitaw,Member,Male,Sports and travel, R80.93 ,1,4.0465,84.98,1/19/2019,16:08,Credit card, R80.93 ,4.761904762, R4.05 ,9,January,Saturday,Low
+443-59-0061,A,Yangon,Member,Male,Food and beverages, R67.45 ,10,33.725,708.23,2/3/2019,11:25,Ewallet, R674.50 ,4.761904762, R33.73 ,4.2,February,Sunday,High
+509-29-3912,A,Yangon,Member,Female,Sports and travel, R38.72 ,9,17.424,365.9,3/20/2019,12:24,Ewallet, R348.48 ,4.761904762, R17.42 ,4.2,March,Wednesday,Medium
+327-40-9673,B,Mandalay,Member,Male,Sports and travel, R72.60 ,6,21.78,457.38,1/13/2019,19:51,Cash, R435.60 ,4.761904762, R21.78 ,6.9,January,Sunday,Medium
+840-19-2096,C,Naypyitaw,Member,Male,Electronic accessories, R87.91 ,5,21.9775,461.53,3/14/2019,18:10,Ewallet, R439.55 ,4.761904762, R21.98 ,4.4,March,Thursday,Medium
+828-46-6863,A,Yangon,Member,Male,Food and beverages, R98.53 ,6,29.559,620.74,1/23/2019,11:22,Credit card, R591.18 ,4.761904762, R29.56 ,4,January,Wednesday,High
+641-96-3695,C,Naypyitaw,Member,Female,Fashion accessories, R43.46 ,6,13.038,273.8,2/7/2019,17:55,Ewallet, R260.76 ,4.761904762, R13.04 ,8.5,February,Thursday,Medium
+420-97-3340,A,Yangon,Normal,Female,Food and beverages, R71.68 ,3,10.752,225.79,3/28/2019,15:30,Credit card, R215.04 ,4.761904762, R10.75 ,9.2,March,Thursday,Medium
+436-54-4512,A,Yangon,Member,Female,Food and beverages, R91.61 ,1,4.5805,96.19,3/20/2019,19:44,Cash, R91.61 ,4.761904762, R4.58 ,9.8,March,Wednesday,Low
+670-79-6321,B,Mandalay,Member,Female,Home and lifestyle, R94.59 ,7,33.1065,695.24,1/17/2019,15:27,Credit card, R662.13 ,4.761904762, R33.11 ,4.9,January,Thursday,High
+852-62-7105,B,Mandalay,Normal,Female,Fashion accessories, R83.25 ,10,41.625,874.13,1/12/2019,11:25,Credit card, R832.50 ,4.761904762, R41.63 ,4.4,January,Saturday,High
+598-06-7312,B,Mandalay,Member,Male,Fashion accessories, R91.35 ,1,4.5675,95.92,2/16/2019,15:42,Cash, R91.35 ,4.761904762, R4.57 ,6.8,February,Saturday,Low
+135-13-8269,B,Mandalay,Member,Female,Food and beverages, R78.88 ,2,7.888,165.65,1/26/2019,16:04,Cash, R157.76 ,4.761904762, R7.89 ,9.1,January,Saturday,Low
+816-57-2053,A,Yangon,Normal,Male,Sports and travel, R60.87 ,2,6.087,127.83,3/9/2019,12:37,Ewallet, R121.74 ,4.761904762, R6.09 ,8.7,March,Saturday,Low
+628-90-8624,B,Mandalay,Member,Male,Health and beauty, R82.58 ,10,41.29,867.09,3/14/2019,14:41,Cash, R825.80 ,4.761904762, R41.29 ,5,March,Thursday,High
+856-66-2701,A,Yangon,Member,Male,Home and lifestyle, R53.30 ,3,7.995,167.9,1/25/2019,14:19,Ewallet, R159.90 ,4.761904762, R8.00 ,7.5,January,Friday,Low
+308-39-1707,A,Yangon,Normal,Female,Fashion accessories, R12.09 ,1,0.6045,12.69,1/26/2019,18:19,Credit card, R12.09 ,4.761904762, R0.60 ,8.2,January,Saturday,Low
+149-61-1929,A,Yangon,Normal,Male,Sports and travel, R64.19 ,10,32.095,674,1/19/2019,14:08,Credit card, R641.90 ,4.761904762, R32.10 ,6.7,January,Saturday,High
+655-07-2265,A,Yangon,Normal,Male,Electronic accessories, R78.31 ,3,11.7465,246.68,3/5/2019,16:38,Ewallet, R234.93 ,4.761904762, R11.75 ,5.4,March,Tuesday,Medium
+589-02-8023,A,Yangon,Member,Male,Food and beverages, R83.77 ,2,8.377,175.92,1/15/2019,10:54,Credit card, R167.54 ,4.761904762, R8.38 ,7,January,Tuesday,Low
+420-04-7590,B,Mandalay,Normal,Male,Home and lifestyle, R99.70 ,3,14.955,314.06,3/18/2019,11:29,Ewallet, R299.10 ,4.761904762, R14.96 ,4.7,March,Monday,Medium
+182-88-2763,B,Mandalay,Member,Male,Food and beverages, R79.91 ,3,11.9865,251.72,3/20/2019,19:28,Credit card, R239.73 ,4.761904762, R11.99 ,5,March,Wednesday,Medium
+188-55-0967,B,Mandalay,Member,Male,Health and beauty, R66.47 ,10,33.235,697.94,1/15/2019,15:01,Credit card, R664.70 ,4.761904762, R33.24 ,5,January,Tuesday,High
+610-46-4100,A,Yangon,Normal,Male,Health and beauty, R28.95 ,7,10.1325,212.78,3/3/2019,20:31,Credit card, R202.65 ,4.761904762, R10.13 ,6,March,Sunday,Medium
+318-81-2368,C,Naypyitaw,Normal,Female,Electronic accessories, R46.20 ,1,2.31,48.51,3/19/2019,12:16,Cash, R46.20 ,4.761904762, R2.31 ,6.3,March,Tuesday,Low
+364-33-8584,B,Mandalay,Member,Female,Food and beverages, R17.63 ,5,4.4075,92.56,3/8/2019,15:27,Cash, R88.15 ,4.761904762, R4.41 ,8.5,March,Friday,Low
+665-63-9737,B,Mandalay,Normal,Male,Fashion accessories, R52.42 ,3,7.863,165.12,2/27/2019,17:36,Ewallet, R157.26 ,4.761904762, R7.86 ,7.5,February,Wednesday,Low
+695-09-5146,B,Mandalay,Member,Female,Food and beverages, R98.79 ,3,14.8185,311.19,2/23/2019,20:00,Ewallet, R296.37 ,4.761904762, R14.82 ,6.4,February,Saturday,Medium
+155-45-3814,C,Naypyitaw,Member,Female,Electronic accessories, R88.55 ,8,35.42,743.82,3/19/2019,15:29,Ewallet, R708.40 ,4.761904762, R35.42 ,4.7,March,Tuesday,High
+794-32-2436,B,Mandalay,Member,Male,Electronic accessories, R55.67 ,2,5.567,116.91,3/27/2019,15:08,Ewallet, R111.34 ,4.761904762, R5.57 ,6,March,Wednesday,Low
+131-15-8856,C,Naypyitaw,Member,Female,Food and beverages, R72.52 ,8,29.008,609.17,3/30/2019,19:26,Credit card, R580.16 ,4.761904762, R29.01 ,4,March,Saturday,High
+273-84-2164,C,Naypyitaw,Member,Male,Electronic accessories, R12.05 ,5,3.0125,63.26,2/16/2019,15:53,Ewallet, R60.25 ,4.761904762, R3.01 ,5.5,February,Saturday,Low
+706-36-6154,A,Yangon,Member,Male,Home and lifestyle, R19.36 ,9,8.712,182.95,1/18/2019,18:43,Ewallet, R174.24 ,4.761904762, R8.71 ,8.7,January,Friday,Low
+778-89-7974,C,Naypyitaw,Normal,Male,Health and beauty, R70.21 ,6,21.063,442.32,3/30/2019,14:58,Cash, R421.26 ,4.761904762, R21.06 ,7.4,March,Saturday,Medium
+574-31-8277,B,Mandalay,Member,Male,Fashion accessories, R33.63 ,1,1.6815,35.31,3/20/2019,19:55,Cash, R33.63 ,4.761904762, R1.68 ,5.6,March,Wednesday,Low
+859-71-0933,C,Naypyitaw,Member,Female,Sports and travel, R15.49 ,2,1.549,32.53,1/16/2019,15:10,Cash, R30.98 ,4.761904762, R1.55 ,6.3,January,Wednesday,Low
+740-11-5257,C,Naypyitaw,Normal,Male,Electronic accessories, R24.74 ,10,12.37,259.77,2/24/2019,16:44,Cash, R247.40 ,4.761904762, R12.37 ,7.1,February,Sunday,Medium
+369-82-2676,B,Mandalay,Normal,Male,Electronic accessories, R75.66 ,5,18.915,397.22,1/15/2019,18:22,Ewallet, R378.30 ,4.761904762, R18.92 ,7.8,January,Tuesday,Medium
+563-47-4072,B,Mandalay,Normal,Female,Health and beauty, R55.81 ,6,16.743,351.6,1/22/2019,11:52,Cash, R334.86 ,4.761904762, R16.74 ,9.9,January,Tuesday,Medium
+742-04-5161,A,Yangon,Member,Male,Home and lifestyle, R72.78 ,10,36.39,764.19,2/3/2019,17:24,Cash, R727.80 ,4.761904762, R36.39 ,7.3,February,Sunday,High
+149-15-7606,B,Mandalay,Member,Male,Sports and travel, R37.32 ,9,16.794,352.67,3/6/2019,15:31,Ewallet, R335.88 ,4.761904762, R16.79 ,5.1,March,Wednesday,Medium
+133-77-3154,B,Mandalay,Member,Male,Fashion accessories, R60.18 ,4,12.036,252.76,2/16/2019,18:04,Credit card, R240.72 ,4.761904762, R12.04 ,9.4,February,Saturday,Medium
+169-52-4504,A,Yangon,Normal,Female,Electronic accessories, R15.69 ,3,2.3535,49.42,3/14/2019,14:13,Credit card, R47.07 ,4.761904762, R2.35 ,5.8,March,Thursday,Low
+250-81-7186,C,Naypyitaw,Normal,Female,Electronic accessories, R99.69 ,1,4.9845,104.67,2/27/2019,10:23,Credit card, R99.69 ,4.761904762, R4.98 ,8,February,Wednesday,Low
+562-12-5430,A,Yangon,Member,Female,Fashion accessories, R88.15 ,3,13.2225,277.67,1/18/2019,10:11,Ewallet, R264.45 ,4.761904762, R13.22 ,7.9,January,Friday,Medium
+816-72-8853,A,Yangon,Member,Female,Sports and travel, R27.93 ,5,6.9825,146.63,1/29/2019,15:48,Cash, R139.65 ,4.761904762, R6.98 ,5.9,January,Tuesday,Low
+491-38-3499,A,Yangon,Member,Male,Fashion accessories, R55.45 ,1,2.7725,58.22,2/26/2019,17:46,Credit card, R55.45 ,4.761904762, R2.77 ,4.9,February,Tuesday,Low
+322-02-2271,B,Mandalay,Normal,Female,Sports and travel, R42.97 ,3,6.4455,135.36,2/3/2019,11:46,Cash, R128.91 ,4.761904762, R6.45 ,9.3,February,Sunday,Low
+842-29-4695,C,Naypyitaw,Member,Male,Sports and travel, R17.14 ,7,5.999,125.98,1/16/2019,12:07,Credit card, R119.98 ,4.761904762, R6.00 ,7.9,January,Wednesday,Low
+725-67-2480,B,Mandalay,Member,Female,Fashion accessories, R58.75 ,6,17.625,370.13,3/24/2019,18:14,Credit card, R352.50 ,4.761904762, R17.63 ,5.9,March,Sunday,Medium
+641-51-2661,C,Naypyitaw,Member,Female,Food and beverages, R87.10 ,10,43.55,914.55,2/12/2019,14:45,Credit card, R871.00 ,4.761904762, R43.55 ,9.9,February,Tuesday,High
+714-02-3114,C,Naypyitaw,Normal,Female,Sports and travel, R98.80 ,2,9.88,207.48,2/21/2019,11:39,Cash, R197.60 ,4.761904762, R9.88 ,7.7,February,Thursday,Medium
+518-17-2983,A,Yangon,Normal,Female,Fashion accessories, R48.63 ,4,9.726,204.25,2/4/2019,15:44,Ewallet, R194.52 ,4.761904762, R9.73 ,7.6,February,Monday,Medium
+779-42-2410,B,Mandalay,Member,Male,Food and beverages, R57.74 ,3,8.661,181.88,2/20/2019,13:06,Ewallet, R173.22 ,4.761904762, R8.66 ,7.7,February,Wednesday,Low
+190-14-3147,B,Mandalay,Normal,Female,Health and beauty, R17.97 ,4,3.594,75.47,2/23/2019,20:43,Ewallet, R71.88 ,4.761904762, R3.59 ,6.4,February,Saturday,Low
+408-66-6712,C,Naypyitaw,Member,Female,Health and beauty, R47.71 ,6,14.313,300.57,2/16/2019,14:19,Ewallet, R286.26 ,4.761904762, R14.31 ,4.4,February,Saturday,Medium
+679-22-6530,B,Mandalay,Normal,Female,Sports and travel, R40.62 ,2,4.062,85.3,1/17/2019,10:01,Credit card, R81.24 ,4.761904762, R4.06 ,4.1,January,Thursday,Low
+588-47-8641,A,Yangon,Member,Male,Fashion accessories, R56.04 ,10,28.02,588.42,1/14/2019,19:30,Ewallet, R560.40 ,4.761904762, R28.02 ,4.4,January,Monday,High
+642-61-4706,B,Mandalay,Member,Male,Food and beverages, R93.40 ,2,9.34,196.14,3/30/2019,16:34,Cash, R186.80 ,4.761904762, R9.34 ,5.5,March,Saturday,Low
+576-31-4774,B,Mandalay,Normal,Female,Health and beauty, R73.41 ,3,11.0115,231.24,3/2/2019,13:10,Ewallet, R220.23 ,4.761904762, R11.01 ,4,March,Saturday,Medium
+556-41-6224,C,Naypyitaw,Normal,Male,Health and beauty, R33.64 ,8,13.456,282.58,2/15/2019,17:10,Credit card, R269.12 ,4.761904762, R13.46 ,9.3,February,Friday,Medium
+811-03-8790,A,Yangon,Normal,Female,Electronic accessories, R45.48 ,10,22.74,477.54,3/1/2019,10:22,Credit card, R454.80 ,4.761904762, R22.74 ,4.8,March,Friday,Medium
+242-11-3142,B,Mandalay,Member,Male,Fashion accessories, R83.77 ,2,8.377,175.92,2/24/2019,19:57,Cash, R167.54 ,4.761904762, R8.38 ,4.6,February,Sunday,Low
+752-23-3760,B,Mandalay,Member,Female,Sports and travel, R64.08 ,7,22.428,470.99,2/19/2019,19:29,Credit card, R448.56 ,4.761904762, R22.43 ,7.3,February,Tuesday,Medium
+274-05-5470,A,Yangon,Member,Female,Food and beverages, R73.47 ,4,14.694,308.57,2/23/2019,18:30,Cash, R293.88 ,4.761904762, R14.69 ,6,February,Saturday,Medium
+648-94-3045,C,Naypyitaw,Normal,Male,Health and beauty, R58.95 ,10,29.475,618.98,2/7/2019,14:27,Ewallet, R589.50 ,4.761904762, R29.48 ,8.1,February,Thursday,High
+130-67-4723,A,Yangon,Member,Male,Food and beverages, R48.50 ,6,14.55,305.55,1/11/2019,13:57,Ewallet, R291.00 ,4.761904762, R14.55 ,9.4,January,Friday,Medium
+528-87-5606,B,Mandalay,Member,Female,Electronic accessories, R39.48 ,1,1.974,41.45,2/12/2019,19:43,Cash, R39.48 ,4.761904762, R1.97 ,6.5,February,Tuesday,Low
+320-85-2052,B,Mandalay,Normal,Female,Sports and travel, R34.81 ,1,1.7405,36.55,1/14/2019,10:11,Credit card, R34.81 ,4.761904762, R1.74 ,7,January,Monday,Low
+370-96-0655,C,Naypyitaw,Normal,Female,Fashion accessories, R49.32 ,6,14.796,310.72,1/9/2019,13:46,Ewallet, R295.92 ,4.761904762, R14.80 ,7.1,January,Wednesday,Medium
+105-10-6182,A,Yangon,Member,Male,Fashion accessories, R21.48 ,2,2.148,45.11,2/27/2019,12:22,Ewallet, R42.96 ,4.761904762, R2.15 ,6.6,February,Wednesday,Low
+510-79-0415,B,Mandalay,Member,Female,Sports and travel, R23.08 ,6,6.924,145.4,1/24/2019,19:20,Ewallet, R138.48 ,4.761904762, R6.92 ,4.9,January,Thursday,Low
+241-96-5076,B,Mandalay,Member,Female,Home and lifestyle, R49.10 ,2,4.91,103.11,1/8/2019,12:58,Credit card, R98.20 ,4.761904762, R4.91 ,6.4,January,Tuesday,Low
+767-97-4650,B,Mandalay,Member,Female,Sports and travel, R64.83 ,2,6.483,136.14,1/8/2019,11:59,Credit card, R129.66 ,4.761904762, R6.48 ,8,January,Tuesday,Low
+648-83-1321,A,Yangon,Member,Male,Home and lifestyle, R63.56 ,10,31.78,667.38,1/16/2019,17:59,Cash, R635.60 ,4.761904762, R31.78 ,4.3,January,Wednesday,High
+173-57-2300,C,Naypyitaw,Member,Male,Sports and travel, R72.88 ,2,7.288,153.05,3/13/2019,12:51,Cash, R145.76 ,4.761904762, R7.29 ,6.1,March,Wednesday,Low
+305-03-2383,A,Yangon,Normal,Female,Food and beverages, R67.10 ,3,10.065,211.37,2/15/2019,10:36,Cash, R201.30 ,4.761904762, R10.07 ,7.5,February,Friday,Medium
+394-55-6384,C,Naypyitaw,Member,Female,Sports and travel, R70.19 ,9,31.5855,663.3,1/25/2019,13:38,Cash, R631.71 ,4.761904762, R31.59 ,6.7,January,Friday,High
+266-20-6657,C,Naypyitaw,Member,Male,Food and beverages, R55.04 ,7,19.264,404.54,3/12/2019,19:39,Ewallet, R385.28 ,4.761904762, R19.26 ,5.2,March,Tuesday,Medium
+689-05-1884,A,Yangon,Member,Male,Health and beauty, R48.63 ,10,24.315,510.62,3/4/2019,12:44,Cash, R486.30 ,4.761904762, R24.32 ,8.8,March,Monday,High
+196-01-2849,C,Naypyitaw,Member,Female,Fashion accessories, R73.38 ,7,25.683,539.34,2/10/2019,13:56,Cash, R513.66 ,4.761904762, R25.68 ,9.5,February,Sunday,High
+372-62-5264,C,Naypyitaw,Normal,Female,Food and beverages, R52.60 ,9,23.67,497.07,1/16/2019,14:42,Cash, R473.40 ,4.761904762, R23.67 ,7.6,January,Wednesday,Medium
+800-09-8606,A,Yangon,Member,Female,Home and lifestyle, R87.37 ,5,21.8425,458.69,1/29/2019,19:45,Cash, R436.85 ,4.761904762, R21.84 ,6.6,January,Tuesday,Medium
+182-52-7000,A,Yangon,Member,Female,Sports and travel, R27.04 ,4,5.408,113.57,1/1/2019,20:26,Ewallet, R108.16 ,4.761904762, R5.41 ,6.9,January,Tuesday,Low
+826-58-8051,B,Mandalay,Normal,Male,Home and lifestyle, R62.19 ,4,12.438,261.2,1/6/2019,19:46,Ewallet, R248.76 ,4.761904762, R12.44 ,4.3,January,Sunday,Medium
+868-06-0466,A,Yangon,Member,Male,Electronic accessories, R69.58 ,9,31.311,657.53,2/19/2019,19:38,Credit card, R626.22 ,4.761904762, R31.31 ,7.8,February,Tuesday,High
+751-41-9720,C,Naypyitaw,Normal,Male,Home and lifestyle, R97.50 ,10,48.75,"1,023.75",1/12/2019,16:18,Ewallet, R975.00 ,4.761904762, R48.75 ,8,January,Saturday,High
+626-43-7888,C,Naypyitaw,Normal,Female,Fashion accessories, R60.41 ,8,24.164,507.44,2/7/2019,12:23,Ewallet, R483.28 ,4.761904762, R24.16 ,9.6,February,Thursday,High
+176-64-7711,B,Mandalay,Normal,Male,Food and beverages, R32.32 ,3,4.848,101.81,3/27/2019,19:11,Credit card, R96.96 ,4.761904762, R4.85 ,4.3,March,Wednesday,Low
+191-29-0321,B,Mandalay,Member,Female,Fashion accessories, R19.77 ,10,9.885,207.59,2/27/2019,18:57,Credit card, R197.70 ,4.761904762, R9.89 ,5,February,Wednesday,Medium
+729-06-2010,B,Mandalay,Member,Male,Health and beauty, R80.47 ,9,36.2115,760.44,1/6/2019,11:18,Cash, R724.23 ,4.761904762, R36.21 ,9.2,January,Sunday,High
+640-48-5028,B,Mandalay,Member,Female,Home and lifestyle, R88.39 ,9,39.7755,835.29,3/2/2019,12:40,Cash, R795.51 ,4.761904762, R39.78 ,6.3,March,Saturday,High
+186-79-9562,B,Mandalay,Normal,Male,Health and beauty, R71.77 ,7,25.1195,527.51,3/29/2019,14:06,Cash, R502.39 ,4.761904762, R25.12 ,8.9,March,Friday,High
+834-45-5519,B,Mandalay,Normal,Female,Electronic accessories, R43.00 ,4,8.6,180.6,1/31/2019,20:48,Ewallet, R172.00 ,4.761904762, R8.60 ,7.6,January,Thursday,Low
+162-65-8559,C,Naypyitaw,Member,Male,Food and beverages, R68.98 ,1,3.449,72.43,1/21/2019,20:13,Cash, R68.98 ,4.761904762, R3.45 ,4.8,January,Monday,Low
+760-27-5490,C,Naypyitaw,Normal,Male,Fashion accessories, R15.62 ,8,6.248,131.21,1/20/2019,20:37,Ewallet, R124.96 ,4.761904762, R6.25 ,9.1,January,Sunday,Low
+445-30-9252,A,Yangon,Normal,Male,Sports and travel, R25.70 ,3,3.855,80.96,1/17/2019,17:59,Ewallet, R77.10 ,4.761904762, R3.86 ,6.1,January,Thursday,Low
+786-94-2700,A,Yangon,Member,Male,Food and beverages, R80.62 ,6,24.186,507.91,2/28/2019,20:18,Cash, R483.72 ,4.761904762, R24.19 ,9.1,February,Thursday,High
+728-88-7867,C,Naypyitaw,Member,Female,Home and lifestyle, R75.53 ,4,15.106,317.23,3/19/2019,15:52,Ewallet, R302.12 ,4.761904762, R15.11 ,8.3,March,Tuesday,Medium
+183-21-3799,C,Naypyitaw,Normal,Female,Electronic accessories, R77.63 ,9,34.9335,733.6,2/19/2019,15:14,Ewallet, R698.67 ,4.761904762, R34.93 ,7.2,February,Tuesday,High
+268-20-3585,C,Naypyitaw,Normal,Female,Health and beauty, R13.85 ,9,6.2325,130.88,2/4/2019,12:50,Ewallet, R124.65 ,4.761904762, R6.23 ,6,February,Monday,Low
+735-32-9839,C,Naypyitaw,Member,Male,Fashion accessories, R98.70 ,8,39.48,829.08,1/31/2019,10:36,Ewallet, R789.60 ,4.761904762, R39.48 ,8.5,January,Thursday,High
+258-92-7466,A,Yangon,Normal,Female,Health and beauty, R35.68 ,5,8.92,187.32,2/6/2019,18:33,Credit card, R178.40 ,4.761904762, R8.92 ,6.6,February,Wednesday,Low
+857-16-3520,A,Yangon,Member,Female,Fashion accessories, R71.46 ,7,25.011,525.23,3/28/2019,16:06,Ewallet, R500.22 ,4.761904762, R25.01 ,4.5,March,Thursday,High
+482-17-1179,A,Yangon,Member,Male,Electronic accessories, R11.94 ,3,1.791,37.61,1/19/2019,12:47,Credit card, R35.82 ,4.761904762, R1.79 ,8.1,January,Saturday,Low
+788-21-5741,A,Yangon,Normal,Male,Fashion accessories, R45.38 ,3,6.807,142.95,2/17/2019,13:34,Credit card, R136.14 ,4.761904762, R6.81 ,7.2,February,Sunday,Low
+821-14-9046,B,Mandalay,Member,Female,Fashion accessories, R17.48 ,6,5.244,110.12,1/18/2019,15:04,Credit card, R104.88 ,4.761904762, R5.24 ,6.1,January,Friday,Low
+418-05-0656,B,Mandalay,Normal,Female,Fashion accessories, R25.56 ,7,8.946,187.87,2/2/2019,20:42,Cash, R178.92 ,4.761904762, R8.95 ,7.1,February,Saturday,Low
+678-79-0726,C,Naypyitaw,Member,Female,Sports and travel, R90.63 ,9,40.7835,856.45,1/18/2019,15:28,Cash, R815.67 ,4.761904762, R40.78 ,5.1,January,Friday,High
+776-68-1096,B,Mandalay,Normal,Male,Home and lifestyle, R44.12 ,3,6.618,138.98,3/18/2019,13:45,Credit card, R132.36 ,4.761904762, R6.62 ,7.9,March,Monday,Low
+592-46-1692,C,Naypyitaw,Member,Female,Food and beverages, R36.77 ,7,12.8695,270.26,1/11/2019,20:10,Cash, R257.39 ,4.761904762, R12.87 ,7.4,January,Friday,Medium
+434-35-9162,B,Mandalay,Member,Male,Food and beverages, R23.34 ,4,4.668,98.03,2/4/2019,18:53,Ewallet, R93.36 ,4.761904762, R4.67 ,7.4,February,Monday,Low
+149-14-0304,C,Naypyitaw,Member,Female,Health and beauty, R28.50 ,8,11.4,239.4,2/6/2019,14:24,Cash, R228.00 ,4.761904762, R11.40 ,6.6,February,Wednesday,Medium
+442-44-6497,C,Naypyitaw,Member,Male,Home and lifestyle, R55.57 ,3,8.3355,175.05,1/8/2019,11:42,Credit card, R166.71 ,4.761904762, R8.34 ,5.9,January,Tuesday,Low
+174-64-0215,B,Mandalay,Normal,Male,Sports and travel, R69.74 ,10,34.87,732.27,3/5/2019,17:49,Credit card, R697.40 ,4.761904762, R34.87 ,8.9,March,Tuesday,High
+210-74-9613,C,Naypyitaw,Normal,Male,Fashion accessories, R97.26 ,4,19.452,408.49,3/16/2019,15:33,Ewallet, R389.04 ,4.761904762, R19.45 ,6.8,March,Saturday,Medium
+299-29-0180,B,Mandalay,Member,Female,Home and lifestyle, R52.18 ,7,18.263,383.52,3/9/2019,10:54,Cash, R365.26 ,4.761904762, R18.26 ,9.3,March,Saturday,Medium
+247-11-2470,A,Yangon,Member,Female,Fashion accessories, R22.32 ,4,4.464,93.74,3/1/2019,16:23,Credit card, R89.28 ,4.761904762, R4.46 ,4.4,March,Friday,Low
+635-28-5728,A,Yangon,Normal,Male,Health and beauty, R56.00 ,3,8.4,176.4,2/28/2019,19:33,Ewallet, R168.00 ,4.761904762, R8.40 ,4.8,February,Thursday,Low
+756-49-0168,A,Yangon,Member,Male,Fashion accessories, R19.70 ,1,0.985,20.69,2/8/2019,11:39,Ewallet, R19.70 ,4.761904762, R0.99 ,9.5,February,Friday,Low
+438-23-1242,B,Mandalay,Normal,Male,Electronic accessories, R75.88 ,7,26.558,557.72,1/24/2019,10:38,Ewallet, R531.16 ,4.761904762, R26.56 ,8.9,January,Thursday,High
+238-45-6950,B,Mandalay,Member,Male,Food and beverages, R53.72 ,1,2.686,56.41,3/1/2019,20:03,Ewallet, R53.72 ,4.761904762, R2.69 ,6.4,March,Friday,Low
+607-65-2441,C,Naypyitaw,Member,Male,Health and beauty, R81.95 ,10,40.975,860.48,3/10/2019,12:39,Credit card, R819.50 ,4.761904762, R40.98 ,6,March,Sunday,High
+386-27-7606,C,Naypyitaw,Member,Female,Home and lifestyle, R81.20 ,7,28.42,596.82,3/23/2019,15:59,Credit card, R568.40 ,4.761904762, R28.42 ,8.1,March,Saturday,High
+137-63-5492,C,Naypyitaw,Normal,Male,Electronic accessories, R58.76 ,10,29.38,616.98,1/29/2019,14:26,Ewallet, R587.60 ,4.761904762, R29.38 ,9,January,Tuesday,High
+197-77-7132,B,Mandalay,Member,Male,Electronic accessories, R91.56 ,8,36.624,769.1,1/12/2019,18:22,Ewallet, R732.48 ,4.761904762, R36.62 ,6,January,Saturday,High
+805-86-0265,A,Yangon,Normal,Male,Home and lifestyle, R93.96 ,9,42.282,887.92,3/20/2019,11:32,Cash, R845.64 ,4.761904762, R42.28 ,9.8,March,Wednesday,High
+733-29-1227,C,Naypyitaw,Normal,Male,Home and lifestyle, R55.61 ,7,19.4635,408.73,3/23/2019,12:41,Cash, R389.27 ,4.761904762, R19.46 ,8.5,March,Saturday,Medium
+451-73-2711,C,Naypyitaw,Normal,Male,Food and beverages, R84.83 ,1,4.2415,89.07,1/14/2019,15:20,Ewallet, R84.83 ,4.761904762, R4.24 ,8.8,January,Monday,Low
+373-14-0504,A,Yangon,Member,Female,Sports and travel, R71.63 ,2,7.163,150.42,2/12/2019,14:33,Ewallet, R143.26 ,4.761904762, R7.16 ,8.8,February,Tuesday,Low
+546-80-2899,A,Yangon,Member,Male,Home and lifestyle, R37.69 ,2,3.769,79.15,2/20/2019,15:29,Ewallet, R75.38 ,4.761904762, R3.77 ,9.5,February,Wednesday,Low
+345-68-9016,C,Naypyitaw,Member,Female,Sports and travel, R31.67 ,8,12.668,266.03,1/2/2019,16:19,Credit card, R253.36 ,4.761904762, R12.67 ,5.6,January,Wednesday,Medium
+390-17-5806,C,Naypyitaw,Member,Female,Food and beverages, R38.42 ,1,1.921,40.34,2/2/2019,16:33,Cash, R38.42 ,4.761904762, R1.92 ,8.6,February,Saturday,Low
+457-13-1708,B,Mandalay,Member,Male,Fashion accessories, R65.23 ,10,32.615,684.92,1/8/2019,19:07,Credit card, R652.30 ,4.761904762, R32.62 ,5.2,January,Tuesday,High
+664-14-2882,C,Naypyitaw,Member,Female,Home and lifestyle, R10.53 ,5,2.6325,55.28,1/30/2019,14:43,Credit card, R52.65 ,4.761904762, R2.63 ,5.8,January,Wednesday,Low
+487-79-6868,B,Mandalay,Member,Female,Home and lifestyle, R12.29 ,9,5.5305,116.14,3/26/2019,19:28,Credit card, R110.61 ,4.761904762, R5.53 ,8,March,Tuesday,Low
+314-23-4520,C,Naypyitaw,Member,Male,Health and beauty, R81.23 ,7,28.4305,597.04,1/15/2019,20:44,Cash, R568.61 ,4.761904762, R28.43 ,9,January,Tuesday,High
+210-30-7976,B,Mandalay,Member,Female,Fashion accessories, R22.32 ,4,4.464,93.74,3/14/2019,11:16,Ewallet, R89.28 ,4.761904762, R4.46 ,4.1,March,Thursday,Low
+585-86-8361,A,Yangon,Normal,Female,Food and beverages, R27.28 ,5,6.82,143.22,2/3/2019,10:31,Credit card, R136.40 ,4.761904762, R6.82 ,8.6,February,Sunday,Low
+807-14-7833,A,Yangon,Member,Female,Electronic accessories, R17.42 ,10,8.71,182.91,2/22/2019,12:30,Ewallet, R174.20 ,4.761904762, R8.71 ,7,February,Friday,Low
+775-72-1988,B,Mandalay,Normal,Male,Home and lifestyle, R73.28 ,5,18.32,384.72,1/24/2019,15:05,Ewallet, R366.40 ,4.761904762, R18.32 ,8.4,January,Thursday,Medium
+288-38-3758,C,Naypyitaw,Member,Female,Fashion accessories, R84.87 ,3,12.7305,267.34,1/25/2019,18:30,Ewallet, R254.61 ,4.761904762, R12.73 ,7.4,January,Friday,Medium
+652-43-6591,A,Yangon,Normal,Female,Fashion accessories, R97.29 ,8,38.916,817.24,3/9/2019,13:18,Credit card, R778.32 ,4.761904762, R38.92 ,6.2,March,Saturday,High
+785-96-0615,B,Mandalay,Member,Female,Electronic accessories, R35.74 ,8,14.296,300.22,2/17/2019,15:28,Ewallet, R285.92 ,4.761904762, R14.30 ,4.9,February,Sunday,Medium
+406-46-7107,A,Yangon,Normal,Female,Home and lifestyle, R96.52 ,6,28.956,608.08,1/11/2019,11:52,Cash, R579.12 ,4.761904762, R28.96 ,4.5,January,Friday,High
+250-17-5703,A,Yangon,Member,Male,Food and beverages, R18.85 ,10,9.425,197.93,2/27/2019,18:24,Ewallet, R188.50 ,4.761904762, R9.43 ,5.6,February,Wednesday,Low
+156-95-3964,A,Yangon,Normal,Female,Food and beverages, R55.39 ,4,11.078,232.64,3/25/2019,15:19,Ewallet, R221.56 ,4.761904762, R11.08 ,8,March,Monday,Medium
+842-40-8179,B,Mandalay,Member,Female,Food and beverages, R77.20 ,10,38.6,810.6,2/11/2019,10:38,Credit card, R772.00 ,4.761904762, R38.60 ,5.6,February,Monday,High
+525-09-8450,B,Mandalay,Normal,Male,Electronic accessories, R72.13 ,10,36.065,757.37,1/31/2019,15:12,Credit card, R721.30 ,4.761904762, R36.07 ,4.2,January,Thursday,High
+410-67-1709,A,Yangon,Member,Female,Fashion accessories, R63.88 ,8,25.552,536.59,1/20/2019,17:48,Ewallet, R511.04 ,4.761904762, R25.55 ,9.9,January,Sunday,High
+587-73-4862,A,Yangon,Member,Female,Health and beauty, R10.69 ,5,2.6725,56.12,3/26/2019,11:07,Ewallet, R53.45 ,4.761904762, R2.67 ,7.6,March,Tuesday,Low
+787-87-2010,A,Yangon,Member,Male,Health and beauty, R55.50 ,4,11.1,233.1,1/20/2019,15:48,Credit card, R222.00 ,4.761904762, R11.10 ,6.6,January,Sunday,Medium
+593-14-4239,B,Mandalay,Normal,Female,Home and lifestyle, R95.46 ,8,38.184,801.86,3/5/2019,19:40,Ewallet, R763.68 ,4.761904762, R38.18 ,4.7,March,Tuesday,High
+801-88-0346,C,Naypyitaw,Normal,Female,Fashion accessories, R76.06 ,3,11.409,239.59,1/5/2019,20:30,Credit card, R228.18 ,4.761904762, R11.41 ,9.8,January,Saturday,Medium
+388-76-2555,B,Mandalay,Normal,Male,Sports and travel, R13.69 ,6,4.107,86.25,2/13/2019,13:59,Cash, R82.14 ,4.761904762, R4.11 ,6.3,February,Wednesday,Low
+711-31-1234,B,Mandalay,Normal,Female,Electronic accessories, R95.64 ,4,19.128,401.69,3/16/2019,18:51,Cash, R382.56 ,4.761904762, R19.13 ,7.9,March,Saturday,Medium
+886-54-6089,A,Yangon,Normal,Female,Home and lifestyle, R11.43 ,6,3.429,72.01,1/15/2019,17:24,Cash, R68.58 ,4.761904762, R3.43 ,7.7,January,Tuesday,Low
+707-32-7409,B,Mandalay,Member,Female,Sports and travel, R95.54 ,4,19.108,401.27,2/26/2019,11:58,Ewallet, R382.16 ,4.761904762, R19.11 ,4.5,February,Tuesday,Medium
+759-98-4285,C,Naypyitaw,Member,Female,Health and beauty, R85.87 ,7,30.0545,631.14,2/27/2019,19:01,Credit card, R601.09 ,4.761904762, R30.05 ,8,February,Wednesday,High
+201-63-8275,C,Naypyitaw,Member,Female,Sports and travel, R67.99 ,7,23.7965,499.73,2/17/2019,16:50,Ewallet, R475.93 ,4.761904762, R23.80 ,5.7,February,Sunday,Medium
+471-06-8611,C,Naypyitaw,Normal,Female,Food and beverages, R52.42 ,1,2.621,55.04,2/6/2019,10:22,Credit card, R52.42 ,4.761904762, R2.62 ,6.3,February,Wednesday,Low
+200-16-5952,C,Naypyitaw,Member,Male,Food and beverages, R65.65 ,2,6.565,137.87,1/17/2019,16:46,Cash, R131.30 ,4.761904762, R6.57 ,6,January,Thursday,Low
+120-54-2248,B,Mandalay,Normal,Female,Food and beverages, R28.86 ,5,7.215,151.52,1/22/2019,18:08,Credit card, R144.30 ,4.761904762, R7.22 ,8,January,Tuesday,Low
+102-77-2261,C,Naypyitaw,Member,Male,Health and beauty, R65.31 ,7,22.8585,480.03,3/5/2019,18:02,Credit card, R457.17 ,4.761904762, R22.86 ,4.2,March,Tuesday,Medium
+875-31-8302,B,Mandalay,Normal,Male,Sports and travel, R93.38 ,1,4.669,98.05,1/3/2019,13:07,Cash, R93.38 ,4.761904762, R4.67 ,9.6,January,Thursday,Low
+102-06-2002,C,Naypyitaw,Member,Male,Sports and travel, R25.25 ,5,6.3125,132.56,3/20/2019,17:52,Cash, R126.25 ,4.761904762, R6.31 ,6.1,March,Wednesday,Low
+457-94-0464,B,Mandalay,Member,Male,Electronic accessories, R87.87 ,9,39.5415,830.37,1/31/2019,20:32,Ewallet, R790.83 ,4.761904762, R39.54 ,5.6,January,Thursday,High
+629-42-4133,C,Naypyitaw,Normal,Male,Health and beauty, R21.80 ,8,8.72,183.12,2/19/2019,19:24,Cash, R174.40 ,4.761904762, R8.72 ,8.3,February,Tuesday,Low
+534-53-3526,A,Yangon,Normal,Female,Sports and travel, R94.76 ,4,18.952,397.99,2/11/2019,16:06,Ewallet, R379.04 ,4.761904762, R18.95 ,7.8,February,Monday,Medium
+307-04-2070,A,Yangon,Member,Female,Fashion accessories, R30.62 ,1,1.531,32.15,2/5/2019,14:14,Credit card, R30.62 ,4.761904762, R1.53 ,4.1,February,Tuesday,Low
+468-99-7231,C,Naypyitaw,Normal,Female,Home and lifestyle, R44.01 ,8,17.604,369.68,3/3/2019,17:36,Cash, R352.08 ,4.761904762, R17.60 ,8.8,March,Sunday,Medium
+516-77-6464,C,Naypyitaw,Member,Female,Health and beauty, R10.16 ,5,2.54,53.34,2/24/2019,13:08,Ewallet, R50.80 ,4.761904762, R2.54 ,4.1,February,Sunday,Low
+404-91-5964,A,Yangon,Normal,Male,Electronic accessories, R74.58 ,7,26.103,548.16,2/4/2019,16:09,Credit card, R522.06 ,4.761904762, R26.10 ,9,February,Monday,High
+886-77-9084,C,Naypyitaw,Normal,Male,Electronic accessories, R71.89 ,8,28.756,603.88,2/19/2019,11:33,Ewallet, R575.12 ,4.761904762, R28.76 ,5.5,February,Tuesday,High
+790-38-4466,C,Naypyitaw,Normal,Female,Health and beauty, R10.99 ,5,2.7475,57.7,1/23/2019,10:18,Credit card, R54.95 ,4.761904762, R2.75 ,9.3,January,Wednesday,Low
+704-10-4056,C,Naypyitaw,Member,Male,Health and beauty, R60.47 ,3,9.0705,190.48,1/14/2019,10:55,Credit card, R181.41 ,4.761904762, R9.07 ,5.6,January,Monday,Low
+497-37-6538,A,Yangon,Normal,Male,Sports and travel, R58.91 ,7,20.6185,432.99,1/17/2019,15:15,Ewallet, R412.37 ,4.761904762, R20.62 ,9.7,January,Thursday,Medium
+651-96-5970,A,Yangon,Normal,Male,Fashion accessories, R46.41 ,1,2.3205,48.73,3/3/2019,20:06,Credit card, R46.41 ,4.761904762, R2.32 ,4,March,Sunday,Low
+400-80-4065,C,Naypyitaw,Member,Male,Health and beauty, R68.55 ,4,13.71,287.91,2/15/2019,20:21,Credit card, R274.20 ,4.761904762, R13.71 ,9.2,February,Friday,Medium
+744-16-7898,B,Mandalay,Normal,Female,Home and lifestyle, R97.37 ,10,48.685,"1,022.39",1/15/2019,13:48,Credit card, R973.70 ,4.761904762, R48.69 ,4.9,January,Tuesday,High
+263-12-5321,A,Yangon,Member,Male,Electronic accessories, R92.60 ,7,32.41,680.61,2/27/2019,12:52,Credit card, R648.20 ,4.761904762, R32.41 ,9.3,February,Wednesday,High
+702-72-0487,A,Yangon,Normal,Female,Electronic accessories, R46.61 ,2,4.661,97.88,2/26/2019,12:28,Credit card, R93.22 ,4.761904762, R4.66 ,6.6,February,Tuesday,Low
+605-83-1050,B,Mandalay,Normal,Male,Fashion accessories, R27.18 ,2,2.718,57.08,3/15/2019,16:26,Ewallet, R54.36 ,4.761904762, R2.72 ,4.3,March,Friday,Low
+443-60-9639,C,Naypyitaw,Member,Female,Home and lifestyle, R60.87 ,1,3.0435,63.91,1/24/2019,13:24,Cash, R60.87 ,4.761904762, R3.04 ,5.5,January,Thursday,Low
+864-24-7918,A,Yangon,Member,Female,Sports and travel, R24.49 ,10,12.245,257.15,2/22/2019,15:15,Cash, R244.90 ,4.761904762, R12.25 ,8.1,February,Friday,Medium
+359-94-5395,B,Mandalay,Normal,Male,Health and beauty, R92.78 ,1,4.639,97.42,3/15/2019,10:50,Credit card, R92.78 ,4.761904762, R4.64 ,9.8,March,Friday,Low
+401-09-4232,C,Naypyitaw,Member,Male,Home and lifestyle, R86.69 ,5,21.6725,455.12,2/11/2019,18:38,Ewallet, R433.45 ,4.761904762, R21.67 ,9.4,February,Monday,Medium
+751-15-6198,B,Mandalay,Normal,Male,Sports and travel, R23.01 ,6,6.903,144.96,1/12/2019,16:45,Ewallet, R138.06 ,4.761904762, R6.90 ,7.9,January,Saturday,Low
+324-41-6833,C,Naypyitaw,Member,Female,Electronic accessories, R30.20 ,8,12.08,253.68,3/3/2019,19:30,Ewallet, R241.60 ,4.761904762, R12.08 ,5.1,March,Sunday,Medium
+474-33-8305,C,Naypyitaw,Member,Male,Fashion accessories, R67.39 ,7,23.5865,495.32,3/23/2019,13:23,Ewallet, R471.73 ,4.761904762, R23.59 ,6.9,March,Saturday,Medium
+759-29-9521,A,Yangon,Member,Female,Fashion accessories, R48.96 ,9,22.032,462.67,3/4/2019,11:27,Cash, R440.64 ,4.761904762, R22.03 ,8,March,Monday,Medium
+831-81-6575,B,Mandalay,Member,Female,Electronic accessories, R75.59 ,9,34.0155,714.33,2/23/2019,11:12,Cash, R680.31 ,4.761904762, R34.02 ,8,February,Saturday,High
+220-68-6701,A,Yangon,Normal,Female,Home and lifestyle, R77.47 ,4,15.494,325.37,3/17/2019,16:36,Cash, R309.88 ,4.761904762, R15.49 ,4.2,March,Sunday,Medium
+618-34-8551,A,Yangon,Normal,Female,Sports and travel, R93.18 ,2,9.318,195.68,1/16/2019,18:41,Credit card, R186.36 ,4.761904762, R9.32 ,8.5,January,Wednesday,Low
+257-60-7754,A,Yangon,Normal,Female,Electronic accessories, R50.23 ,4,10.046,210.97,1/8/2019,17:12,Cash, R200.92 ,4.761904762, R10.05 ,9,January,Tuesday,Medium
+559-61-5987,B,Mandalay,Normal,Female,Health and beauty, R17.75 ,1,0.8875,18.64,1/14/2019,10:38,Cash, R17.75 ,4.761904762, R0.89 ,8.6,January,Monday,Low
+189-55-2313,C,Naypyitaw,Normal,Female,Fashion accessories, R62.18 ,10,31.09,652.89,1/31/2019,10:33,Ewallet, R621.80 ,4.761904762, R31.09 ,6,January,Thursday,High
+565-91-4567,B,Mandalay,Normal,Male,Health and beauty, R10.75 ,8,4.3,90.3,3/15/2019,14:38,Ewallet, R86.00 ,4.761904762, R4.30 ,6.2,March,Friday,Low
+380-60-5336,A,Yangon,Normal,Female,Electronic accessories, R40.26 ,10,20.13,422.73,2/24/2019,18:06,Credit card, R402.60 ,4.761904762, R20.13 ,5,February,Sunday,Medium
+815-04-6282,C,Naypyitaw,Member,Female,Sports and travel, R64.97 ,5,16.2425,341.09,2/8/2019,12:52,Credit card, R324.85 ,4.761904762, R16.24 ,6.5,February,Friday,Medium
+674-56-6360,A,Yangon,Normal,Male,Electronic accessories, R95.15 ,1,4.7575,99.91,3/22/2019,14:00,Cash, R95.15 ,4.761904762, R4.76 ,6,March,Friday,Low
+778-34-2523,A,Yangon,Member,Female,Electronic accessories, R48.62 ,8,19.448,408.41,1/24/2019,10:57,Cash, R388.96 ,4.761904762, R19.45 ,5,January,Thursday,Medium
+499-27-7781,B,Mandalay,Normal,Female,Food and beverages, R53.21 ,8,21.284,446.96,3/14/2019,16:45,Ewallet, R425.68 ,4.761904762, R21.28 ,5,March,Thursday,Medium
+477-59-2456,C,Naypyitaw,Normal,Female,Fashion accessories, R45.44 ,7,15.904,333.98,1/23/2019,11:15,Cash, R318.08 ,4.761904762, R15.90 ,9.2,January,Wednesday,Medium
+832-51-6761,A,Yangon,Normal,Male,Food and beverages, R33.88 ,8,13.552,284.59,1/19/2019,20:29,Ewallet, R271.04 ,4.761904762, R13.55 ,9.6,January,Saturday,Medium
+869-11-3082,B,Mandalay,Member,Male,Health and beauty, R96.16 ,4,19.232,403.87,1/27/2019,20:03,Credit card, R384.64 ,4.761904762, R19.23 ,8.4,January,Sunday,Medium
+190-59-3964,B,Mandalay,Member,Male,Food and beverages, R47.16 ,5,11.79,247.59,2/3/2019,14:35,Credit card, R235.80 ,4.761904762, R11.79 ,6,February,Sunday,Medium
+366-43-6862,B,Mandalay,Normal,Male,Electronic accessories, R52.89 ,4,10.578,222.14,3/25/2019,16:32,Ewallet, R211.56 ,4.761904762, R10.58 ,6.7,March,Monday,Medium
+186-43-8965,A,Yangon,Member,Female,Home and lifestyle, R47.68 ,2,4.768,100.13,2/24/2019,10:10,Credit card, R95.36 ,4.761904762, R4.77 ,4.1,February,Sunday,Low
+784-21-9238,C,Naypyitaw,Member,Male,Sports and travel, R10.17 ,1,0.5085,10.68,2/7/2019,14:15,Cash, R10.17 ,4.761904762, R0.51 ,5.9,February,Thursday,Low
+276-75-6884,A,Yangon,Normal,Female,Health and beauty, R68.71 ,3,10.3065,216.44,3/4/2019,10:05,Cash, R206.13 ,4.761904762, R10.31 ,8.7,March,Monday,Medium
+109-86-4363,B,Mandalay,Member,Female,Sports and travel, R60.08 ,7,21.028,441.59,2/14/2019,11:36,Credit card, R420.56 ,4.761904762, R21.03 ,4.5,February,Thursday,Medium
+569-76-2760,A,Yangon,Member,Female,Sports and travel, R22.01 ,4,4.402,92.44,1/29/2019,18:15,Credit card, R88.04 ,4.761904762, R4.40 ,6.6,January,Tuesday,Low
+222-42-0244,B,Mandalay,Member,Female,Health and beauty, R72.11 ,9,32.4495,681.44,1/28/2019,13:53,Credit card, R648.99 ,4.761904762, R32.45 ,7.7,January,Monday,High
+760-53-9233,A,Yangon,Member,Male,Fashion accessories, R41.28 ,3,6.192,130.03,3/26/2019,18:37,Credit card, R123.84 ,4.761904762, R6.19 ,8.5,March,Tuesday,Low
+538-22-0304,C,Naypyitaw,Normal,Male,Electronic accessories, R64.95 ,10,32.475,681.98,3/24/2019,18:27,Cash, R649.50 ,4.761904762, R32.48 ,5.2,March,Sunday,High
+416-17-9926,A,Yangon,Member,Female,Electronic accessories, R74.22 ,10,37.11,779.31,1/1/2019,14:42,Credit card, R742.20 ,4.761904762, R37.11 ,4.3,January,Tuesday,High
+237-44-6163,A,Yangon,Normal,Male,Electronic accessories, R10.56 ,8,4.224,88.7,1/24/2019,17:43,Cash, R84.48 ,4.761904762, R4.22 ,7.6,January,Thursday,Low
+636-17-0325,B,Mandalay,Normal,Male,Health and beauty, R62.57 ,4,12.514,262.79,2/25/2019,18:37,Cash, R250.28 ,4.761904762, R12.51 ,9.5,February,Monday,Medium
+343-75-9322,B,Mandalay,Member,Female,Sports and travel, R11.85 ,8,4.74,99.54,1/9/2019,16:34,Cash, R94.80 ,4.761904762, R4.74 ,4.1,January,Wednesday,Low
+528-14-9470,A,Yangon,Member,Male,Health and beauty, R91.30 ,1,4.565,95.87,2/14/2019,14:42,Ewallet, R91.30 ,4.761904762, R4.57 ,9.2,February,Thursday,Low
+427-45-9297,B,Mandalay,Member,Female,Home and lifestyle, R40.73 ,7,14.2555,299.37,3/12/2019,11:01,Ewallet, R285.11 ,4.761904762, R14.26 ,5.4,March,Tuesday,Medium
+807-34-3742,A,Yangon,Normal,Male,Fashion accessories, R52.38 ,1,2.619,55,3/26/2019,19:44,Cash, R52.38 ,4.761904762, R2.62 ,5.8,March,Tuesday,Low
+288-62-1085,A,Yangon,Member,Male,Fashion accessories, R38.54 ,5,9.635,202.34,1/9/2019,13:34,Ewallet, R192.70 ,4.761904762, R9.64 ,5.6,January,Wednesday,Medium
+670-71-7306,B,Mandalay,Normal,Male,Sports and travel, R44.63 ,6,13.389,281.17,1/2/2019,20:08,Credit card, R267.78 ,4.761904762, R13.39 ,5.1,January,Wednesday,Medium
+660-29-7083,C,Naypyitaw,Normal,Male,Electronic accessories, R55.87 ,10,27.935,586.64,1/15/2019,15:01,Cash, R558.70 ,4.761904762, R27.94 ,5.8,January,Tuesday,High
+271-77-8740,C,Naypyitaw,Member,Female,Sports and travel, R29.22 ,6,8.766,184.09,1/1/2019,11:40,Ewallet, R175.32 ,4.761904762, R8.77 ,5,January,Tuesday,Low
+497-36-0989,A,Yangon,Normal,Male,Fashion accessories, R51.94 ,3,7.791,163.61,2/15/2019,15:21,Cash, R155.82 ,4.761904762, R7.79 ,7.9,February,Friday,Low
+291-59-1384,B,Mandalay,Normal,Male,Electronic accessories, R60.30 ,1,3.015,63.32,2/28/2019,17:38,Cash, R60.30 ,4.761904762, R3.02 ,6,February,Thursday,Low
+860-73-6466,A,Yangon,Member,Female,Sports and travel, R39.47 ,2,3.947,82.89,3/2/2019,16:16,Credit card, R78.94 ,4.761904762, R3.95 ,5,March,Saturday,Low
+549-23-9016,C,Naypyitaw,Member,Female,Food and beverages, R14.87 ,2,1.487,31.23,2/13/2019,18:15,Credit card, R29.74 ,4.761904762, R1.49 ,8.9,February,Wednesday,Low
+896-34-0956,A,Yangon,Normal,Male,Fashion accessories, R21.32 ,1,1.066,22.39,1/26/2019,12:43,Cash, R21.32 ,4.761904762, R1.07 ,5.9,January,Saturday,Low
+804-38-3935,A,Yangon,Member,Male,Electronic accessories, R93.78 ,3,14.067,295.41,1/30/2019,11:32,Credit card, R281.34 ,4.761904762, R14.07 ,5.9,January,Wednesday,Medium
+585-90-0249,A,Yangon,Member,Male,Electronic accessories, R73.26 ,1,3.663,76.92,1/27/2019,18:08,Ewallet, R73.26 ,4.761904762, R3.66 ,9.7,January,Sunday,Low
+862-29-5914,C,Naypyitaw,Normal,Female,Sports and travel, R22.38 ,1,1.119,23.5,1/30/2019,17:08,Credit card, R22.38 ,4.761904762, R1.12 ,8.6,January,Wednesday,Low
+845-94-6841,C,Naypyitaw,Member,Female,Food and beverages, R72.88 ,9,32.796,688.72,1/8/2019,19:38,Cash, R655.92 ,4.761904762, R32.80 ,4,January,Tuesday,High
+125-45-2293,A,Yangon,Normal,Female,Fashion accessories, R99.10 ,6,29.73,624.33,1/19/2019,13:11,Cash, R594.60 ,4.761904762, R29.73 ,4.2,January,Saturday,High
+843-73-4724,A,Yangon,Normal,Male,Fashion accessories, R74.10 ,1,3.705,77.81,1/25/2019,11:05,Cash, R74.10 ,4.761904762, R3.71 ,9.2,January,Friday,Low
+409-33-9708,A,Yangon,Normal,Female,Fashion accessories, R98.48 ,2,9.848,206.81,2/19/2019,10:12,Ewallet, R196.96 ,4.761904762, R9.85 ,9.2,February,Tuesday,Medium
+658-66-3967,C,Naypyitaw,Normal,Male,Health and beauty, R53.19 ,7,18.6165,390.95,1/14/2019,15:42,Ewallet, R372.33 ,4.761904762, R18.62 ,5,January,Monday,Medium
+866-70-2814,B,Mandalay,Normal,Female,Electronic accessories, R52.79 ,10,26.395,554.3,2/25/2019,11:58,Ewallet, R527.90 ,4.761904762, R26.40 ,10,February,Monday,High
+160-22-2687,A,Yangon,Member,Female,Health and beauty, R95.95 ,5,23.9875,503.74,1/23/2019,14:21,Ewallet, R479.75 ,4.761904762, R23.99 ,8.8,January,Wednesday,High
+895-03-6665,B,Mandalay,Normal,Female,Fashion accessories, R36.51 ,9,16.4295,345.02,2/16/2019,10:52,Cash, R328.59 ,4.761904762, R16.43 ,4.2,February,Saturday,Medium
+770-42-8960,B,Mandalay,Normal,Male,Food and beverages, R21.12 ,8,8.448,177.41,1/1/2019,19:31,Cash, R168.96 ,4.761904762, R8.45 ,6.3,January,Tuesday,Low
+748-45-2862,A,Yangon,Member,Female,Home and lifestyle, R28.31 ,4,5.662,118.9,3/7/2019,18:35,Cash, R113.24 ,4.761904762, R5.66 ,8.2,March,Thursday,Low
+234-36-2483,B,Mandalay,Normal,Male,Health and beauty, R57.59 ,6,17.277,362.82,2/15/2019,13:51,Cash, R345.54 ,4.761904762, R17.28 ,5.1,February,Friday,Medium
+316-66-3011,A,Yangon,Member,Female,Food and beverages, R47.63 ,9,21.4335,450.1,1/23/2019,12:35,Cash, R428.67 ,4.761904762, R21.43 ,5,January,Wednesday,Medium
+848-95-6252,C,Naypyitaw,Member,Female,Home and lifestyle, R86.27 ,1,4.3135,90.58,2/20/2019,13:24,Ewallet, R86.27 ,4.761904762, R4.31 ,7,February,Wednesday,Low
+840-76-5966,A,Yangon,Member,Male,Sports and travel, R12.76 ,2,1.276,26.8,1/8/2019,18:06,Ewallet, R25.52 ,4.761904762, R1.28 ,7.8,January,Tuesday,Low
+152-03-4217,B,Mandalay,Normal,Female,Home and lifestyle, R11.28 ,9,5.076,106.6,3/17/2019,11:55,Credit card, R101.52 ,4.761904762, R5.08 ,4.3,March,Sunday,Low
+533-66-5566,B,Mandalay,Normal,Female,Home and lifestyle, R51.07 ,7,17.8745,375.36,1/12/2019,11:42,Cash, R357.49 ,4.761904762, R17.87 ,7,January,Saturday,Medium
+124-31-1458,A,Yangon,Member,Female,Electronic accessories, R79.59 ,3,11.9385,250.71,1/8/2019,14:30,Cash, R238.77 ,4.761904762, R11.94 ,6.6,January,Tuesday,Medium
+176-78-1170,C,Naypyitaw,Member,Male,Health and beauty, R33.81 ,3,5.0715,106.5,1/26/2019,15:11,Ewallet, R101.43 ,4.761904762, R5.07 ,7.3,January,Saturday,Low
+361-59-0574,B,Mandalay,Member,Male,Sports and travel, R90.53 ,8,36.212,760.45,3/15/2019,14:48,Credit card, R724.24 ,4.761904762, R36.21 ,6.5,March,Friday,High
+101-81-4070,C,Naypyitaw,Member,Female,Health and beauty, R62.82 ,2,6.282,131.92,1/17/2019,12:36,Ewallet, R125.64 ,4.761904762, R6.28 ,4.9,January,Thursday,Low
+631-34-1880,C,Naypyitaw,Member,Male,Food and beverages, R24.31 ,3,3.6465,76.58,1/8/2019,19:09,Credit card, R72.93 ,4.761904762, R3.65 ,4.3,January,Tuesday,Low
+852-82-2749,A,Yangon,Normal,Male,Sports and travel, R64.59 ,4,12.918,271.28,1/6/2019,13:35,Ewallet, R258.36 ,4.761904762, R12.92 ,9.3,January,Sunday,Medium
+873-14-6353,A,Yangon,Member,Male,Food and beverages, R24.82 ,7,8.687,182.43,2/16/2019,10:33,Credit card, R173.74 ,4.761904762, R8.69 ,7.1,February,Saturday,Low
+584-66-4073,C,Naypyitaw,Normal,Male,Fashion accessories, R56.50 ,1,2.825,59.33,3/13/2019,15:45,Ewallet, R56.50 ,4.761904762, R2.83 ,9.6,March,Wednesday,Low
+544-55-9589,B,Mandalay,Member,Female,Electronic accessories, R21.43 ,10,10.715,225.02,1/28/2019,11:51,Cash, R214.30 ,4.761904762, R10.72 ,6.2,January,Monday,Medium
+166-19-2553,A,Yangon,Member,Male,Sports and travel, R89.06 ,6,26.718,561.08,1/18/2019,17:26,Cash, R534.36 ,4.761904762, R26.72 ,9.9,January,Friday,High
+737-88-5876,A,Yangon,Member,Male,Home and lifestyle, R23.29 ,4,4.658,97.82,3/19/2019,11:52,Credit card, R93.16 ,4.761904762, R4.66 ,5.9,March,Tuesday,Low
+154-87-7367,C,Naypyitaw,Normal,Male,Home and lifestyle, R65.26 ,8,26.104,548.18,3/15/2019,14:04,Ewallet, R522.08 ,4.761904762, R26.10 ,6.3,March,Friday,High
+885-56-0389,C,Naypyitaw,Member,Male,Fashion accessories, R52.35 ,1,2.6175,54.97,2/12/2019,17:49,Cash, R52.35 ,4.761904762, R2.62 ,4,February,Tuesday,Low
+608-05-3804,B,Mandalay,Member,Male,Electronic accessories, R39.75 ,1,1.9875,41.74,2/25/2019,20:19,Cash, R39.75 ,4.761904762, R1.99 ,6.1,February,Monday,Low
+448-61-3783,A,Yangon,Normal,Female,Electronic accessories, R90.02 ,8,36.008,756.17,3/21/2019,16:08,Credit card, R720.16 ,4.761904762, R36.01 ,4.5,March,Thursday,High
+761-49-0439,B,Mandalay,Member,Female,Electronic accessories, R12.10 ,8,4.84,101.64,1/19/2019,10:17,Ewallet, R96.80 ,4.761904762, R4.84 ,8.6,January,Saturday,Low
+490-95-0021,B,Mandalay,Member,Female,Food and beverages, R33.21 ,10,16.605,348.71,1/8/2019,14:25,Ewallet, R332.10 ,4.761904762, R16.61 ,6,January,Tuesday,Medium
+115-38-7388,C,Naypyitaw,Member,Female,Fashion accessories, R10.18 ,8,4.072,85.51,3/30/2019,12:51,Credit card, R81.44 ,4.761904762, R4.07 ,9.5,March,Saturday,Low
+311-13-6971,B,Mandalay,Member,Male,Sports and travel, R31.99 ,10,15.995,335.9,2/20/2019,15:18,Credit card, R319.90 ,4.761904762, R16.00 ,9.9,February,Wednesday,Medium
+291-55-6563,A,Yangon,Member,Female,Home and lifestyle, R34.42 ,6,10.326,216.85,3/30/2019,12:45,Ewallet, R206.52 ,4.761904762, R10.33 ,7.5,March,Saturday,Medium
+548-48-3156,A,Yangon,Member,Female,Food and beverages, R83.34 ,2,8.334,175.01,3/19/2019,13:37,Cash, R166.68 ,4.761904762, R8.33 ,7.6,March,Tuesday,Low
+460-93-5834,A,Yangon,Normal,Male,Sports and travel, R45.58 ,7,15.953,335.01,1/13/2019,10:03,Cash, R319.06 ,4.761904762, R15.95 ,5,January,Sunday,Medium
+325-89-4209,A,Yangon,Member,Male,Food and beverages, R87.90 ,1,4.395,92.3,2/5/2019,19:42,Ewallet, R87.90 ,4.761904762, R4.40 ,6.7,February,Tuesday,Low
+884-80-6021,A,Yangon,Member,Female,Electronic accessories, R73.47 ,10,36.735,771.44,3/23/2019,13:14,Ewallet, R734.70 ,4.761904762, R36.74 ,9.5,March,Saturday,High
+137-74-8729,C,Naypyitaw,Normal,Female,Fashion accessories, R12.19 ,8,4.876,102.4,3/13/2019,12:47,Ewallet, R97.52 ,4.761904762, R4.88 ,6.8,March,Wednesday,Low
+880-46-5796,A,Yangon,Member,Male,Sports and travel, R76.92 ,10,38.46,807.66,3/17/2019,19:53,Ewallet, R769.20 ,4.761904762, R38.46 ,5.6,March,Sunday,High
+389-70-2397,C,Naypyitaw,Normal,Female,Health and beauty, R83.66 ,5,20.915,439.22,2/21/2019,10:26,Cash, R418.30 ,4.761904762, R20.92 ,7.2,February,Thursday,Medium
+114-35-5271,B,Mandalay,Normal,Female,Electronic accessories, R57.91 ,8,23.164,486.44,2/7/2019,15:06,Cash, R463.28 ,4.761904762, R23.16 ,8.1,February,Thursday,Medium
+607-76-6216,C,Naypyitaw,Member,Female,Fashion accessories, R92.49 ,5,23.1225,485.57,3/2/2019,16:35,Credit card, R462.45 ,4.761904762, R23.12 ,8.6,March,Saturday,Medium
+715-20-1673,B,Mandalay,Normal,Male,Electronic accessories, R28.38 ,5,7.095,149,3/6/2019,20:57,Cash, R141.90 ,4.761904762, R7.10 ,9.4,March,Wednesday,Low
+811-35-1094,B,Mandalay,Member,Male,Electronic accessories, R50.45 ,6,15.135,317.84,2/6/2019,15:16,Credit card, R302.70 ,4.761904762, R15.14 ,8.9,February,Wednesday,Medium
+699-88-1972,B,Mandalay,Normal,Male,Health and beauty, R99.16 ,8,39.664,832.94,1/28/2019,17:47,Credit card, R793.28 ,4.761904762, R39.66 ,4.2,January,Monday,High
+781-84-8059,C,Naypyitaw,Normal,Male,Fashion accessories, R60.74 ,7,21.259,446.44,1/18/2019,16:23,Ewallet, R425.18 ,4.761904762, R21.26 ,5,January,Friday,Medium
+409-49-6995,C,Naypyitaw,Member,Female,Food and beverages, R47.27 ,6,14.181,297.8,2/5/2019,10:17,Cash, R283.62 ,4.761904762, R14.18 ,8.8,February,Tuesday,Medium
+725-54-0677,C,Naypyitaw,Member,Male,Health and beauty, R85.60 ,7,29.96,629.16,3/2/2019,13:50,Cash, R599.20 ,4.761904762, R29.96 ,5.3,March,Saturday,High
+146-09-5432,A,Yangon,Member,Male,Food and beverages, R35.04 ,9,15.768,331.13,2/9/2019,19:17,Ewallet, R315.36 ,4.761904762, R15.77 ,4.6,February,Saturday,Medium
+377-79-7592,C,Naypyitaw,Member,Female,Electronic accessories, R44.84 ,9,20.178,423.74,1/14/2019,14:00,Credit card, R403.56 ,4.761904762, R20.18 ,7.5,January,Monday,Medium
+509-10-0516,B,Mandalay,Normal,Male,Home and lifestyle, R45.97 ,4,9.194,193.07,2/9/2019,12:02,Ewallet, R183.88 ,4.761904762, R9.19 ,5.1,February,Saturday,Low
+595-94-9924,A,Yangon,Member,Female,Health and beauty, R27.73 ,5,6.9325,145.58,3/26/2019,20:21,Credit card, R138.65 ,4.761904762, R6.93 ,4.2,March,Tuesday,Low
+865-41-9075,A,Yangon,Normal,Male,Food and beverages, R11.53 ,7,4.0355,84.75,1/28/2019,17:35,Cash, R80.71 ,4.761904762, R4.04 ,8.1,January,Monday,Low
+545-07-8534,C,Naypyitaw,Normal,Female,Health and beauty, R58.32 ,2,5.832,122.47,2/14/2019,12:42,Ewallet, R116.64 ,4.761904762, R5.83 ,6,February,Thursday,Low
+118-62-1812,C,Naypyitaw,Member,Female,Home and lifestyle, R78.38 ,4,15.676,329.2,3/24/2019,17:56,Cash, R313.52 ,4.761904762, R15.68 ,7.9,March,Sunday,Medium
+450-42-3339,C,Naypyitaw,Normal,Male,Health and beauty, R84.61 ,10,42.305,888.41,2/9/2019,18:58,Credit card, R846.10 ,4.761904762, R42.31 ,8.8,February,Saturday,High
+851-98-3555,B,Mandalay,Normal,Female,Health and beauty, R82.88 ,5,20.72,435.12,3/24/2019,14:08,Credit card, R414.40 ,4.761904762, R20.72 ,6.6,March,Sunday,Medium
+186-71-5196,A,Yangon,Member,Female,Food and beverages, R79.54 ,2,7.954,167.03,3/27/2019,16:30,Ewallet, R159.08 ,4.761904762, R7.95 ,6.2,March,Wednesday,Low
+624-01-8356,B,Mandalay,Normal,Female,Home and lifestyle, R49.01 ,10,24.505,514.61,1/27/2019,10:44,Credit card, R490.10 ,4.761904762, R24.51 ,4.2,January,Sunday,High
+313-66-9943,B,Mandalay,Member,Female,Food and beverages, R29.15 ,3,4.3725,91.82,3/27/2019,20:29,Credit card, R87.45 ,4.761904762, R4.37 ,7.3,March,Wednesday,Low
+151-27-8496,C,Naypyitaw,Normal,Female,Electronic accessories, R56.13 ,4,11.226,235.75,1/19/2019,11:43,Ewallet, R224.52 ,4.761904762, R11.23 ,8.6,January,Saturday,Medium
+453-33-6436,A,Yangon,Normal,Female,Home and lifestyle, R93.12 ,8,37.248,782.21,2/7/2019,10:09,Cash, R744.96 ,4.761904762, R37.25 ,6.8,February,Thursday,High
+522-57-8364,A,Yangon,Member,Male,Fashion accessories, R51.34 ,8,20.536,431.26,1/31/2019,10:00,Ewallet, R410.72 ,4.761904762, R20.54 ,7.6,January,Thursday,Medium
+459-45-2396,A,Yangon,Member,Female,Food and beverages, R99.60 ,3,14.94,313.74,2/25/2019,18:45,Cash, R298.80 ,4.761904762, R14.94 ,5.8,February,Monday,Medium
+717-96-4189,C,Naypyitaw,Normal,Female,Electronic accessories, R35.49 ,6,10.647,223.59,2/2/2019,12:40,Cash, R212.94 ,4.761904762, R10.65 ,4.1,February,Saturday,Medium
+722-13-2115,C,Naypyitaw,Member,Male,Sports and travel, R42.85 ,1,2.1425,44.99,3/14/2019,15:36,Credit card, R42.85 ,4.761904762, R2.14 ,9.3,March,Thursday,Low
+749-81-8133,A,Yangon,Normal,Female,Fashion accessories, R94.67 ,4,18.934,397.61,3/11/2019,12:04,Cash, R378.68 ,4.761904762, R18.93 ,6.8,March,Monday,Medium
+777-67-2495,B,Mandalay,Normal,Male,Home and lifestyle, R68.97 ,3,10.3455,217.26,2/22/2019,11:26,Ewallet, R206.91 ,4.761904762, R10.35 ,8.7,February,Friday,Medium
+636-98-3364,B,Mandalay,Member,Female,Electronic accessories, R26.26 ,3,3.939,82.72,3/2/2019,12:36,Ewallet, R78.78 ,4.761904762, R3.94 ,6.3,March,Saturday,Low
+246-55-6923,C,Naypyitaw,Member,Female,Home and lifestyle, R35.79 ,9,16.1055,338.22,3/10/2019,15:06,Credit card, R322.11 ,4.761904762, R16.11 ,5.1,March,Sunday,Medium
+181-82-6255,B,Mandalay,Normal,Female,Home and lifestyle, R16.37 ,6,4.911,103.13,2/8/2019,10:58,Cash, R98.22 ,4.761904762, R4.91 ,7,February,Friday,Low
+838-02-1821,C,Naypyitaw,Member,Female,Home and lifestyle, R12.73 ,2,1.273,26.73,2/22/2019,12:10,Credit card, R25.46 ,4.761904762, R1.27 ,5.2,February,Friday,Low
+887-42-0517,C,Naypyitaw,Normal,Female,Sports and travel, R83.14 ,7,29.099,611.08,1/10/2019,10:31,Credit card, R581.98 ,4.761904762, R29.10 ,6.6,January,Thursday,High
+457-12-0244,C,Naypyitaw,Member,Female,Sports and travel, R35.22 ,6,10.566,221.89,3/14/2019,13:49,Ewallet, R211.32 ,4.761904762, R10.57 ,6.5,March,Thursday,Medium
+226-34-0034,B,Mandalay,Normal,Female,Electronic accessories, R13.78 ,4,2.756,57.88,1/10/2019,11:10,Ewallet, R55.12 ,4.761904762, R2.76 ,9,January,Thursday,Low
+321-49-7382,B,Mandalay,Member,Male,Sports and travel, R88.31 ,1,4.4155,92.73,2/15/2019,17:38,Credit card, R88.31 ,4.761904762, R4.42 ,5.2,February,Friday,Low
+397-25-8725,A,Yangon,Member,Female,Health and beauty, R39.62 ,9,17.829,374.41,1/13/2019,17:54,Credit card, R356.58 ,4.761904762, R17.83 ,6.8,January,Sunday,Medium
+431-66-2305,B,Mandalay,Normal,Female,Electronic accessories, R88.25 ,9,39.7125,833.96,2/15/2019,20:51,Credit card, R794.25 ,4.761904762, R39.71 ,7.6,February,Friday,High
+825-94-5922,B,Mandalay,Normal,Male,Sports and travel, R25.31 ,2,2.531,53.15,3/2/2019,19:26,Ewallet, R50.62 ,4.761904762, R2.53 ,7.2,March,Saturday,Low
+641-62-7288,B,Mandalay,Normal,Male,Home and lifestyle, R99.92 ,6,29.976,629.5,3/24/2019,13:33,Ewallet, R599.52 ,4.761904762, R29.98 ,7.1,March,Sunday,High
+756-93-1854,C,Naypyitaw,Member,Female,Fashion accessories, R83.35 ,2,8.335,175.04,2/2/2019,14:05,Credit card, R166.70 ,4.761904762, R8.34 ,9.5,February,Saturday,Low
+243-55-8457,A,Yangon,Normal,Female,Food and beverages, R74.44 ,10,37.22,781.62,2/27/2019,11:40,Ewallet, R744.40 ,4.761904762, R37.22 ,5.1,February,Wednesday,High
+458-10-8612,C,Naypyitaw,Normal,Male,Health and beauty, R64.08 ,7,22.428,470.99,1/20/2019,12:27,Ewallet, R448.56 ,4.761904762, R22.43 ,7.6,January,Sunday,Medium
+501-61-1753,B,Mandalay,Normal,Female,Home and lifestyle, R63.15 ,6,18.945,397.85,1/3/2019,20:24,Ewallet, R378.90 ,4.761904762, R18.95 ,9.8,January,Thursday,Medium
+235-06-8510,C,Naypyitaw,Member,Male,Home and lifestyle, R85.72 ,3,12.858,270.02,1/24/2019,20:59,Ewallet, R257.16 ,4.761904762, R12.86 ,5.1,January,Thursday,Medium
+433-08-7822,C,Naypyitaw,Normal,Female,Health and beauty, R78.89 ,7,27.6115,579.84,1/5/2019,19:48,Ewallet, R552.23 ,4.761904762, R27.61 ,7.5,January,Saturday,High
+361-85-2571,A,Yangon,Normal,Female,Sports and travel, R89.48 ,5,22.37,469.77,3/30/2019,10:18,Cash, R447.40 ,4.761904762, R22.37 ,7.4,March,Saturday,Medium
+131-70-8179,A,Yangon,Member,Female,Health and beauty, R92.09 ,3,13.8135,290.08,2/17/2019,16:27,Cash, R276.27 ,4.761904762, R13.81 ,4.2,February,Sunday,Medium
+500-02-2261,C,Naypyitaw,Normal,Female,Food and beverages, R57.29 ,6,17.187,360.93,3/21/2019,17:04,Ewallet, R343.74 ,4.761904762, R17.19 ,5.9,March,Thursday,Medium
+720-72-2436,A,Yangon,Normal,Male,Food and beverages, R66.52 ,4,13.304,279.38,3/2/2019,18:14,Ewallet, R266.08 ,4.761904762, R13.30 ,6.9,March,Saturday,Medium
+702-83-5291,C,Naypyitaw,Member,Male,Fashion accessories, R99.82 ,9,44.919,943.3,3/27/2019,10:43,Cash, R898.38 ,4.761904762, R44.92 ,6.6,March,Wednesday,High
+809-69-9497,A,Yangon,Normal,Female,Home and lifestyle, R45.68 ,10,22.84,479.64,1/19/2019,19:30,Ewallet, R456.80 ,4.761904762, R22.84 ,5.7,January,Saturday,Medium
+449-16-6770,A,Yangon,Normal,Male,Health and beauty, R50.79 ,5,12.6975,266.65,2/19/2019,14:53,Credit card, R253.95 ,4.761904762, R12.70 ,5.3,February,Tuesday,Medium
+333-23-2632,A,Yangon,Member,Male,Health and beauty, R10.08 ,7,3.528,74.09,3/28/2019,20:14,Cash, R70.56 ,4.761904762, R3.53 ,4.2,March,Thursday,Low
+489-82-1237,A,Yangon,Normal,Female,Electronic accessories, R93.88 ,7,32.858,690.02,1/5/2019,11:51,Credit card, R657.16 ,4.761904762, R32.86 ,7.3,January,Saturday,High
+859-97-6048,C,Naypyitaw,Member,Male,Electronic accessories, R84.25 ,2,8.425,176.93,3/26/2019,14:13,Credit card, R168.50 ,4.761904762, R8.43 ,5.3,March,Tuesday,Low
+676-10-2200,B,Mandalay,Member,Male,Fashion accessories, R53.78 ,1,2.689,56.47,2/3/2019,20:13,Ewallet, R53.78 ,4.761904762, R2.69 ,4.7,February,Sunday,Low
+373-88-1424,C,Naypyitaw,Member,Male,Home and lifestyle, R35.81 ,5,8.9525,188,2/6/2019,18:44,Ewallet, R179.05 ,4.761904762, R8.95 ,7.9,February,Wednesday,Low
+365-16-4334,B,Mandalay,Normal,Female,Food and beverages, R26.43 ,8,10.572,222.01,2/24/2019,14:26,Ewallet, R211.44 ,4.761904762, R10.57 ,8.9,February,Sunday,Medium
+503-21-4385,B,Mandalay,Member,Male,Health and beauty, R39.91 ,3,5.9865,125.72,2/21/2019,12:40,Ewallet, R119.73 ,4.761904762, R5.99 ,9.3,February,Thursday,Low
+305-89-2768,B,Mandalay,Member,Female,Home and lifestyle, R21.90 ,3,3.285,68.99,1/9/2019,18:43,Ewallet, R65.70 ,4.761904762, R3.29 ,4.7,January,Wednesday,Low
+574-80-1489,B,Mandalay,Member,Female,Food and beverages, R62.85 ,4,12.57,263.97,2/25/2019,13:22,Ewallet, R251.40 ,4.761904762, R12.57 ,8.7,February,Monday,Medium
+784-08-0310,C,Naypyitaw,Member,Female,Food and beverages, R21.04 ,4,4.208,88.37,1/13/2019,13:58,Cash, R84.16 ,4.761904762, R4.21 ,7.6,January,Sunday,Low
+200-40-6154,B,Mandalay,Member,Male,Home and lifestyle, R65.91 ,6,19.773,415.23,2/9/2019,11:45,Cash, R395.46 ,4.761904762, R19.77 ,5.7,February,Saturday,Medium
+846-10-0341,A,Yangon,Normal,Female,Fashion accessories, R42.57 ,7,14.8995,312.89,1/6/2019,11:51,Cash, R297.99 ,4.761904762, R14.90 ,6.8,January,Sunday,Medium
+577-34-7579,C,Naypyitaw,Member,Male,Food and beverages, R50.49 ,9,22.7205,477.13,1/10/2019,17:16,Cash, R454.41 ,4.761904762, R22.72 ,5.4,January,Thursday,Medium
+430-02-3888,B,Mandalay,Normal,Male,Electronic accessories, R46.02 ,6,13.806,289.93,2/7/2019,15:55,Cash, R276.12 ,4.761904762, R13.81 ,7.1,February,Thursday,Medium
+867-47-1948,C,Naypyitaw,Normal,Female,Home and lifestyle, R15.80 ,10,7.9,165.9,1/9/2019,12:07,Cash, R158.00 ,4.761904762, R7.90 ,7.8,January,Wednesday,Low
+384-59-6655,A,Yangon,Member,Female,Food and beverages, R98.66 ,9,44.397,932.34,2/19/2019,15:07,Cash, R887.94 ,4.761904762, R44.40 ,8.4,February,Tuesday,High
+256-58-3609,C,Naypyitaw,Member,Male,Fashion accessories, R91.98 ,1,4.599,96.58,3/18/2019,15:29,Cash, R91.98 ,4.761904762, R4.60 ,9.8,March,Monday,Low
+324-92-3863,A,Yangon,Member,Male,Electronic accessories, R20.89 ,2,2.089,43.87,2/5/2019,18:45,Cash, R41.78 ,4.761904762, R2.09 ,9.8,February,Tuesday,Low
+593-08-5916,A,Yangon,Normal,Female,Fashion accessories, R15.50 ,1,0.775,16.28,3/19/2019,15:23,Credit card, R15.50 ,4.761904762, R0.78 ,7.4,March,Tuesday,Low
+364-34-2972,C,Naypyitaw,Member,Male,Electronic accessories, R96.82 ,3,14.523,304.98,3/30/2019,20:37,Cash, R290.46 ,4.761904762, R14.52 ,6.7,March,Saturday,Medium
+794-42-3736,B,Mandalay,Normal,Male,Food and beverages, R33.33 ,2,3.333,69.99,1/26/2019,14:41,Credit card, R66.66 ,4.761904762, R3.33 ,6.4,January,Saturday,Low
+172-42-8274,B,Mandalay,Normal,Female,Electronic accessories, R38.27 ,2,3.827,80.37,3/2/2019,18:18,Credit card, R76.54 ,4.761904762, R3.83 ,5.8,March,Saturday,Low
+558-60-5016,A,Yangon,Normal,Female,Home and lifestyle, R33.30 ,9,14.985,314.69,3/4/2019,15:27,Ewallet, R299.70 ,4.761904762, R14.99 ,7.2,March,Monday,Medium
+195-06-0432,A,Yangon,Member,Male,Home and lifestyle, R81.01 ,3,12.1515,255.18,1/13/2019,12:55,Credit card, R243.03 ,4.761904762, R12.15 ,9.3,January,Sunday,Medium
+605-03-2706,A,Yangon,Normal,Female,Health and beauty, R15.80 ,3,2.37,49.77,3/25/2019,18:02,Cash, R47.40 ,4.761904762, R2.37 ,9.5,March,Monday,Low
+214-30-2776,B,Mandalay,Member,Female,Electronic accessories, R34.49 ,5,8.6225,181.07,3/11/2019,19:44,Credit card, R172.45 ,4.761904762, R8.62 ,9,March,Monday,Low
+746-04-1077,B,Mandalay,Member,Female,Food and beverages, R84.63 ,10,42.315,888.62,1/1/2019,11:36,Credit card, R846.30 ,4.761904762, R42.32 ,9,January,Tuesday,High
+448-34-8700,B,Mandalay,Member,Male,Home and lifestyle, R36.91 ,7,12.9185,271.29,2/10/2019,13:51,Ewallet, R258.37 ,4.761904762, R12.92 ,6.7,February,Sunday,Medium
+452-04-8808,B,Mandalay,Normal,Male,Electronic accessories, R87.08 ,7,30.478,640.04,1/26/2019,15:17,Cash, R609.56 ,4.761904762, R30.48 ,5.5,January,Saturday,High
+531-56-4728,A,Yangon,Normal,Male,Home and lifestyle, R80.08 ,3,12.012,252.25,2/11/2019,15:29,Cash, R240.24 ,4.761904762, R12.01 ,5.4,February,Monday,Medium
+744-82-9138,C,Naypyitaw,Normal,Male,Fashion accessories, R86.13 ,2,8.613,180.87,2/7/2019,17:59,Cash, R172.26 ,4.761904762, R8.61 ,8.2,February,Thursday,Low
+883-69-1285,B,Mandalay,Member,Male,Fashion accessories, R49.92 ,2,4.992,104.83,3/6/2019,11:55,Credit card, R99.84 ,4.761904762, R4.99 ,7,March,Wednesday,Low
+221-25-5073,A,Yangon,Normal,Female,Food and beverages, R74.66 ,4,14.932,313.57,3/4/2019,10:39,Cash, R298.64 ,4.761904762, R14.93 ,8.5,March,Monday,Medium
+518-71-6847,B,Mandalay,Member,Male,Food and beverages, R26.60 ,6,7.98,167.58,2/26/2019,15:10,Ewallet, R159.60 ,4.761904762, R7.98 ,4.9,February,Tuesday,Low
+156-20-0370,B,Mandalay,Normal,Female,Electronic accessories, R25.45 ,1,1.2725,26.72,3/10/2019,18:10,Credit card, R25.45 ,4.761904762, R1.27 ,5.1,March,Sunday,Low
+151-33-7434,B,Mandalay,Normal,Female,Food and beverages, R67.77 ,1,3.3885,71.16,2/4/2019,20:43,Credit card, R67.77 ,4.761904762, R3.39 ,6.5,February,Monday,Low
+728-47-9078,C,Naypyitaw,Member,Male,Food and beverages, R59.59 ,4,11.918,250.28,1/19/2019,12:46,Cash, R238.36 ,4.761904762, R11.92 ,9.8,January,Saturday,Medium
+809-46-1866,A,Yangon,Normal,Male,Health and beauty, R58.15 ,4,11.63,244.23,1/23/2019,17:44,Cash, R232.60 ,4.761904762, R11.63 ,8.4,January,Wednesday,Medium
+139-32-4183,A,Yangon,Member,Female,Sports and travel, R97.48 ,9,43.866,921.19,3/14/2019,14:19,Ewallet, R877.32 ,4.761904762, R43.87 ,7.4,March,Thursday,High
+148-41-7930,C,Naypyitaw,Normal,Male,Health and beauty, R99.96 ,7,34.986,734.71,1/23/2019,10:33,Cash, R699.72 ,4.761904762, R34.99 ,6.1,January,Wednesday,High
+189-40-5216,C,Naypyitaw,Normal,Male,Electronic accessories, R96.37 ,7,33.7295,708.32,1/9/2019,11:40,Cash, R674.59 ,4.761904762, R33.73 ,6,January,Wednesday,High
+374-38-5555,B,Mandalay,Normal,Female,Fashion accessories, R63.71 ,5,15.9275,334.48,2/7/2019,19:30,Ewallet, R318.55 ,4.761904762, R15.93 ,8.5,February,Thursday,Medium
+764-44-8999,B,Mandalay,Normal,Female,Health and beauty, R14.76 ,2,1.476,31,2/18/2019,14:42,Ewallet, R29.52 ,4.761904762, R1.48 ,4.3,February,Monday,Low
+552-44-5977,B,Mandalay,Member,Male,Health and beauty, R62.00 ,8,24.8,520.8,1/3/2019,19:08,Credit card, R496.00 ,4.761904762, R24.80 ,6.2,January,Thursday,High
+267-62-7380,C,Naypyitaw,Member,Male,Electronic accessories, R82.34 ,10,41.17,864.57,3/29/2019,19:12,Ewallet, R823.40 ,4.761904762, R41.17 ,4.3,March,Friday,High
+430-53-4718,B,Mandalay,Member,Male,Health and beauty, R75.37 ,8,30.148,633.11,1/28/2019,15:46,Credit card, R602.96 ,4.761904762, R30.15 ,8.4,January,Monday,High
+886-18-2897,A,Yangon,Normal,Female,Food and beverages, R56.56 ,5,14.14,296.94,3/22/2019,19:06,Credit card, R282.80 ,4.761904762, R14.14 ,4.5,March,Friday,Medium
+602-16-6955,B,Mandalay,Normal,Female,Sports and travel, R76.60 ,10,38.3,804.3,1/24/2019,18:10,Ewallet, R766.00 ,4.761904762, R38.30 ,6,January,Thursday,High
+745-74-0715,A,Yangon,Normal,Male,Electronic accessories, R58.03 ,2,5.803,121.86,3/10/2019,20:46,Ewallet, R116.06 ,4.761904762, R5.80 ,8.8,March,Sunday,Low
+690-01-6631,B,Mandalay,Normal,Male,Fashion accessories, R17.49 ,10,8.745,183.65,2/22/2019,18:35,Ewallet, R174.90 ,4.761904762, R8.75 ,6.6,February,Friday,Low
+652-49-6720,C,Naypyitaw,Member,Female,Electronic accessories, R60.95 ,1,3.0475,64,2/18/2019,11:40,Ewallet, R60.95 ,4.761904762, R3.05 ,5.9,February,Monday,Low
+233-67-5758,C,Naypyitaw,Normal,Male,Health and beauty, R40.35 ,1,2.0175,42.37,1/29/2019,13:46,Ewallet, R40.35 ,4.761904762, R2.02 ,6.2,January,Tuesday,Low
+303-96-2227,B,Mandalay,Normal,Female,Home and lifestyle, R97.38 ,10,48.69,"1,022.49",3/2/2019,17:16,Ewallet, R973.80 ,4.761904762, R48.69 ,4.4,March,Saturday,High
+727-02-1313,A,Yangon,Member,Male,Food and beverages, R31.84 ,1,1.592,33.43,2/9/2019,13:22,Cash, R31.84 ,4.761904762, R1.59 ,7.7,February,Saturday,Low
+347-56-2442,A,Yangon,Normal,Male,Home and lifestyle, R65.82 ,1,3.291,69.11,2/22/2019,15:33,Cash, R65.82 ,4.761904762, R3.29 ,4.1,February,Friday,Low
+849-09-3807,A,Yangon,Member,Female,Fashion accessories, R88.34 ,7,30.919,649.3,2/18/2019,13:28,Cash, R618.38 ,4.761904762, R30.92 ,6.6,February,Monday,High
